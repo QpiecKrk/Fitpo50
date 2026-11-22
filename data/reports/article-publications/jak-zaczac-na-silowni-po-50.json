@@ -1,0 +1,693 @@
+{
+  "version": 1,
+  "transaction_id": "article-jak-zaczac-na-silowni-po-50-1795325651900-73437",
+  "validation_profile": "technical",
+  "generated_at": "2026-11-22T06:34:39+01:00",
+  "status": "PUBLISHED",
+  "operation": "UPDATE",
+  "slug": "jak-zaczac-na-silowni-po-50",
+  "source_package_sha256": "742b6bae37fb6cec7ce3decd3af95d0d868e2c82721864f67139603de599fdef",
+  "url": "https://fitpo50.pl/jak-zaczac-na-silowni-po-50.html",
+  "manifest_file": "data/reports/article-publications/jak-zaczac-na-silowni-po-50.json",
+  "validation_receipt": "aa86cac26b0945d48b5aab548061e97ac586eb59b74bd6fe73ae85e369be17dd",
+  "gates": [
+    "CONTENT_READY",
+    "ARTICLE_PREFLIGHT",
+    "MEDIA_MANIFEST",
+    "ARTICLE_CONTRACT",
+    "SCHEMA_VALIDATION",
+    "MIRROR_SYNC",
+    "PREDEPLOY_STAGING",
+    "TECHNICAL_PREVIEW_DESKTOP_MOBILE_PDF",
+    "POST_PROMOTION_VALIDATION",
+    "POST_PUBLICATION_BASELINE_AND_GSC_QUEUE"
+  ],
+  "files": [
+    {
+      "path": "jak-zaczac-na-silowni-po-50.html",
+      "action": "UPDATE",
+      "before_sha256": "c1fb8f39c4078689ced5ea7c87acc2a818c6fd2b74333167a8fdc9cb7fb097e1",
+      "after_sha256": "7b472f74e06affac54a3aa23eb02bf0c18625c5dcdb45c3ac5707c5e027a1e2b",
+      "bytes": 94448
+    },
+    {
+      "path": "index.html",
+      "action": "UPDATE",
+      "before_sha256": "29599b2bb512ee8c2212e9c6f102ca0b0126ca5c2bde2613c1d6c55afb768da1",
+      "after_sha256": "00f3e29e345bf4f9a3d0feb5fd015e586a7b1be459f9b23965f02a81fe2f5cfa",
+      "bytes": 71404
+    },
+    {
+      "path": "porady.html",
+      "action": "UPDATE",
+      "before_sha256": "87bfbbeb60fa71a0e3ba9fde26d0981a0452e47d8bcaf7b8cd8bc8ecce794413",
+      "after_sha256": "166e0eff2cc4d280c60200461f8b0690e851bcc8d0255636d49ee1121e39397a",
+      "bytes": 172318
+    },
+    {
+      "path": "sitemap.xml",
+      "action": "UPDATE",
+      "before_sha256": "f837a97be67644ea7ed79a9bd3ffef224b23174f97fc5562265abc0a791384f0",
+      "after_sha256": "b870c38b6cf659280a044d121e12f4d6462f49d020a27957cd472f0175a9b529",
+      "bytes": 21710
+    },
+    {
+      "path": "llms.txt",
+      "action": "UPDATE",
+      "before_sha256": "521b617fa2ba4a904b387cc5ae8313e2658a1ae54e224a918c5cfd8644b0847c",
+      "after_sha256": "74421fc6fc3fd3f8586b3a5bb809319f4df84b77c99f10048051bf0b67857ab0",
+      "bytes": 42384
+    },
+    {
+      "path": "llms-full.txt",
+      "action": "UPDATE",
+      "before_sha256": "5f9b83e1f6e74f5072cebd7c72cf9e279383bfef12087c9ffaa4946fbee113eb",
+      "after_sha256": "e642a4e4afe911485743aabde8edcacb58686a97b56937194c39bd38f033fe2e",
+      "bytes": 1035991
+    },
+    {
+      "path": "assets/data/search-index.json",
+      "action": "UPDATE",
+      "before_sha256": "510e012945375de5fe21318845e5f909381786a0da142bed46a62b55385bbc61",
+      "after_sha256": "9c106c3a094ec1923886db9ea02453c33810e2f20f247797688f666bfc704a37",
+      "bytes": 1084229
+    },
+    {
+      "path": "assets/pdf/jak-zaczac-na-silowni-po-50.pdf",
+      "action": "UPDATE",
+      "before_sha256": "4c10844484af5e21b08959895a67154558e08fd88ff2d2aaa5f03bf89fc87b5d",
+      "after_sha256": "949a02f19ca1ed8ac6e253ad385f7edae68a5733fcd491665f76f6ca5b1afc90",
+      "bytes": 876799
+    },
+    {
+      "path": "data/crosslink-suggestions/jak-zaczac-na-silowni-po-50.json",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f2e61f31c6df5f33f30ce01f0cdc48524b9d1a4e98187d3c3165541afab2d4dc",
+      "bytes": 1344
+    },
+    {
+      "path": "data/reports/article-preview/jak-zaczac-na-silowni-po-50.json",
+      "action": "UPDATE",
+      "before_sha256": "ec40ceda3f53dce8c0f8953d01712c5501ba0b928dae3757668fe671478397f6",
+      "after_sha256": "f5d26d2fc6fd8cdb7b2cedab8d05909eaac4789846a4ecd10d3664d995ad6d3b",
+      "bytes": 39799
+    },
+    {
+      "path": "data/reports/article-preview/jak-zaczac-na-silowni-po-50.md",
+      "action": "UPDATE",
+      "before_sha256": "83373d8de646777746f9193cf8d8eefa79428c1c33b0e72429d560ac783d1d7f",
+      "after_sha256": "e08c92c5a3f945976418674c81ee23a08c23d1494f27605bf7defdf809c2c272",
+      "bytes": 351
+    },
+    {
+      "path": "data/reports/published-articles-log.json",
+      "action": "UPDATE",
+      "before_sha256": "3c3db3fe48e175d6ab8090785c10c6490607832e29fc790171d724ff6fd2603f",
+      "after_sha256": "ec1e1a89fab61f3c04341514ef9c80bfdd7ee819dce206bc51705f628311be49",
+      "bytes": 95281
+    },
+    {
+      "path": "data/reports/gsc-after-publication-queue.json",
+      "action": "UPDATE",
+      "before_sha256": "e3530b03407bff57d75d45da55898058b6a42cfdceea8ebccf52857125669f70",
+      "after_sha256": "6cd23ef7924414c86bc909cbfdcb54a90435fa3d51921c9bf595805952df9f00",
+      "bytes": 11138
+    },
+    {
+      "path": "data/reports/gsc-after-publication-queue.txt",
+      "action": "UPDATE",
+      "before_sha256": "c1dde0197ef3ab7ab44f93111e00a4caf83a09cbac0e216e642126f4afa3a571",
+      "after_sha256": "531a1d2c1748e5ee4d57c8549e81f251e6f700ecab1b720dced11260520b1fbe",
+      "bytes": 5454
+    },
+    {
+      "path": "_site/jak-zaczac-na-silowni-po-50.html",
+      "action": "UPDATE",
+      "before_sha256": "c1fb8f39c4078689ced5ea7c87acc2a818c6fd2b74333167a8fdc9cb7fb097e1",
+      "after_sha256": "7b472f74e06affac54a3aa23eb02bf0c18625c5dcdb45c3ac5707c5e027a1e2b",
+      "bytes": 94448
+    },
+    {
+      "path": "_site/index.html",
+      "action": "UPDATE",
+      "before_sha256": "29599b2bb512ee8c2212e9c6f102ca0b0126ca5c2bde2613c1d6c55afb768da1",
+      "after_sha256": "00f3e29e345bf4f9a3d0feb5fd015e586a7b1be459f9b23965f02a81fe2f5cfa",
+      "bytes": 71404
+    },
+    {
+      "path": "_site/porady.html",
+      "action": "UPDATE",
+      "before_sha256": "87bfbbeb60fa71a0e3ba9fde26d0981a0452e47d8bcaf7b8cd8bc8ecce794413",
+      "after_sha256": "166e0eff2cc4d280c60200461f8b0690e851bcc8d0255636d49ee1121e39397a",
+      "bytes": 172318
+    },
+    {
+      "path": "_site/sitemap.xml",
+      "action": "UPDATE",
+      "before_sha256": "f837a97be67644ea7ed79a9bd3ffef224b23174f97fc5562265abc0a791384f0",
+      "after_sha256": "b870c38b6cf659280a044d121e12f4d6462f49d020a27957cd472f0175a9b529",
+      "bytes": 21710
+    },
+    {
+      "path": "_site/llms.txt",
+      "action": "UPDATE",
+      "before_sha256": "521b617fa2ba4a904b387cc5ae8313e2658a1ae54e224a918c5cfd8644b0847c",
+      "after_sha256": "74421fc6fc3fd3f8586b3a5bb809319f4df84b77c99f10048051bf0b67857ab0",
+      "bytes": 42384
+    },
+    {
+      "path": "_site/llms-full.txt",
+      "action": "UPDATE",
+      "before_sha256": "5f9b83e1f6e74f5072cebd7c72cf9e279383bfef12087c9ffaa4946fbee113eb",
+      "after_sha256": "e642a4e4afe911485743aabde8edcacb58686a97b56937194c39bd38f033fe2e",
+      "bytes": 1035991
+    },
+    {
+      "path": "_site/assets/data/search-index.json",
+      "action": "UPDATE",
+      "before_sha256": "510e012945375de5fe21318845e5f909381786a0da142bed46a62b55385bbc61",
+      "after_sha256": "9c106c3a094ec1923886db9ea02453c33810e2f20f247797688f666bfc704a37",
+      "bytes": 1084229
+    },
+    {
+      "path": "_site/assets/pdf/jak-zaczac-na-silowni-po-50.pdf",
+      "action": "UPDATE",
+      "before_sha256": "4c10844484af5e21b08959895a67154558e08fd88ff2d2aaa5f03bf89fc87b5d",
+      "after_sha256": "949a02f19ca1ed8ac6e253ad385f7edae68a5733fcd491665f76f6ca5b1afc90",
+      "bytes": 876799
+    },
+    {
+      "path": "_site/data/crosslink-suggestions/jak-zaczac-na-silowni-po-50.json",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f2e61f31c6df5f33f30ce01f0cdc48524b9d1a4e98187d3c3165541afab2d4dc",
+      "bytes": 1344
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "0169d2e1d9d85c0b7bd5bb3c6a2dd6d6cbe1e28e388a6b637ef51e75268a7087",
+      "bytes": 60313
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "0169d2e1d9d85c0b7bd5bb3c6a2dd6d6cbe1e28e388a6b637ef51e75268a7087",
+      "bytes": 60313
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "74f2dccb8cf42d1223705e92883f02f32607035af756ac65b026e89450af74f5",
+      "bytes": 77166
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "74f2dccb8cf42d1223705e92883f02f32607035af756ac65b026e89450af74f5",
+      "bytes": 77166
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1e3b51e5a87f714ce6e35aa7c16bb6bf2793bfcc74b16aa5a2629c206674450d",
+      "bytes": 169851
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1e3b51e5a87f714ce6e35aa7c16bb6bf2793bfcc74b16aa5a2629c206674450d",
+      "bytes": 169851
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-schody-sila-nog-zimowe-zakupy-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c0b357729fd96e964d0eb8276df59408762df5c0d554ffe32afa4b2f04746547",
+      "bytes": 58651
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-schody-sila-nog-zimowe-zakupy-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c0b357729fd96e964d0eb8276df59408762df5c0d554ffe32afa4b2f04746547",
+      "bytes": 58651
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-schody-sila-nog-zimowe-zakupy-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2a724654920b1ffcc855818339f4c5a437ac9a2cc97acae21ac9e1aa0b8cf72b",
+      "bytes": 73310
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-schody-sila-nog-zimowe-zakupy-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2a724654920b1ffcc855818339f4c5a437ac9a2cc97acae21ac9e1aa0b8cf72b",
+      "bytes": 73310
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-schody-sila-nog-zimowe-zakupy-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2a1469334234a69878ed480103ab7c60591d4dbd8884795cd2fbe76aa480da7d",
+      "bytes": 174406
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-schody-sila-nog-zimowe-zakupy-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2a1469334234a69878ed480103ab7c60591d4dbd8884795cd2fbe76aa480da7d",
+      "bytes": 174406
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-rozwidlenie-par-q-przed-startem-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "d1cad15c833a8c17d665954bc3302cec8b61ecaf74c0bcce379a25c91fdd80d5",
+      "bytes": 52753
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-rozwidlenie-par-q-przed-startem-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "d1cad15c833a8c17d665954bc3302cec8b61ecaf74c0bcce379a25c91fdd80d5",
+      "bytes": 52753
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-rozwidlenie-par-q-przed-startem-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "3bb091163c95f55318adde622926368f52bea187e785ae495775103476dad895",
+      "bytes": 65522
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-rozwidlenie-par-q-przed-startem-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "3bb091163c95f55318adde622926368f52bea187e785ae495775103476dad895",
+      "bytes": 65522
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-rozwidlenie-par-q-przed-startem-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "88f1416748208334f79fcb730f8cd9628427536ebc90908df3843f0d36a46995",
+      "bytes": 157818
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-rozwidlenie-par-q-przed-startem-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "88f1416748208334f79fcb730f8cd9628427536ebc90908df3843f0d36a46995",
+      "bytes": 157818
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-torba-rozlozona-jak-schemat-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "8346f1a856023886183be29b65e08cbb09d39cf4fa7acb462cf4b9d462da82b4",
+      "bytes": 63872
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-torba-rozlozona-jak-schemat-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "8346f1a856023886183be29b65e08cbb09d39cf4fa7acb462cf4b9d462da82b4",
+      "bytes": 63872
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-torba-rozlozona-jak-schemat-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "7738e9507a4a59a004563a2004670d6a2e77e82b2414dc4373e0c0241f4a84bd",
+      "bytes": 77006
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-torba-rozlozona-jak-schemat-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "7738e9507a4a59a004563a2004670d6a2e77e82b2414dc4373e0c0241f4a84bd",
+      "bytes": 77006
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-torba-rozlozona-jak-schemat-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "701033a70754c42cb7faa716a27420c7e7d4e6046314f9b9a7ed47a18321f1e0",
+      "bytes": 183221
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-torba-rozlozona-jak-schemat-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "701033a70754c42cb7faa716a27420c7e7d4e6046314f9b9a7ed47a18321f1e0",
+      "bytes": 183221
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-karta-pierwszego-treningu-plan-sali-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c36600a9ce02b568884e5e082b196080b9e6ef7c8efa12a0bc690757f47cc246",
+      "bytes": 54974
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-karta-pierwszego-treningu-plan-sali-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c36600a9ce02b568884e5e082b196080b9e6ef7c8efa12a0bc690757f47cc246",
+      "bytes": 54974
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-karta-pierwszego-treningu-plan-sali-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "b35f1c50880bba83e8628c819b545ffe021effbe5a334393498738520e536553",
+      "bytes": 67184
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-karta-pierwszego-treningu-plan-sali-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "b35f1c50880bba83e8628c819b545ffe021effbe5a334393498738520e536553",
+      "bytes": 67184
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-karta-pierwszego-treningu-plan-sali-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "53a784d928e37bed2647d8c1056785febe30b8f6e727a6b751b20ef61d30227f",
+      "bytes": 163481
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-karta-pierwszego-treningu-plan-sali-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "53a784d928e37bed2647d8c1056785febe30b8f6e727a6b751b20ef61d30227f",
+      "bytes": 163481
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-skala-wysilku-wyciskanie-siedzac-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "596d7b912e4ece542e7a2b93f61c2fde3decff462ee1fb92ab429e33d2929e9e",
+      "bytes": 65408
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-skala-wysilku-wyciskanie-siedzac-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "596d7b912e4ece542e7a2b93f61c2fde3decff462ee1fb92ab429e33d2929e9e",
+      "bytes": 65408
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-skala-wysilku-wyciskanie-siedzac-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1ead3fdea31c59aa794c65394531312ad98053acda051a53f9d540618d7131cc",
+      "bytes": 78758
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-skala-wysilku-wyciskanie-siedzac-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1ead3fdea31c59aa794c65394531312ad98053acda051a53f9d540618d7131cc",
+      "bytes": 78758
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-skala-wysilku-wyciskanie-siedzac-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1c14e9c364783cfedfa170ce203c08fe80c5b9cdf4c97ce2ecfba666fd308a07",
+      "bytes": 189251
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-skala-wysilku-wyciskanie-siedzac-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1c14e9c364783cfedfa170ce203c08fe80c5b9cdf4c97ce2ecfba666fd308a07",
+      "bytes": 189251
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-piec-ruchow-i-czesty-blad-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ce3bcdeede3638cb992215befad4582d260e4340a6c61ebf0bfd5736737702d9",
+      "bytes": 56486
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-piec-ruchow-i-czesty-blad-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ce3bcdeede3638cb992215befad4582d260e4340a6c61ebf0bfd5736737702d9",
+      "bytes": 56486
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-piec-ruchow-i-czesty-blad-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "611316cd822fe73bfd595cd323907bdcf95f9ba6243738d11ba66dff0d4f52fd",
+      "bytes": 69200
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-piec-ruchow-i-czesty-blad-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "611316cd822fe73bfd595cd323907bdcf95f9ba6243738d11ba66dff0d4f52fd",
+      "bytes": 69200
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-piec-ruchow-i-czesty-blad-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "28cd77759d6a125266dc1a9557da42ba17c3ae560e7c36d8691a7363f1fcdb57",
+      "bytes": 153893
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-piec-ruchow-i-czesty-blad-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "28cd77759d6a125266dc1a9557da42ba17c3ae560e7c36d8691a7363f1fcdb57",
+      "bytes": 153893
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-ustawienie-suwnicy-lupy-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "d021f13decd8fae278954781e41089fa80da180227e94794f3b6c46266c300ef",
+      "bytes": 62155
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-ustawienie-suwnicy-lupy-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "d021f13decd8fae278954781e41089fa80da180227e94794f3b6c46266c300ef",
+      "bytes": 62155
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-ustawienie-suwnicy-lupy-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ded3259aa885aa28993f4b1f85f0648e5962e6dd05abfa62af10a56c9a849cfb",
+      "bytes": 79258
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-ustawienie-suwnicy-lupy-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ded3259aa885aa28993f4b1f85f0648e5962e6dd05abfa62af10a56c9a849cfb",
+      "bytes": 79258
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-ustawienie-suwnicy-lupy-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5ec5554aa1f686da61be1af598b6811b0a81656e1ac8d192bc2125c3e83008d3",
+      "bytes": 171324
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-ustawienie-suwnicy-lupy-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5ec5554aa1f686da61be1af598b6811b0a81656e1ac8d192bc2125c3e83008d3",
+      "bytes": 171324
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-plan-4-tygodni-niskie-schody-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "692619fe347e43d522108edab3fa41ed980b94475d157396653cf0035629425d",
+      "bytes": 42791
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-plan-4-tygodni-niskie-schody-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "692619fe347e43d522108edab3fa41ed980b94475d157396653cf0035629425d",
+      "bytes": 42791
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-plan-4-tygodni-niskie-schody-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1b85b2a66b5ec4f7b505662f7d238ab1db7a0c33fdedfec99a128295972b9df2",
+      "bytes": 54174
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-plan-4-tygodni-niskie-schody-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1b85b2a66b5ec4f7b505662f7d238ab1db7a0c33fdedfec99a128295972b9df2",
+      "bytes": 54174
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-plan-4-tygodni-niskie-schody-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c988ebea64189c0960ba318615ce233815f465c3378b662ac7970abdc03ab162",
+      "bytes": 130269
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-plan-4-tygodni-niskie-schody-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c988ebea64189c0960ba318615ce233815f465c3378b662ac7970abdc03ab162",
+      "bytes": 130269
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-dwa-za-dwa-maly-krok-bez-ego-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "8fbfef84ee08f2e0ad201c7604bd649c5ab4c993abefdc1a8dc87f266bb0809f",
+      "bytes": 54271
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-dwa-za-dwa-maly-krok-bez-ego-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "8fbfef84ee08f2e0ad201c7604bd649c5ab4c993abefdc1a8dc87f266bb0809f",
+      "bytes": 54271
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-dwa-za-dwa-maly-krok-bez-ego-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "b139e17a52ebbdbd800df578bc7e5090e43d728e60f9f6f541926aed7bf23736",
+      "bytes": 68892
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-dwa-za-dwa-maly-krok-bez-ego-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "b139e17a52ebbdbd800df578bc7e5090e43d728e60f9f6f541926aed7bf23736",
+      "bytes": 68892
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-dwa-za-dwa-maly-krok-bez-ego-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "9885aa27d765a56e6fb6e4a30561e4e5ffac00d735df527d57715d3f39da607c",
+      "bytes": 155809
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-dwa-za-dwa-maly-krok-bez-ego-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "9885aa27d765a56e6fb6e4a30561e4e5ffac00d735df527d57715d3f39da607c",
+      "bytes": 155809
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-sygnalizacja-wysilek-czy-ostrzezenie-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "0604e2c0ffc003c9d14de58bf5776e900c653e96ad14f9e28e5ed83eec8adcf5",
+      "bytes": 52265
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-sygnalizacja-wysilek-czy-ostrzezenie-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "0604e2c0ffc003c9d14de58bf5776e900c653e96ad14f9e28e5ed83eec8adcf5",
+      "bytes": 52265
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-sygnalizacja-wysilek-czy-ostrzezenie-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "40af19b08d54cfaee6554f46daa3b71229f8ad2befbc03572aafde8d7a9ad71b",
+      "bytes": 65984
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-sygnalizacja-wysilek-czy-ostrzezenie-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "40af19b08d54cfaee6554f46daa3b71229f8ad2befbc03572aafde8d7a9ad71b",
+      "bytes": 65984
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-sygnalizacja-wysilek-czy-ostrzezenie-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "6f0c6b5e62fe86f033cffa76d7258c73a2a1627f6c540dd95ed5215b62f1583a",
+      "bytes": 157783
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-sygnalizacja-wysilek-czy-ostrzezenie-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "6f0c6b5e62fe86f033cffa76d7258c73a2a1627f6c540dd95ed5215b62f1583a",
+      "bytes": 157783
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-cudzy-plan-kontra-wlasny-notes-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ab1bb89db1fca34e940278806c0076f9eb4ce440240f087775175e171a1eb326",
+      "bytes": 61025
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-cudzy-plan-kontra-wlasny-notes-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ab1bb89db1fca34e940278806c0076f9eb4ce440240f087775175e171a1eb326",
+      "bytes": 61025
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-cudzy-plan-kontra-wlasny-notes-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "0e6ddd0cd34e431ffe0c0bea1a090deaac1d7490599832c123704b9d1a06c899",
+      "bytes": 76198
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-cudzy-plan-kontra-wlasny-notes-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "0e6ddd0cd34e431ffe0c0bea1a090deaac1d7490599832c123704b9d1a06c899",
+      "bytes": 76198
+    },
+    {
+      "path": "assets/jak-zaczac-na-silowni-po-50-cudzy-plan-kontra-wlasny-notes-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "54e099e59248580079401efed7b2c18f73c3a28c395afcfe44cfebd18afe7563",
+      "bytes": 171190
+    },
+    {
+      "path": "_site/assets/jak-zaczac-na-silowni-po-50-cudzy-plan-kontra-wlasny-notes-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "54e099e59248580079401efed7b2c18f73c3a28c395afcfe44cfebd18afe7563",
+      "bytes": 171190
+    }
+  ],
+  "files_count": 95
+}

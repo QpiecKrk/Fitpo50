@@ -79,9 +79,9 @@ section: "Ciekawe"
   section: "Ciekawe"
   summary: "Co naprawdę pokazało badanie WHI i jak dziś podejść do HRT po 50-tce. Fakty, ryzyka i pytania do lekarza przed decyzją."
 - url: https://fitpo50.pl/jak-zaczac-na-silowni-po-50.html
-  title: "Jak zacząć na siłowni po 50-tce: pierwszy plan | FitPo50"
+  title: "Jak zacząć na siłowni po 50-tce? Bezpieczny plan na 4 tygodnie | FitPo50"
   section: "Ruch"
-  summary: "Jak zacząć na siłowni po 50-tce? Sprawdź, jak przełamać opór, przygotować pierwszy trening i wejść na siłownię bez chaosu."
+  summary: "Pierwszy raz na siłowni po 50? Plan 4 tygodni: co zabrać, rozgrzewka, maszyny, lekki ciężar i kiedy przerwać. Co zrobić jutro na pierwszym treningu."
 - url: https://fitpo50.pl/jedz-wiecej-po-50.html
   title: "Jedz więcej po 50-tce: dlaczego niedojadanie szkodzi | FitPo50"
   section: "Dieta & Jedzenie"

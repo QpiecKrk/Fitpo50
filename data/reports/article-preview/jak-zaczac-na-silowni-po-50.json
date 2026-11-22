@@ -1,41 +1,41 @@
 {
   "version": 3,
   "status": "PREVIEW_READY",
-  "generated_at": "2026-10-03T07:22:23.957Z",
-  "reviewed_at": "2026-10-03T08:16:44.943Z",
+  "generated_at": "2026-11-22T06:34:36+01:00",
+  "reviewed_at": null,
   "slug": "jak-zaczac-na-silowni-po-50",
-  "html_sha256": "25c90bddb3340698de2bfaf2b58b00dc9fe2728b1348ddb1f3b81aa52886ef03",
-  "site_html_sha256": "25c90bddb3340698de2bfaf2b58b00dc9fe2728b1348ddb1f3b81aa52886ef03",
-  "pdf_sha256": "4c10844484af5e21b08959895a67154558e08fd88ff2d2aaa5f03bf89fc87b5d",
-  "site_pdf_sha256": "4c10844484af5e21b08959895a67154558e08fd88ff2d2aaa5f03bf89fc87b5d",
+  "html_sha256": "7b472f74e06affac54a3aa23eb02bf0c18625c5dcdb45c3ac5707c5e027a1e2b",
+  "site_html_sha256": "7b472f74e06affac54a3aa23eb02bf0c18625c5dcdb45c3ac5707c5e027a1e2b",
+  "pdf_sha256": "949a02f19ca1ed8ac6e253ad385f7edae68a5733fcd491665f76f6ca5b1afc90",
+  "site_pdf_sha256": "949a02f19ca1ed8ac6e253ad385f7edae68a5733fcd491665f76f6ca5b1afc90",
   "technical_review": {
     "status": "TECHNICAL_PASS",
-    "completed_at": "2026-10-03T07:22:23.957Z",
+    "completed_at": "2026-11-22T06:34:36+01:00",
     "errors": []
   },
   "html": {
-    "semantic_tables": 0
+    "semantic_tables": 3
   },
   "artifacts": {
     "html_source": {
       "file": "jak-zaczac-na-silowni-po-50.html",
-      "sha256": "25c90bddb3340698de2bfaf2b58b00dc9fe2728b1348ddb1f3b81aa52886ef03",
-      "bytes": 39295
+      "sha256": "7b472f74e06affac54a3aa23eb02bf0c18625c5dcdb45c3ac5707c5e027a1e2b",
+      "bytes": 94448
     },
     "html_site": {
       "file": "_site/jak-zaczac-na-silowni-po-50.html",
-      "sha256": "25c90bddb3340698de2bfaf2b58b00dc9fe2728b1348ddb1f3b81aa52886ef03",
-      "bytes": 39295
+      "sha256": "7b472f74e06affac54a3aa23eb02bf0c18625c5dcdb45c3ac5707c5e027a1e2b",
+      "bytes": 94448
     },
     "pdf_source": {
       "file": "assets/pdf/jak-zaczac-na-silowni-po-50.pdf",
-      "sha256": "4c10844484af5e21b08959895a67154558e08fd88ff2d2aaa5f03bf89fc87b5d",
-      "bytes": 819486
+      "sha256": "949a02f19ca1ed8ac6e253ad385f7edae68a5733fcd491665f76f6ca5b1afc90",
+      "bytes": 876799
     },
     "pdf_site": {
       "file": "_site/assets/pdf/jak-zaczac-na-silowni-po-50.pdf",
-      "sha256": "4c10844484af5e21b08959895a67154558e08fd88ff2d2aaa5f03bf89fc87b5d",
-      "bytes": 819486
+      "sha256": "949a02f19ca1ed8ac6e253ad385f7edae68a5733fcd491665f76f6ca5b1afc90",
+      "bytes": 876799
     }
   },
   "views": {
@@ -46,7 +46,7 @@
         "height": 1000
       },
       "screenshot_file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/desktop.png",
-      "screenshot_sha256": "a1b8824f29373c40777c3009b33396a9e8d9297fa173e94f769ab369793cc72f",
+      "screenshot_sha256": "84eb7475ab0be0b31c1f78277bcaed59d53adffaa7f3d6f11ec5a0c042319ea0",
       "errors": []
     },
     "mobile": {
@@ -56,7 +56,7 @@
         "height": 844
       },
       "screenshot_file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/mobile.png",
-      "screenshot_sha256": "17960a00ac8dd98b447d3c58e9bcacb13451b6aa2cf38c950f86383765a7cd8a",
+      "screenshot_sha256": "5e0719beb8088a49418683e759e6e72412dc77ff36e32b931919dc198e10b9ae",
       "errors": []
     }
   },
@@ -65,298 +65,391 @@
       "placement": "hero",
       "role": "hero",
       "heading": "",
-      "context": "RUCH 5 min czytania Aktualizacja: 03.10.2026 Jak zacząć na siłowni po 50: prosty plan bez chaosu i bólu WIEK TO DOŚWIADCZENIE. SIŁOWNIA JEST DLA CIEBIE.",
-      "alt": "Zadowolony 50-latek wchodzący na siłownię z plecaczkiem",
+      "context": "RUCH 27 min czytania Jak zacząć na siłowni po 50-tce? Bezpieczny plan na 4 tygodnie Na pierwszym treningu wygrywa technika i lekki ciężar, nie rekord.",
+      "alt": "Nowoczesna grafika techniczna: uśmiechnięta kobieta po pięćdziesiątce na suwnicy siedzącej, z półprzezroczystą pozycją startową, kropkowanym torem ruchu kolan i podświetlonymi mięśniami ud. W powiększeniu bolec w najlżejszej płycie. Obok mężczyzna z notesem pokazuje kciuk w górę, a po prawej pięć ikon prostych ruchów w pętli i cztery rosnące bloki tygodni.",
       "caption": "",
       "technical_status": "PASS",
       "variants": {
         "avif": {
-          "file": "assets/poczatek-hero.avif",
-          "sha256": "491e7ff1e40be9084d014f42985f2c587942b3e89e1ea7edffa6f4d8bea4e197",
-          "bytes": 60587,
+          "file": "assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.avif",
+          "sha256": "0169d2e1d9d85c0b7bd5bb3c6a2dd6d6cbe1e28e388a6b637ef51e75268a7087",
+          "bytes": 60313,
           "status": "PASS"
         },
         "webp": {
-          "file": "assets/poczatek-hero.webp",
-          "sha256": "5831a52f79242415f0f2e54d28e6b4310b0b2b4adc3b012f7ecaadc3ffca0977",
-          "bytes": 117428,
+          "file": "assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.webp",
+          "sha256": "74f2dccb8cf42d1223705e92883f02f32607035af756ac65b026e89450af74f5",
+          "bytes": 77166,
           "status": "PASS"
         },
         "jpg": {
-          "file": "assets/poczatek-hero.jpg",
-          "sha256": "c14cc9262b6787b5a85b29ecaa0d8208bc3d8566156de90453e2a479d2ab23c1",
-          "bytes": 338135,
+          "file": "assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.jpg",
+          "sha256": "1e3b51e5a87f714ce6e35aa7c16bb6bf2793bfcc74b16aa5a2629c206674450d",
+          "bytes": 169851,
           "status": "PASS"
         }
       },
       "errors": [],
-      "inventory_sha256": "ecacf60bb83d61aa257409a96c62ac131429c6f10fe15443e2f5756563ec9437"
+      "inventory_sha256": "c3e705968542817509f811216d043ac3c5a19d786d20d84175a807a29d8f4ad8"
     },
     {
-      "placement": "content:2:co-daje-trening-silowy-po-50-tce",
+      "placement": "content:2:po-co-silownia-po-50-i-ile-ruchu-zalecaja-wytycz",
       "role": "content",
-      "heading": "Co daje trening siłowy po 50-tce?",
-      "context": "Masz ponad 50 lat i myślisz o siłowni. Albo już o niej myślisz od jakiegoś czasu, ale coś Cię powstrzymuje. Wiek? Wstyd? Poczucie, że to nie miejsce dla Ciebie? Ten artykuł jest właśnie dla Ciebie — i obiecuję, że po jego przeczytaniu te bariery będą wyglądać znacznie mniej groźnie. Szybka odpowiedź Start na siłowni po 50-tce powinien być prosty: 2-3 treningi tygodniowo, ruchy podstawowe i umiarkowane obciążenia. Przez pierwsze 4 tygodnie skup się na technice i regularności, nie na rekordach. Jeśli ćwiczenie wywołuje ból stawu, przerwij serię i zmień ruch lub obciążenie. Silny ból, obrzęk, uraz albo nasilanie się objawów wymaga oceny medycznej zamiast czekania według sztywnego terminu. Kluczowe wnioski Bezpieczny start opiera się na nauce techniki, umiarkowanej objętości i zapisywaniu obci",
-      "alt": "Kobieta i mężczyzna po 50-tce trenują siłowo na maszynach i z hantlami",
-      "caption": "Regularny trening siłowy pomaga po 50-tce utrzymać mięśnie, siłę i sprawność potrzebną w codziennym życiu.",
+      "heading": "Po co siłownia po 50 i ile ruchu zalecają wytyczne?",
+      "context": "Jak zacząć na siłowni po 50, jeśli nigdy tam nie byłeś albo wracasz po latach przerwy? Siłownia po 50 to przede wszystkim 2–3 krótkie treningi całego ciała w tygodniu, bardzo lekki ciężar i nauka kilku maszyn. Ten przewodnik prowadzi przez wszystko po kolei: kto powinien najpierw porozmawiać z lekarzem, jak wybrać klub i co spakować, co zrobić krok po kroku na pierwszym treningu, jak ustawić maszynę i dobrać ciężar, jak wygląda plan na 4 tygodnie oraz jak odróżnić zakwasy od sygnału ostrzegawczego. To nie jest plan kulturysty ani plan leczenia. Przy nadciśnieniu, chorobie serca lub świeżym urazie najpierw ustal zakres ruchu z lekarzem. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów całego ciała w tygodniu, z dniem przerwy, a trzeci dodaj, gdy między treningami wraca swoboda. Pr",
+      "alt": "Grafika techniczna w przekroju klatki schodowej bloku zimą: uśmiechnięty mężczyzna po pięćdziesiątce wnosi zakupy i małą choinkę, kobieta niesie sanki. Na udach mężczyzny podświetlone mięśnie i kropkowany tor ruchu kolana, w lupie schematyczne włókna mięśnia, na półpiętrze nieczynna winda.",
+      "caption": "Najszybciej słabną mięśnie nóg, a to one wnoszą zakupy, gdy winda nie działa. Dlatego pierwszym ćwiczeniem w planie jest suwnica albo przysiad do ławki.",
       "technical_status": "PASS",
       "variants": {
         "avif": {
-          "file": "assets/silownia-korzysci-50plus-20260930.avif",
-          "sha256": "f04739adce6f984de95409994bacc3d6878d8b4e78b71830937da8f8a534e5a7",
-          "bytes": 50959,
+          "file": "assets/jak-zaczac-na-silowni-po-50-schody-sila-nog-zimowe-zakupy-v1.avif",
+          "sha256": "c0b357729fd96e964d0eb8276df59408762df5c0d554ffe32afa4b2f04746547",
+          "bytes": 58651,
           "status": "PASS"
         },
         "webp": {
-          "file": "assets/silownia-korzysci-50plus-20260930.webp",
-          "sha256": "e75d15f1207c7cfde7d1cc3861c2f8afff1c5c275602a3c1a846ff4d3d5d66db",
-          "bytes": 87358,
+          "file": "assets/jak-zaczac-na-silowni-po-50-schody-sila-nog-zimowe-zakupy-v1.webp",
+          "sha256": "2a724654920b1ffcc855818339f4c5a437ac9a2cc97acae21ac9e1aa0b8cf72b",
+          "bytes": 73310,
           "status": "PASS"
         },
         "jpg": {
-          "file": "assets/silownia-korzysci-50plus-20260930.jpg",
-          "sha256": "024d48e498131443e604f5520caf23368aaf8554f0453ea0fb38d643f8eb5c65",
-          "bytes": 168395,
+          "file": "assets/jak-zaczac-na-silowni-po-50-schody-sila-nog-zimowe-zakupy-v1.jpg",
+          "sha256": "2a1469334234a69878ed480103ab7c60591d4dbd8884795cd2fbe76aa480da7d",
+          "bytes": 174406,
           "status": "PASS"
         }
       },
       "errors": [],
-      "inventory_sha256": "5273fb88a38053bed7ed8e3f72a371485af1c3d5accb2bc5355b2b62455b631b"
+      "inventory_sha256": "12893d88c687c0293cc1eadf373d2a5703dcce9c78dffbacd857f1bb86478a94"
     },
     {
-      "placement": "content:3:prawda-o-silowni-ktorej-nikt-ci-nie-powie",
+      "placement": "content:3:czy-przed-pierwszym-treningiem-trzeba-isc-do-lek",
       "role": "content",
-      "heading": "Prawda o siłowni, której nikt Ci nie powie?",
-      "context": "Masz ponad 50 lat i myślisz o siłowni. Albo już o niej myślisz od jakiegoś czasu, ale coś Cię powstrzymuje. Wiek? Wstyd? Poczucie, że to nie miejsce dla Ciebie? Ten artykuł jest właśnie dla Ciebie — i obiecuję, że po jego przeczytaniu te bariery będą wyglądać znacznie mniej groźnie. Szybka odpowiedź Start na siłowni po 50-tce powinien być prosty: 2-3 treningi tygodniowo, ruchy podstawowe i umiarkowane obciążenia. Przez pierwsze 4 tygodnie skup się na technice i regularności, nie na rekordach. Jeśli ćwiczenie wywołuje ból stawu, przerwij serię i zmień ruch lub obciążenie. Silny ból, obrzęk, uraz albo nasilanie się objawów wymaga oceny medycznej zamiast czekania według sztywnego terminu. Kluczowe wnioski Bezpieczny start opiera się na nauce techniki, umiarkowanej objętości i zapisywaniu obci",
-      "alt": "Osoby w różnym wieku spokojnie ćwiczą obok siebie w przyjaznej siłowni",
-      "caption": "Większość ćwiczących skupia się na własnym planie, dlatego pierwsza wizyta zwykle okazuje się mniej stresująca niż oczekiwano.",
+      "heading": "Czy przed pierwszym treningiem trzeba iść do lekarza?",
+      "context": "Jak zacząć na siłowni po 50, jeśli nigdy tam nie byłeś albo wracasz po latach przerwy? Siłownia po 50 to przede wszystkim 2–3 krótkie treningi całego ciała w tygodniu, bardzo lekki ciężar i nauka kilku maszyn. Ten przewodnik prowadzi przez wszystko po kolei: kto powinien najpierw porozmawiać z lekarzem, jak wybrać klub i co spakować, co zrobić krok po kroku na pierwszym treningu, jak ustawić maszynę i dobrać ciężar, jak wygląda plan na 4 tygodnie oraz jak odróżnić zakwasy od sygnału ostrzegawczego. To nie jest plan kulturysty ani plan leczenia. Przy nadciśnieniu, chorobie serca lub świeżym urazie najpierw ustal zakres ruchu z lekarzem. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów całego ciała w tygodniu, z dniem przerwy, a trzeci dodaj, gdy między treningami wraca swoboda. Pr",
+      "alt": "Grafika techniczna zimowego parku z góry: uśmiechnięta kobieta po pięćdziesiątce odhacza pytania na podkładce przy drogowskazie, mężczyzna wskazuje dwie ścieżki. Turkusowa prowadzi prosto do siłowni, koralowa przez przychodnię i łączy się z pierwszą przy tych samych drzwiach.",
+      "caption": "Zdrowa osoba, która na wszystkie pytania PAR-Q+ odpowiada „nie”, może zacząć lekko. Po latach bez ruchu albo przy chorobie droga wiedzie najpierw przez lekarza, ale prowadzi do tego samego celu.",
       "technical_status": "PASS",
       "variants": {
         "avif": {
-          "file": "assets/silownia-atmosfera-bez-obaw-20260930.avif",
-          "sha256": "bc83b7fac95e1239c1917f53144e765b3369df21059ee3ab0152597b1b0cde9a",
-          "bytes": 48616,
+          "file": "assets/jak-zaczac-na-silowni-po-50-rozwidlenie-par-q-przed-startem-v1.avif",
+          "sha256": "d1cad15c833a8c17d665954bc3302cec8b61ecaf74c0bcce379a25c91fdd80d5",
+          "bytes": 52753,
           "status": "PASS"
         },
         "webp": {
-          "file": "assets/silownia-atmosfera-bez-obaw-20260930.webp",
-          "sha256": "455d3935d8292f712338141320e1de5c7ef3f75c3b11258ae719d29c2bc635a1",
-          "bytes": 83484,
+          "file": "assets/jak-zaczac-na-silowni-po-50-rozwidlenie-par-q-przed-startem-v1.webp",
+          "sha256": "3bb091163c95f55318adde622926368f52bea187e785ae495775103476dad895",
+          "bytes": 65522,
           "status": "PASS"
         },
         "jpg": {
-          "file": "assets/silownia-atmosfera-bez-obaw-20260930.jpg",
-          "sha256": "562b6744122087f87067c217bc5b3e9582a4972f270545a53cf000caef2af25e",
-          "bytes": 161817,
+          "file": "assets/jak-zaczac-na-silowni-po-50-rozwidlenie-par-q-przed-startem-v1.jpg",
+          "sha256": "88f1416748208334f79fcb730f8cd9628427536ebc90908df3843f0d36a46995",
+          "bytes": 157818,
           "status": "PASS"
         }
       },
       "errors": [],
-      "inventory_sha256": "06280e542d6c38b3c7a509f22f14425dc56cf647d9b3bbbb7a7cf26ac52fa92e"
+      "inventory_sha256": "d86a530bfc487c2a52088ce6d81c1cebd81d3817d14dc56a045ab238820e88e7"
     },
     {
-      "placement": "content:4:pierwszy-krok-trener-personalny-jeden-raz-wystar",
+      "placement": "content:4:jak-wybrac-silownie-i-co-zabrac-na-pierwsza-wizy",
       "role": "content",
-      "heading": "Pierwszy krok: trener personalny — jeden raz wystarczy?",
-      "context": "Masz ponad 50 lat i myślisz o siłowni. Albo już o niej myślisz od jakiegoś czasu, ale coś Cię powstrzymuje. Wiek? Wstyd? Poczucie, że to nie miejsce dla Ciebie? Ten artykuł jest właśnie dla Ciebie — i obiecuję, że po jego przeczytaniu te bariery będą wyglądać znacznie mniej groźnie. Szybka odpowiedź Start na siłowni po 50-tce powinien być prosty: 2-3 treningi tygodniowo, ruchy podstawowe i umiarkowane obciążenia. Przez pierwsze 4 tygodnie skup się na technice i regularności, nie na rekordach. Jeśli ćwiczenie wywołuje ból stawu, przerwij serię i zmień ruch lub obciążenie. Silny ból, obrzęk, uraz albo nasilanie się objawów wymaga oceny medycznej zamiast czekania według sztywnego terminu. Kluczowe wnioski Bezpieczny start opiera się na nauce techniki, umiarkowanej objętości i zapisywaniu obci",
-      "alt": "Trener ustawia maszynę dla kobiety rozpoczynającej ćwiczenia po 50-tce",
-      "caption": "Jedna dobrze wykorzystana konsultacja może nauczyć ustawiania maszyn, podstaw techniki i bezpiecznego doboru obciążenia.",
+      "heading": "Jak wybrać siłownię i co zabrać na pierwszą wizytę?",
+      "context": "Jak zacząć na siłowni po 50, jeśli nigdy tam nie byłeś albo wracasz po latach przerwy? Siłownia po 50 to przede wszystkim 2–3 krótkie treningi całego ciała w tygodniu, bardzo lekki ciężar i nauka kilku maszyn. Ten przewodnik prowadzi przez wszystko po kolei: kto powinien najpierw porozmawiać z lekarzem, jak wybrać klub i co spakować, co zrobić krok po kroku na pierwszym treningu, jak ustawić maszynę i dobrać ciężar, jak wygląda plan na 4 tygodnie oraz jak odróżnić zakwasy od sygnału ostrzegawczego. To nie jest plan kulturysty ani plan leczenia. Przy nadciśnieniu, chorobie serca lub świeżym urazie najpierw ustal zakres ruchu z lekarzem. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów całego ciała w tygodniu, z dniem przerwy, a trzeci dodaj, gdy między treningami wraca swoboda. Pr",
+      "alt": "Grafika techniczna z góry: uśmiechnięty mężczyzna z siwą brodą pakuje torbę w przedpokoju, nad nią rozstrzelony schemat przedmiotów: buty, ręcznik, woda, kłódka, notes z ikonami ruchów, lista pytań i worek na zimowe buty. Kobieta podaje mu notes i rozmawia przez telefon z klubem.",
+      "caption": "Na pierwszą wizytę wystarczą buty na zmianę, ręcznik, woda, kłódka i kartka z planem. Ważniejszy od sprzętu jest telefon do klubu: pytanie o instruktaż, spokojne godziny, windę i maszyny z prowadzeniem.",
       "technical_status": "PASS",
       "variants": {
         "avif": {
-          "file": "assets/silownia-trener-pierwsza-wizyta-20260930.avif",
-          "sha256": "ccd2421b1c0e487e81585177eda44c4d135aa77a9f4e6854d540bcf08533d801",
-          "bytes": 48728,
+          "file": "assets/jak-zaczac-na-silowni-po-50-torba-rozlozona-jak-schemat-v1.avif",
+          "sha256": "8346f1a856023886183be29b65e08cbb09d39cf4fa7acb462cf4b9d462da82b4",
+          "bytes": 63872,
           "status": "PASS"
         },
         "webp": {
-          "file": "assets/silownia-trener-pierwsza-wizyta-20260930.webp",
-          "sha256": "ccc823b70f4b02f2147598ef235be09338582f7d885797fe5534f2e58952baaa",
-          "bytes": 83252,
+          "file": "assets/jak-zaczac-na-silowni-po-50-torba-rozlozona-jak-schemat-v1.webp",
+          "sha256": "7738e9507a4a59a004563a2004670d6a2e77e82b2414dc4373e0c0241f4a84bd",
+          "bytes": 77006,
           "status": "PASS"
         },
         "jpg": {
-          "file": "assets/silownia-trener-pierwsza-wizyta-20260930.jpg",
-          "sha256": "f395eb4fc6f389654d354c621cca1eb7d2af813718e68f89c689d62f7df0e599",
-          "bytes": 163920,
+          "file": "assets/jak-zaczac-na-silowni-po-50-torba-rozlozona-jak-schemat-v1.jpg",
+          "sha256": "701033a70754c42cb7faa716a27420c7e7d4e6046314f9b9a7ed47a18321f1e0",
+          "bytes": 183221,
           "status": "PASS"
         }
       },
       "errors": [],
-      "inventory_sha256": "67a3f622baad3adf4fab7534a135efc90e80d9336155f00c361e8521975c7d4f"
+      "inventory_sha256": "3105dd4faa75e603a70f395e209bfe6ec680cae94a2ca29fed249d0c6ae9d8f0"
     },
     {
-      "placement": "content:5:ubierz-sie-tak-zeby-dobrze-sie-czuc",
+      "placement": "content:5:pierwszy-trening-krok-po-kroku-co-zrobic-jutro",
       "role": "content",
-      "heading": "Ubierz się tak, żeby dobrze się czuć?",
-      "context": "Masz ponad 50 lat i myślisz o siłowni. Albo już o niej myślisz od jakiegoś czasu, ale coś Cię powstrzymuje. Wiek? Wstyd? Poczucie, że to nie miejsce dla Ciebie? Ten artykuł jest właśnie dla Ciebie — i obiecuję, że po jego przeczytaniu te bariery będą wyglądać znacznie mniej groźnie. Szybka odpowiedź Start na siłowni po 50-tce powinien być prosty: 2-3 treningi tygodniowo, ruchy podstawowe i umiarkowane obciążenia. Przez pierwsze 4 tygodnie skup się na technice i regularności, nie na rekordach. Jeśli ćwiczenie wywołuje ból stawu, przerwij serię i zmień ruch lub obciążenie. Silny ból, obrzęk, uraz albo nasilanie się objawów wymaga oceny medycznej zamiast czekania według sztywnego terminu. Kluczowe wnioski Bezpieczny start opiera się na nauce techniki, umiarkowanej objętości i zapisywaniu obci",
-      "alt": "Kobieta po 50-tce w wygodnym stroju przygotowana do wejścia na siłownię",
-      "caption": "Na początek wystarczą wygodne ubrania i stabilne buty; strój ma ułatwiać ruch i dawać poczucie swobody.",
+      "heading": "Pierwszy trening krok po kroku: co zrobić jutro?",
+      "context": "Jak zacząć na siłowni po 50, jeśli nigdy tam nie byłeś albo wracasz po latach przerwy? Siłownia po 50 to przede wszystkim 2–3 krótkie treningi całego ciała w tygodniu, bardzo lekki ciężar i nauka kilku maszyn. Ten przewodnik prowadzi przez wszystko po kolei: kto powinien najpierw porozmawiać z lekarzem, jak wybrać klub i co spakować, co zrobić krok po kroku na pierwszym treningu, jak ustawić maszynę i dobrać ciężar, jak wygląda plan na 4 tygodnie oraz jak odróżnić zakwasy od sygnału ostrzegawczego. To nie jest plan kulturysty ani plan leczenia. Przy nadciśnieniu, chorobie serca lub świeżym urazie najpierw ustal zakres ruchu z lekarzem. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów całego ciała w tygodniu, z dniem przerwy, a trzeci dodaj, gdy między treningami wraca swoboda. Pr",
+      "alt": "Grafika techniczna, plan sali z góry: kropkowana trasa ze strzałkami od szatni przez rowerek i pięć stanowisk z ikonami ruchów do ławki z notesem i wyjścia. Na trasie osoby po pięćdziesiątce ćwiczą, rozgrzewają się i zapisują wyniki.",
+      "caption": "Stała trasa zdejmuje z głowy decyzje na sali: po kilku minutach rozgrzewki robisz pięć ruchów w tej samej kolejności, z przerwą przy każdym stanowisku, i zapisujesz wynik przed wyjściem.",
       "technical_status": "PASS",
       "variants": {
         "avif": {
-          "file": "assets/silownia-wygodny-stroj-20260930.avif",
-          "sha256": "6d54caa8e1555a422151c617bf5b76ac1c37a07f41689c0b34b32f36e074b8b8",
-          "bytes": 30091,
+          "file": "assets/jak-zaczac-na-silowni-po-50-karta-pierwszego-treningu-plan-sali-v1.avif",
+          "sha256": "c36600a9ce02b568884e5e082b196080b9e6ef7c8efa12a0bc690757f47cc246",
+          "bytes": 54974,
           "status": "PASS"
         },
         "webp": {
-          "file": "assets/silownia-wygodny-stroj-20260930.webp",
-          "sha256": "8b8e1a1407afb93f16b5ddacc641d1716e4c775115cbfb713e91b80addab489b",
-          "bytes": 53282,
+          "file": "assets/jak-zaczac-na-silowni-po-50-karta-pierwszego-treningu-plan-sali-v1.webp",
+          "sha256": "b35f1c50880bba83e8628c819b545ffe021effbe5a334393498738520e536553",
+          "bytes": 67184,
           "status": "PASS"
         },
         "jpg": {
-          "file": "assets/silownia-wygodny-stroj-20260930.jpg",
-          "sha256": "1c0cfd8487b8f0d2af98ce77b1319bc030a20124fef6746f81ca780f8d8638b1",
-          "bytes": 122062,
+          "file": "assets/jak-zaczac-na-silowni-po-50-karta-pierwszego-treningu-plan-sali-v1.jpg",
+          "sha256": "53a784d928e37bed2647d8c1056785febe30b8f6e727a6b751b20ef61d30227f",
+          "bytes": 163481,
           "status": "PASS"
         }
       },
       "errors": [],
-      "inventory_sha256": "2fe58064e303085e6ee0b2cd8c5c56745b77e9babb4e1ba19a0cf877cb912d2c"
+      "inventory_sha256": "8484a99fac42f5b5ae4d998193842102ad452b48d26f9f53214a05c1d2a15c80"
     },
     {
-      "placement": "content:6:plan-na-pierwsze-4-tygodnie-prosty-jak-budowa-ce",
+      "placement": "content:6:jak-dobrac-bardzo-lekki-ciezar-na-pierwszym-tren",
       "role": "content",
-      "heading": "Plan na pierwsze 4 tygodnie — prosty jak budowa cepa?",
-      "context": "Masz ponad 50 lat i myślisz o siłowni. Albo już o niej myślisz od jakiegoś czasu, ale coś Cię powstrzymuje. Wiek? Wstyd? Poczucie, że to nie miejsce dla Ciebie? Ten artykuł jest właśnie dla Ciebie — i obiecuję, że po jego przeczytaniu te bariery będą wyglądać znacznie mniej groźnie. Szybka odpowiedź Start na siłowni po 50-tce powinien być prosty: 2-3 treningi tygodniowo, ruchy podstawowe i umiarkowane obciążenia. Przez pierwsze 4 tygodnie skup się na technice i regularności, nie na rekordach. Jeśli ćwiczenie wywołuje ból stawu, przerwij serię i zmień ruch lub obciążenie. Silny ból, obrzęk, uraz albo nasilanie się objawów wymaga oceny medycznej zamiast czekania według sztywnego terminu. Kluczowe wnioski Bezpieczny start opiera się na nauce techniki, umiarkowanej objętości i zapisywaniu obci",
-      "alt": "Para po 50-tce wykonuje prosty trening i zapisuje postępy w notesie",
-      "caption": "W pierwszych tygodniach najważniejsze są regularność, opanowanie ruchów i spokojne zwiększanie liczby serii lub obciążenia.",
+      "heading": "Jak dobrać bardzo lekki ciężar na pierwszym treningu?",
+      "context": "Jak zacząć na siłowni po 50, jeśli nigdy tam nie byłeś albo wracasz po latach przerwy? Siłownia po 50 to przede wszystkim 2–3 krótkie treningi całego ciała w tygodniu, bardzo lekki ciężar i nauka kilku maszyn. Ten przewodnik prowadzi przez wszystko po kolei: kto powinien najpierw porozmawiać z lekarzem, jak wybrać klub i co spakować, co zrobić krok po kroku na pierwszym treningu, jak ustawić maszynę i dobrać ciężar, jak wygląda plan na 4 tygodnie oraz jak odróżnić zakwasy od sygnału ostrzegawczego. To nie jest plan kulturysty ani plan leczenia. Przy nadciśnieniu, chorobie serca lub świeżym urazie najpierw ustal zakres ruchu z lekarzem. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów całego ciała w tygodniu, z dniem przerwy, a trzeci dodaj, gdy między treningami wraca swoboda. Pr",
+      "alt": "Grafika techniczna: uśmiechnięta kobieta z krótkimi siwymi włosami wykonuje wyciskanie siedząc, z półprzezroczystą pozycją startową, strzałką ruchu i obłoczkiem wydechu. Obok pionowa skala wysiłku z suwakiem w środkowej strefie, instruktor przestawia bolec o jedną płytę.",
+      "caption": "Seria ma być umiarkowanie trudna, około 5–6 w skali 0–10, i kończyć się z zapasem kilku powtórzeń. Wydech przy wypychaniu i nieblokowane łokcie są tak samo ważne jak ciężar.",
       "technical_status": "PASS",
       "variants": {
         "avif": {
-          "file": "assets/silownia-plan-cztery-tygodnie-20260930.avif",
-          "sha256": "def9f3a652fdd1f28ed8032d5f27a43704e5420fc0a9bd199fc6700fbe323700",
-          "bytes": 51336,
+          "file": "assets/jak-zaczac-na-silowni-po-50-skala-wysilku-wyciskanie-siedzac-v1.avif",
+          "sha256": "596d7b912e4ece542e7a2b93f61c2fde3decff462ee1fb92ab429e33d2929e9e",
+          "bytes": 65408,
           "status": "PASS"
         },
         "webp": {
-          "file": "assets/silownia-plan-cztery-tygodnie-20260930.webp",
-          "sha256": "0a47b3dc4e629bbbacad80af929b7cc7e96001a309c0a358b53d662b056fe731",
-          "bytes": 87098,
+          "file": "assets/jak-zaczac-na-silowni-po-50-skala-wysilku-wyciskanie-siedzac-v1.webp",
+          "sha256": "1ead3fdea31c59aa794c65394531312ad98053acda051a53f9d540618d7131cc",
+          "bytes": 78758,
           "status": "PASS"
         },
         "jpg": {
-          "file": "assets/silownia-plan-cztery-tygodnie-20260930.jpg",
-          "sha256": "b24ce1aa92e80052cbfb1ee510a872dcc10647453863daddd7ffc4a5dcc2e046",
-          "bytes": 166749,
+          "file": "assets/jak-zaczac-na-silowni-po-50-skala-wysilku-wyciskanie-siedzac-v1.jpg",
+          "sha256": "1c14e9c364783cfedfa170ce203c08fe80c5b9cdf4c97ce2ecfba666fd308a07",
+          "bytes": 189251,
           "status": "PASS"
         }
       },
       "errors": [],
-      "inventory_sha256": "46fd8262e9d3d2396e0aa8f48f8f9ceb8aa880f91e7e0cff731bc5c4729c38c3"
+      "inventory_sha256": "e2680c57eca447642af6fe5e5e7d428449af48ade646adb51fd99bebe78e1596"
     },
     {
-      "placement": "content:7:co-zabrac-na-pierwsza-wizyte",
+      "placement": "content:7:jakie-cwiczenia-na-silowni-po-50-wybrac-na-start",
       "role": "content",
-      "heading": "Co zabrać na pierwszą wizytę?",
-      "context": "Masz ponad 50 lat i myślisz o siłowni. Albo już o niej myślisz od jakiegoś czasu, ale coś Cię powstrzymuje. Wiek? Wstyd? Poczucie, że to nie miejsce dla Ciebie? Ten artykuł jest właśnie dla Ciebie — i obiecuję, że po jego przeczytaniu te bariery będą wyglądać znacznie mniej groźnie. Szybka odpowiedź Start na siłowni po 50-tce powinien być prosty: 2-3 treningi tygodniowo, ruchy podstawowe i umiarkowane obciążenia. Przez pierwsze 4 tygodnie skup się na technice i regularności, nie na rekordach. Jeśli ćwiczenie wywołuje ból stawu, przerwij serię i zmień ruch lub obciążenie. Silny ból, obrzęk, uraz albo nasilanie się objawów wymaga oceny medycznej zamiast czekania według sztywnego terminu. Kluczowe wnioski Bezpieczny start opiera się na nauce techniki, umiarkowanej objętości i zapisywaniu obci",
-      "alt": "Buty ręcznik woda kłódka i torba przygotowane na pierwszą wizytę w siłowni",
-      "caption": "Buty, ręcznik, woda i kłódka wystarczą na pierwszą wizytę; resztę wyposażenia zapewnia zwykle klub.",
+      "heading": "Jakie ćwiczenia na siłowni po 50 wybrać na start?",
+      "context": "Jak zacząć na siłowni po 50, jeśli nigdy tam nie byłeś albo wracasz po latach przerwy? Siłownia po 50 to przede wszystkim 2–3 krótkie treningi całego ciała w tygodniu, bardzo lekki ciężar i nauka kilku maszyn. Ten przewodnik prowadzi przez wszystko po kolei: kto powinien najpierw porozmawiać z lekarzem, jak wybrać klub i co spakować, co zrobić krok po kroku na pierwszym treningu, jak ustawić maszynę i dobrać ciężar, jak wygląda plan na 4 tygodnie oraz jak odróżnić zakwasy od sygnału ostrzegawczego. To nie jest plan kulturysty ani plan leczenia. Przy nadciśnieniu, chorobie serca lub świeżym urazie najpierw ustal zakres ruchu z lekarzem. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów całego ciała w tygodniu, z dniem przerwy, a trzeci dodaj, gdy między treningami wraca swoboda. Pr",
+      "alt": "Grafika techniczna z pięcioma panelami: kobieta na suwnicy, mężczyzna przy wyciskaniu siedząc, kobieta przy wiosłowaniu linką, mężczyzna robi wznosy bioder i kobieta stoi stopa za stopą przy poręczy. Przy każdej postaci turkusowa pozycja startowa i przekreślony koralowy błąd.",
+      "caption": "Pięć ruchów obejmuje nogi, pchanie, przyciąganie, biodra z tułowiem i równowagę. Przy każdym obowiązuje ta sama zasada: wydech przy wysiłku i ruch bez blokowania stawów w pełnym wyproście.",
       "technical_status": "PASS",
       "variants": {
         "avif": {
-          "file": "assets/silownia-co-zabrac-20260930.avif",
-          "sha256": "c66ae740d97a1cca12a848ad3f446b505bbaa2db565c55a065a0febcec1beb52",
-          "bytes": 45195,
+          "file": "assets/jak-zaczac-na-silowni-po-50-piec-ruchow-i-czesty-blad-v1.avif",
+          "sha256": "ce3bcdeede3638cb992215befad4582d260e4340a6c61ebf0bfd5736737702d9",
+          "bytes": 56486,
           "status": "PASS"
         },
         "webp": {
-          "file": "assets/silownia-co-zabrac-20260930.webp",
-          "sha256": "ac1577a2c5c1977e9086e3d618b62f56112c439583c79c71686959838ca3f415",
-          "bytes": 78780,
+          "file": "assets/jak-zaczac-na-silowni-po-50-piec-ruchow-i-czesty-blad-v1.webp",
+          "sha256": "611316cd822fe73bfd595cd323907bdcf95f9ba6243738d11ba66dff0d4f52fd",
+          "bytes": 69200,
           "status": "PASS"
         },
         "jpg": {
-          "file": "assets/silownia-co-zabrac-20260930.jpg",
-          "sha256": "9ffaaa3d6c7672ca9737955e73c794eb89c0523ee7c4d6003cc5f6454c6bb9f6",
-          "bytes": 153354,
+          "file": "assets/jak-zaczac-na-silowni-po-50-piec-ruchow-i-czesty-blad-v1.jpg",
+          "sha256": "28cd77759d6a125266dc1a9557da42ba17c3ae560e7c36d8691a7363f1fcdb57",
+          "bytes": 153893,
           "status": "PASS"
         }
       },
       "errors": [],
-      "inventory_sha256": "dc0a0abc7a3fff92db2124d0abd3f4b2e377d5ba669c28658fb9d84fa21ce8a8"
+      "inventory_sha256": "7cc5fb2991d1695f39963e92870a61c6f766764b8b09ee0a10896cd2d94648a8"
     },
     {
-      "placement": "content:8:jedna-rzecz-ktorej-sie-nie-spodziewasz",
+      "placement": "content:8:jakie-cwiczenia-na-silowni-po-50-wybrac-na-start",
       "role": "content",
-      "heading": "Jedna rzecz, której się nie spodziewasz?",
-      "context": "Masz ponad 50 lat i myślisz o siłowni. Albo już o niej myślisz od jakiegoś czasu, ale coś Cię powstrzymuje. Wiek? Wstyd? Poczucie, że to nie miejsce dla Ciebie? Ten artykuł jest właśnie dla Ciebie — i obiecuję, że po jego przeczytaniu te bariery będą wyglądać znacznie mniej groźnie. Szybka odpowiedź Start na siłowni po 50-tce powinien być prosty: 2-3 treningi tygodniowo, ruchy podstawowe i umiarkowane obciążenia. Przez pierwsze 4 tygodnie skup się na technice i regularności, nie na rekordach. Jeśli ćwiczenie wywołuje ból stawu, przerwij serię i zmień ruch lub obciążenie. Silny ból, obrzęk, uraz albo nasilanie się objawów wymaga oceny medycznej zamiast czekania według sztywnego terminu. Kluczowe wnioski Bezpieczny start opiera się na nauce techniki, umiarkowanej objętości i zapisywaniu obci",
-      "alt": "Grupa osób po 50-tce rozmawia po wspólnym treningu na siłowni",
-      "caption": "Regularne wizyty mogą przynieść coś więcej niż sprawność: znajome twarze, rozmowy i poczucie przynależności.",
+      "heading": "Jakie ćwiczenia na siłowni po 50 wybrać na start?",
+      "context": "Jak zacząć na siłowni po 50, jeśli nigdy tam nie byłeś albo wracasz po latach przerwy? Siłownia po 50 to przede wszystkim 2–3 krótkie treningi całego ciała w tygodniu, bardzo lekki ciężar i nauka kilku maszyn. Ten przewodnik prowadzi przez wszystko po kolei: kto powinien najpierw porozmawiać z lekarzem, jak wybrać klub i co spakować, co zrobić krok po kroku na pierwszym treningu, jak ustawić maszynę i dobrać ciężar, jak wygląda plan na 4 tygodnie oraz jak odróżnić zakwasy od sygnału ostrzegawczego. To nie jest plan kulturysty ani plan leczenia. Przy nadciśnieniu, chorobie serca lub świeżym urazie najpierw ustal zakres ruchu z lekarzem. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów całego ciała w tygodniu, z dniem przerwy, a trzeci dodaj, gdy między treningami wraca swoboda. Pr",
+      "alt": "Grafika techniczna suwnicy z bliska: wysoki mężczyzna po pięćdziesiątce siada na maszynie, instruktorka pokazuje dźwignię oparcia. Pięć lup pokazuje dźwignię, stopy na platformie, kąt kolana, uchwyty z blokadą i bolec w lekkiej płycie.",
+      "caption": "Siedzisko, oparcie i stopy ustawia się przed pierwszym powtórzeniem, a numer ustawienia warto zapisać. Kolana nie blokują się w pełnym wyproście, a miednica zostaje na siedzisku.",
       "technical_status": "PASS",
       "variants": {
         "avif": {
-          "file": "assets/silownia-spolecznosc-20260930.avif",
-          "sha256": "c1b951eb01726e3c943553add88521c0cf96386ffed24dbf9b22bad9edab38ac",
-          "bytes": 53358,
+          "file": "assets/jak-zaczac-na-silowni-po-50-ustawienie-suwnicy-lupy-v1.avif",
+          "sha256": "d021f13decd8fae278954781e41089fa80da180227e94794f3b6c46266c300ef",
+          "bytes": 62155,
           "status": "PASS"
         },
         "webp": {
-          "file": "assets/silownia-spolecznosc-20260930.webp",
-          "sha256": "16784c950b6e7d3cdd211ff6447f575626ecdfc214e56e28251a46edfdc11208",
-          "bytes": 91722,
+          "file": "assets/jak-zaczac-na-silowni-po-50-ustawienie-suwnicy-lupy-v1.webp",
+          "sha256": "ded3259aa885aa28993f4b1f85f0648e5962e6dd05abfa62af10a56c9a849cfb",
+          "bytes": 79258,
           "status": "PASS"
         },
         "jpg": {
-          "file": "assets/silownia-spolecznosc-20260930.jpg",
-          "sha256": "87a908b76c7039972e8b2d8b66e52394f33c11c5d677ca08af8f73340004ebe3",
-          "bytes": 173986,
+          "file": "assets/jak-zaczac-na-silowni-po-50-ustawienie-suwnicy-lupy-v1.jpg",
+          "sha256": "5ec5554aa1f686da61be1af598b6811b0a81656e1ac8d192bc2125c3e83008d3",
+          "bytes": 171324,
           "status": "PASS"
         }
       },
       "errors": [],
-      "inventory_sha256": "0657198a5fa93e97701471e7741e83fbf1cd2cf0717fff39425329bd5bc6577b"
+      "inventory_sha256": "b5a974acfa8ab0d1fbf433b4478eb7c647995682e8738538c47ef98f88db1fb7"
     },
     {
-      "placement": "content:9:podsumowanie-co-naprawde-stoi-na-drodze",
+      "placement": "content:9:plan-pierwszych-4-tygodni-tydzien-po-tygodniu",
       "role": "content",
-      "heading": "Podsumowanie — co naprawdę stoi na drodze?",
-      "context": "Masz ponad 50 lat i myślisz o siłowni. Albo już o niej myślisz od jakiegoś czasu, ale coś Cię powstrzymuje. Wiek? Wstyd? Poczucie, że to nie miejsce dla Ciebie? Ten artykuł jest właśnie dla Ciebie — i obiecuję, że po jego przeczytaniu te bariery będą wyglądać znacznie mniej groźnie. Szybka odpowiedź Start na siłowni po 50-tce powinien być prosty: 2-3 treningi tygodniowo, ruchy podstawowe i umiarkowane obciążenia. Przez pierwsze 4 tygodnie skup się na technice i regularności, nie na rekordach. Jeśli ćwiczenie wywołuje ból stawu, przerwij serię i zmień ruch lub obciążenie. Silny ból, obrzęk, uraz albo nasilanie się objawów wymaga oceny medycznej zamiast czekania według sztywnego terminu. Kluczowe wnioski Bezpieczny start opiera się na nauce techniki, umiarkowanej objętości i zapisywaniu obci",
-      "alt": "Kobieta po 50-tce z torbą wchodzi po raz pierwszy do jasnej siłowni",
-      "caption": "Najtrudniejszy bywa pierwszy krok za drzwi klubu; później wystarczy prosty plan i konsekwentne, spokojne wizyty.",
+      "heading": "Plan pierwszych 4 tygodni tydzień po tygodniu",
+      "context": "Jak zacząć na siłowni po 50, jeśli nigdy tam nie byłeś albo wracasz po latach przerwy? Siłownia po 50 to przede wszystkim 2–3 krótkie treningi całego ciała w tygodniu, bardzo lekki ciężar i nauka kilku maszyn. Ten przewodnik prowadzi przez wszystko po kolei: kto powinien najpierw porozmawiać z lekarzem, jak wybrać klub i co spakować, co zrobić krok po kroku na pierwszym treningu, jak ustawić maszynę i dobrać ciężar, jak wygląda plan na 4 tygodnie oraz jak odróżnić zakwasy od sygnału ostrzegawczego. To nie jest plan kulturysty ani plan leczenia. Przy nadciśnieniu, chorobie serca lub świeżym urazie najpierw ustal zakres ruchu z lekarzem. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów całego ciała w tygodniu, z dniem przerwy, a trzeci dodaj, gdy między treningami wraca swoboda. Pr",
+      "alt": "Infografika w stylu grafiki technicznej: cztery niskie stopnie, na każdym osoby po pięćdziesiątce w ruchu, od nauki suwnicy z instruktorem po przestawienie bolca o najmniejszy krok po sprawdzeniu notesu. Obok przekreślona wysoka drabina, pod stopniami linia czasu z płatkami śniegu.",
+      "caption": "Plan pierwszego miesiąca to niskie stopnie, a nie drabina: nauka maszyn, druga seria, ewentualnie trzeci trening i dopiero potem, po spełnieniu warunku „2 za 2”, mały krok w górę ciężaru. To plan redakcyjny oparty na zasadzie lekkiego startu, a nie norma WHO.",
       "technical_status": "PASS",
       "variants": {
         "avif": {
-          "file": "assets/silownia-pierwszy-krok-20260930.avif",
-          "sha256": "79d43175acbb560e23774fed51350478cd3d50d05becdefefffdc4083dc3b482",
-          "bytes": 61030,
+          "file": "assets/jak-zaczac-na-silowni-po-50-plan-4-tygodni-niskie-schody-v1.avif",
+          "sha256": "692619fe347e43d522108edab3fa41ed980b94475d157396653cf0035629425d",
+          "bytes": 42791,
           "status": "PASS"
         },
         "webp": {
-          "file": "assets/silownia-pierwszy-krok-20260930.webp",
-          "sha256": "203a0b6b0847bb188cc73163c839394988d0b2636f1d5d915d0ee719b39bc0be",
-          "bytes": 103498,
+          "file": "assets/jak-zaczac-na-silowni-po-50-plan-4-tygodni-niskie-schody-v1.webp",
+          "sha256": "1b85b2a66b5ec4f7b505662f7d238ab1db7a0c33fdedfec99a128295972b9df2",
+          "bytes": 54174,
           "status": "PASS"
         },
         "jpg": {
-          "file": "assets/silownia-pierwszy-krok-20260930.jpg",
-          "sha256": "6398c5a2df7194a1321021136cbbccabd3ddba7d3800a0fcbdaa84cb2e9e4dae",
-          "bytes": 184132,
+          "file": "assets/jak-zaczac-na-silowni-po-50-plan-4-tygodni-niskie-schody-v1.jpg",
+          "sha256": "c988ebea64189c0960ba318615ce233815f465c3378b662ac7970abdc03ab162",
+          "bytes": 130269,
           "status": "PASS"
         }
       },
       "errors": [],
-      "inventory_sha256": "de9b1132e5105b7f80f8a10fa2071679f484bfa63d43eab2354d1379dd5394d4"
+      "inventory_sha256": "e5f89fa7ee49b5ad2d613e3f99c358637c9ab12bee0d94140850b8aaf7edf8d0"
+    },
+    {
+      "placement": "content:10:progresja-bez-pospiechu-kiedy-zwiekszac-ciezar-a",
+      "role": "content",
+      "heading": "Progresja bez pośpiechu: kiedy zwiększać ciężar, a kiedy zostać przy tym samym?",
+      "context": "Jak zacząć na siłowni po 50, jeśli nigdy tam nie byłeś albo wracasz po latach przerwy? Siłownia po 50 to przede wszystkim 2–3 krótkie treningi całego ciała w tygodniu, bardzo lekki ciężar i nauka kilku maszyn. Ten przewodnik prowadzi przez wszystko po kolei: kto powinien najpierw porozmawiać z lekarzem, jak wybrać klub i co spakować, co zrobić krok po kroku na pierwszym treningu, jak ustawić maszynę i dobrać ciężar, jak wygląda plan na 4 tygodnie oraz jak odróżnić zakwasy od sygnału ostrzegawczego. To nie jest plan kulturysty ani plan leczenia. Przy nadciśnieniu, chorobie serca lub świeżym urazie najpierw ustal zakres ruchu z lekarzem. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów całego ciała w tygodniu, z dniem przerwy, a trzeci dodaj, gdy między treningami wraca swoboda. Pr",
+      "alt": "Grafika techniczna przy maszynie do wiosłowania: szczupły mężczyzna w okularach przestawia bolec o jedną płytę, nad nim dwie karty notesu z dodatkowymi kreskami. Za nim przekreślony koralowy duch tej samej osoby zakładający ogromną płytę, obok uśmiechnięta koleżanka z kciukiem w górę.",
+      "caption": "Ciężar rośnie wtedy, gdy przez dwa treningi z rzędu robisz o 2 powtórzenia więcej, i tylko o jeden mały krok. Przeskok o kilka płyt dla ambicji to najkrótsza droga do przeciążenia.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/jak-zaczac-na-silowni-po-50-dwa-za-dwa-maly-krok-bez-ego-v1.avif",
+          "sha256": "8fbfef84ee08f2e0ad201c7604bd649c5ab4c993abefdc1a8dc87f266bb0809f",
+          "bytes": 54271,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/jak-zaczac-na-silowni-po-50-dwa-za-dwa-maly-krok-bez-ego-v1.webp",
+          "sha256": "b139e17a52ebbdbd800df578bc7e5090e43d728e60f9f6f541926aed7bf23736",
+          "bytes": 68892,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/jak-zaczac-na-silowni-po-50-dwa-za-dwa-maly-krok-bez-ego-v1.jpg",
+          "sha256": "9885aa27d765a56e6fb6e4a30561e4e5ffac00d735df527d57715d3f39da607c",
+          "bytes": 155809,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "2eabb51834976d2eefbdeeb48218bb86337a9361fd2e7d8d6ddcf3e1847c2a1e"
+    },
+    {
+      "placement": "content:11:bol-po-treningu-zakwasy-czy-sygnal-ostrzegawczy",
+      "role": "content",
+      "heading": "Ból po treningu: zakwasy czy sygnał ostrzegawczy?",
+      "context": "Jak zacząć na siłowni po 50, jeśli nigdy tam nie byłeś albo wracasz po latach przerwy? Siłownia po 50 to przede wszystkim 2–3 krótkie treningi całego ciała w tygodniu, bardzo lekki ciężar i nauka kilku maszyn. Ten przewodnik prowadzi przez wszystko po kolei: kto powinien najpierw porozmawiać z lekarzem, jak wybrać klub i co spakować, co zrobić krok po kroku na pierwszym treningu, jak ustawić maszynę i dobrać ciężar, jak wygląda plan na 4 tygodnie oraz jak odróżnić zakwasy od sygnału ostrzegawczego. To nie jest plan kulturysty ani plan leczenia. Przy nadciśnieniu, chorobie serca lub świeżym urazie najpierw ustal zakres ruchu z lekarzem. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów całego ciała w tygodniu, z dniem przerwy, a trzeci dodaj, gdy między treningami wraca swoboda. Pr",
+      "alt": "Grafika techniczna z sygnalizatorem: pod zielonym kobieta kończy serię na suwnicy, pod żółtym mężczyzna schodzi po schodach z kubkiem herbaty i lekko żółtymi udami, pod czerwonym kobieta siedzi na ławce z dłonią na klatce, a instruktor podaje wodę i sięga po telefon. Obok ikony objawów.",
+      "caption": "Trudna końcówka serii i tkliwość mięśni następnego dnia to zwykła reakcja na nowy wysiłek. Ból w klatce, duszność, zawroty, ostry ból stawu albo ciemny mocz z silnym bólem mięśni oznaczają przerwę i kontakt z lekarzem. Przy bólu w klatce dzwoń od razu pod 112 albo 999.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/jak-zaczac-na-silowni-po-50-sygnalizacja-wysilek-czy-ostrzezenie-v1.avif",
+          "sha256": "0604e2c0ffc003c9d14de58bf5776e900c653e96ad14f9e28e5ed83eec8adcf5",
+          "bytes": 52265,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/jak-zaczac-na-silowni-po-50-sygnalizacja-wysilek-czy-ostrzezenie-v1.webp",
+          "sha256": "40af19b08d54cfaee6554f46daa3b71229f8ad2befbc03572aafde8d7a9ad71b",
+          "bytes": 65984,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/jak-zaczac-na-silowni-po-50-sygnalizacja-wysilek-czy-ostrzezenie-v1.jpg",
+          "sha256": "6f0c6b5e62fe86f033cffa76d7258c73a2a1627f6c540dd95ed5215b62f1583a",
+          "bytes": 157783,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "cbc3948d0df99165cf5254e25f5721c7d39924914b2fea8b827abe7b0e630c8b"
+    },
+    {
+      "placement": "content:12:najczestsze-bledy-na-poczatku-i-haslo-zasada-3-3",
+      "role": "content",
+      "heading": "Najczęstsze błędy na początku i hasło „zasada 3:3:3”",
+      "context": "Jak zacząć na siłowni po 50, jeśli nigdy tam nie byłeś albo wracasz po latach przerwy? Siłownia po 50 to przede wszystkim 2–3 krótkie treningi całego ciała w tygodniu, bardzo lekki ciężar i nauka kilku maszyn. Ten przewodnik prowadzi przez wszystko po kolei: kto powinien najpierw porozmawiać z lekarzem, jak wybrać klub i co spakować, co zrobić krok po kroku na pierwszym treningu, jak ustawić maszynę i dobrać ciężar, jak wygląda plan na 4 tygodnie oraz jak odróżnić zakwasy od sygnału ostrzegawczego. To nie jest plan kulturysty ani plan leczenia. Przy nadciśnieniu, chorobie serca lub świeżym urazie najpierw ustal zakres ruchu z lekarzem. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów całego ciała w tygodniu, z dniem przerwy, a trzeci dodaj, gdy między treningami wraca swoboda. Pr",
+      "alt": "Grafika techniczna podzielona na dwie części: po lewej krępy mężczyzna z telefonem próbuje przysiadu ze sztangą, z koralowym duchem zaokrąglonych pleców i chaotycznymi strzałkami. Po prawej ten sam mężczyzna z notesem spokojnie ćwiczy na suwnicy, obok kobieta przy wiosłowaniu, oboje idą jedną prostą trasą.",
+      "caption": "Plan młodszych, za ciężki start i brak przerw dają chaos, a nie postęp. Własny notes, stała kolejność ćwiczeń i przerwa po każdej serii to prostsza droga do siły.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/jak-zaczac-na-silowni-po-50-cudzy-plan-kontra-wlasny-notes-v1.avif",
+          "sha256": "ab1bb89db1fca34e940278806c0076f9eb4ce440240f087775175e171a1eb326",
+          "bytes": 61025,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/jak-zaczac-na-silowni-po-50-cudzy-plan-kontra-wlasny-notes-v1.webp",
+          "sha256": "0e6ddd0cd34e431ffe0c0bea1a090deaac1d7490599832c123704b9d1a06c899",
+          "bytes": 76198,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/jak-zaczac-na-silowni-po-50-cudzy-plan-kontra-wlasny-notes-v1.jpg",
+          "sha256": "54e099e59248580079401efed7b2c18f73c3a28c395afcfe44cfebd18afe7563",
+          "bytes": 171190,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "56cd1c8f0b07b5379e970375ca4f8f325149d5b4ce89b4c312a2569ca0c5babd"
     }
   ],
   "pdf": {
-    "pages": 7,
+    "pages": 16,
     "text_coverage": 1,
-    "rendered_pages": 7,
+    "rendered_pages": 16,
     "page_reviews": [
       {
         "page": 1,
-        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-1.png",
-        "sha256": "8846c348de8cb586d4e475273f0819d38e0f8da965ea676fa2053c8e71b11b07",
-        "bytes": 632466,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-01.png",
+        "sha256": "63f3a3b2bc442a6ff1edf27b280e8efe913abc8a0080310f0463c40564536ead",
+        "bytes": 679485,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
-          "x": 61,
+          "x": 59,
           "y": 59,
-          "width": 1061,
+          "width": 1067,
           "height": 1591
         },
         "technical_status": "PASS",
@@ -364,31 +457,31 @@
       },
       {
         "page": 2,
-        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-2.png",
-        "sha256": "ba2ca94aafa83e540d6d854b2bdacc8d5fe1ddde17a1c1bd7cdac5b4291715d0",
-        "bytes": 993164,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-02.png",
+        "sha256": "6135622602c6dcd2697dd95a6d1fbd1cc396df072ef634f012115003c9f30d58",
+        "bytes": 388431,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
-          "x": 62,
-          "y": 56,
-          "width": 1059,
-          "height": 1594
+          "x": 56,
+          "y": 57,
+          "width": 1078,
+          "height": 1593
         },
         "technical_status": "PASS",
         "errors": []
       },
       {
         "page": 3,
-        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-3.png",
-        "sha256": "162feea3e228c6af055acdd447b32b9209c2e685c5df4afd2fe940006d587fa8",
-        "bytes": 821512,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-03.png",
+        "sha256": "3a79a4e49d3c9605ddb1a937debe6e097210d96ed42daf50390c5f2da0a1726b",
+        "bytes": 625067,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
           "x": 62,
           "y": 56,
-          "width": 1048,
+          "width": 1064,
           "height": 1594
         },
         "technical_status": "PASS",
@@ -396,64 +489,208 @@
       },
       {
         "page": 4,
-        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-4.png",
-        "sha256": "2313f018c6fc106edbf598ad3570886412b14c90b701ef563a0523149229a1de",
-        "bytes": 679460,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-04.png",
+        "sha256": "cd3fa7963df8c6149d8b85375bc221ec339730a71bd661c3b452f21822ca606e",
+        "bytes": 615766,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
-          "x": 62,
-          "y": 58,
-          "width": 1055,
-          "height": 1592
+          "x": 59,
+          "y": 56,
+          "width": 1068,
+          "height": 1594
         },
         "technical_status": "PASS",
         "errors": []
       },
       {
         "page": 5,
-        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-5.png",
-        "sha256": "d30f83534399b09e2d82ac3da2394ee05abc47430fff3d67f42724ecd140654d",
-        "bytes": 984356,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-05.png",
+        "sha256": "73965df9735ea39571db9ecf45a6547f4b48b849bfa193b216b20878cdd87414",
+        "bytes": 618378,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
-          "x": 62,
-          "y": 58,
-          "width": 1051,
-          "height": 1592
+          "x": 61,
+          "y": 57,
+          "width": 1065,
+          "height": 1593
         },
         "technical_status": "PASS",
         "errors": []
       },
       {
         "page": 6,
-        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-6.png",
-        "sha256": "961fce4254e25966984f69c6c55741845faed09d8c441b6be6b059466c3d0631",
-        "bytes": 662409,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-06.png",
+        "sha256": "c199cc8943278cc4f6f6b234f2859cd41f37a8dd3ffc5b826f40b955a0f91146",
+        "bytes": 640054,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
-          "x": 62,
-          "y": 58,
-          "width": 1062,
-          "height": 1592
+          "x": 59,
+          "y": 56,
+          "width": 1064,
+          "height": 1594
         },
         "technical_status": "PASS",
         "errors": []
       },
       {
         "page": 7,
-        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-7.png",
-        "sha256": "4fe3b04160f5db09b34bf8b6db26fefda231daee032a6e2ecc90d7c0b8a8f95c",
-        "bytes": 187238,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-07.png",
+        "sha256": "a15cbf221f51cf81f16bea7167ccf820fe2968c1511e790e7dd66a0f1dd3109c",
+        "bytes": 568700,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 59,
+          "y": 56,
+          "width": 1064,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 8,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-08.png",
+        "sha256": "e1a9ebdd15c39b6b1c86940097b319c247964f4d5ee6257b8efcb2ddcdd0116a",
+        "bytes": 698318,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
           "x": 62,
-          "y": 59,
-          "width": 1063,
-          "height": 1591
+          "y": 57,
+          "width": 1060,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 9,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-09.png",
+        "sha256": "fc6414fd82647f6ddee72709a27763d11bcfda8a153dda1af15f4938b93b7119",
+        "bytes": 344694,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 56,
+          "width": 1078,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 10,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-10.png",
+        "sha256": "804d0b06fe0d147190345b1fa127f9dcdebfafd8fd4fb6ef6b81b2fc24621c57",
+        "bytes": 505722,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 61,
+          "y": 82,
+          "width": 1067,
+          "height": 1568
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 11,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-11.png",
+        "sha256": "fbdd7873ca46096b1e2a734bfdb8322a7dccffacb89a49eda09032b1e3f3e8f6",
+        "bytes": 493792,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 70,
+          "width": 1078,
+          "height": 1580
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 12,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-12.png",
+        "sha256": "5f41ae65376906d53fc63822d9464d4a623303cefcbdbf87fbfa47e904fd15f8",
+        "bytes": 696617,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 57,
+          "width": 1065,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 13,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-13.png",
+        "sha256": "d738d2ea0d8c1f64d271f9f835ea8ea1513df5c3f86fb66ff09dec78fb408fa8",
+        "bytes": 549833,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 61,
+          "y": 57,
+          "width": 1059,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 14,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-14.png",
+        "sha256": "e584ff9703c5d73454ce5ee17f198e13bb16ee5ceb1df18bfb451ab7512cb5a1",
+        "bytes": 360109,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 60,
+          "y": 57,
+          "width": 1060,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 15,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-15.png",
+        "sha256": "c09cdc4e463d85ea301686729d300f65dcff4bfb835f514b99d9d79b1c5c3ecd",
+        "bytes": 623127,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 49,
+          "y": 51,
+          "width": 1079,
+          "height": 1599
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 16,
+        "file": ".tmp/article-preview/jak-zaczac-na-silowni-po-50/pdf-pages/page-16.png",
+        "sha256": "67238888886ba6555ef2d0d8731dddb92f0be6823997a26aad81f4e06b27e63a",
+        "bytes": 336636,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 49,
+          "y": 57,
+          "width": 1077,
+          "height": 1593
         },
         "technical_status": "PASS",
         "errors": []
@@ -461,208 +698,18 @@
     ]
   },
   "visual_review": {
-    "status": "VISUAL_REVIEW_VERIFIED",
-    "reviewed_by": "Codex — kontrola wizualna FitPo50",
-    "reviewed_at": "2026-10-03T08:16:44.943Z",
-    "review_method": "Rzeczywiste obejrzenie pełnych renderów desktop i mobile, każdego obrazu oraz każdej strony PDF.",
-    "views": {
-      "desktop": {
-        "status": "VERIFIED",
-        "artifact_sha256": "a1b8824f29373c40777c3009b33396a9e8d9297fa173e94f769ab369793cc72f",
-        "note": "Pełny render desktop obejrzany: układ, tekst, obrazy i brak przepełnień są prawidłowe."
-      },
-      "mobile": {
-        "status": "VERIFIED",
-        "artifact_sha256": "17960a00ac8dd98b447d3c58e9bcacb13451b6aa2cf38c950f86383765a7cd8a",
-        "note": "Pełny render mobile obejrzany: układ, tekst, obrazy i brak przepełnień są prawidłowe."
-      }
-    },
-    "images": [
-      {
-        "placement": "hero",
-        "inventory_sha256": "ecacf60bb83d61aa257409a96c62ac131429c6f10fe15443e2f5756563ec9437",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnej kompozycji; odpowiada sekcji, nie wprowadza w błąd i nie pokazuje błędnej anatomii ani sprzętu.",
-        "reviewed_by": "Codex — kontrola wizualna FitPo50",
-        "reviewed_at": "2026-10-03T08:16:44.943Z",
-        "review_method": "Rzeczywiste obejrzenie pełnych renderów desktop i mobile, każdego obrazu oraz każdej strony PDF."
-      },
-      {
-        "placement": "content:2:co-daje-trening-silowy-po-50-tce",
-        "inventory_sha256": "5273fb88a38053bed7ed8e3f72a371485af1c3d5accb2bc5355b2b62455b631b",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnej kompozycji; odpowiada sekcji, nie wprowadza w błąd i nie pokazuje błędnej anatomii ani sprzętu.",
-        "reviewed_by": "Codex — kontrola wizualna FitPo50",
-        "reviewed_at": "2026-10-03T08:16:44.943Z",
-        "review_method": "Rzeczywiste obejrzenie pełnych renderów desktop i mobile, każdego obrazu oraz każdej strony PDF."
-      },
-      {
-        "placement": "content:3:prawda-o-silowni-ktorej-nikt-ci-nie-powie",
-        "inventory_sha256": "06280e542d6c38b3c7a509f22f14425dc56cf647d9b3bbbb7a7cf26ac52fa92e",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnej kompozycji; odpowiada sekcji, nie wprowadza w błąd i nie pokazuje błędnej anatomii ani sprzętu.",
-        "reviewed_by": "Codex — kontrola wizualna FitPo50",
-        "reviewed_at": "2026-10-03T08:16:44.943Z",
-        "review_method": "Rzeczywiste obejrzenie pełnych renderów desktop i mobile, każdego obrazu oraz każdej strony PDF."
-      },
-      {
-        "placement": "content:4:pierwszy-krok-trener-personalny-jeden-raz-wystar",
-        "inventory_sha256": "67a3f622baad3adf4fab7534a135efc90e80d9336155f00c361e8521975c7d4f",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnej kompozycji; odpowiada sekcji, nie wprowadza w błąd i nie pokazuje błędnej anatomii ani sprzętu.",
-        "reviewed_by": "Codex — kontrola wizualna FitPo50",
-        "reviewed_at": "2026-10-03T08:16:44.943Z",
-        "review_method": "Rzeczywiste obejrzenie pełnych renderów desktop i mobile, każdego obrazu oraz każdej strony PDF."
-      },
-      {
-        "placement": "content:5:ubierz-sie-tak-zeby-dobrze-sie-czuc",
-        "inventory_sha256": "2fe58064e303085e6ee0b2cd8c5c56745b77e9babb4e1ba19a0cf877cb912d2c",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnej kompozycji; odpowiada sekcji, nie wprowadza w błąd i nie pokazuje błędnej anatomii ani sprzętu.",
-        "reviewed_by": "Codex — kontrola wizualna FitPo50",
-        "reviewed_at": "2026-10-03T08:16:44.943Z",
-        "review_method": "Rzeczywiste obejrzenie pełnych renderów desktop i mobile, każdego obrazu oraz każdej strony PDF."
-      },
-      {
-        "placement": "content:6:plan-na-pierwsze-4-tygodnie-prosty-jak-budowa-ce",
-        "inventory_sha256": "46fd8262e9d3d2396e0aa8f48f8f9ceb8aa880f91e7e0cff731bc5c4729c38c3",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnej kompozycji; odpowiada sekcji, nie wprowadza w błąd i nie pokazuje błędnej anatomii ani sprzętu.",
-        "reviewed_by": "Codex — kontrola wizualna FitPo50",
-        "reviewed_at": "2026-10-03T08:16:44.943Z",
-        "review_method": "Rzeczywiste obejrzenie pełnych renderów desktop i mobile, każdego obrazu oraz każdej strony PDF."
-      },
-      {
-        "placement": "content:7:co-zabrac-na-pierwsza-wizyte",
-        "inventory_sha256": "dc0a0abc7a3fff92db2124d0abd3f4b2e377d5ba669c28658fb9d84fa21ce8a8",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnej kompozycji; odpowiada sekcji, nie wprowadza w błąd i nie pokazuje błędnej anatomii ani sprzętu.",
-        "reviewed_by": "Codex — kontrola wizualna FitPo50",
-        "reviewed_at": "2026-10-03T08:16:44.943Z",
-        "review_method": "Rzeczywiste obejrzenie pełnych renderów desktop i mobile, każdego obrazu oraz każdej strony PDF."
-      },
-      {
-        "placement": "content:8:jedna-rzecz-ktorej-sie-nie-spodziewasz",
-        "inventory_sha256": "0657198a5fa93e97701471e7741e83fbf1cd2cf0717fff39425329bd5bc6577b",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnej kompozycji; odpowiada sekcji, nie wprowadza w błąd i nie pokazuje błędnej anatomii ani sprzętu.",
-        "reviewed_by": "Codex — kontrola wizualna FitPo50",
-        "reviewed_at": "2026-10-03T08:16:44.943Z",
-        "review_method": "Rzeczywiste obejrzenie pełnych renderów desktop i mobile, każdego obrazu oraz każdej strony PDF."
-      },
-      {
-        "placement": "content:9:podsumowanie-co-naprawde-stoi-na-drodze",
-        "inventory_sha256": "de9b1132e5105b7f80f8a10fa2071679f484bfa63d43eab2354d1379dd5394d4",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnej kompozycji; odpowiada sekcji, nie wprowadza w błąd i nie pokazuje błędnej anatomii ani sprzętu.",
-        "reviewed_by": "Codex — kontrola wizualna FitPo50",
-        "reviewed_at": "2026-10-03T08:16:44.943Z",
-        "review_method": "Rzeczywiste obejrzenie pełnych renderów desktop i mobile, każdego obrazu oraz każdej strony PDF."
-      }
-    ],
-    "pdf_pages": [
-      {
-        "page": 1,
-        "status": "VERIFIED",
-        "artifact_sha256": "8846c348de8cb586d4e475273f0819d38e0f8da965ea676fa2053c8e71b11b07",
-        "note": "Strona PDF 1 obejrzana w całości: treść jest czytelna, kompletna i bez uciętych elementów."
-      },
-      {
-        "page": 2,
-        "status": "VERIFIED",
-        "artifact_sha256": "ba2ca94aafa83e540d6d854b2bdacc8d5fe1ddde17a1c1bd7cdac5b4291715d0",
-        "note": "Strona PDF 2 obejrzana w całości: treść jest czytelna, kompletna i bez uciętych elementów."
-      },
-      {
-        "page": 3,
-        "status": "VERIFIED",
-        "artifact_sha256": "162feea3e228c6af055acdd447b32b9209c2e685c5df4afd2fe940006d587fa8",
-        "note": "Strona PDF 3 obejrzana w całości: treść jest czytelna, kompletna i bez uciętych elementów."
-      },
-      {
-        "page": 4,
-        "status": "VERIFIED",
-        "artifact_sha256": "2313f018c6fc106edbf598ad3570886412b14c90b701ef563a0523149229a1de",
-        "note": "Strona PDF 4 obejrzana w całości: treść jest czytelna, kompletna i bez uciętych elementów."
-      },
-      {
-        "page": 5,
-        "status": "VERIFIED",
-        "artifact_sha256": "d30f83534399b09e2d82ac3da2394ee05abc47430fff3d67f42724ecd140654d",
-        "note": "Strona PDF 5 obejrzana w całości: treść jest czytelna, kompletna i bez uciętych elementów."
-      },
-      {
-        "page": 6,
-        "status": "VERIFIED",
-        "artifact_sha256": "961fce4254e25966984f69c6c55741845faed09d8c441b6be6b059466c3d0631",
-        "note": "Strona PDF 6 obejrzana w całości: treść jest czytelna, kompletna i bez uciętych elementów."
-      },
-      {
-        "page": 7,
-        "status": "VERIFIED",
-        "artifact_sha256": "4fe3b04160f5db09b34bf8b6db26fefda231daee032a6e2ecc90d7c0b8a8f95c",
-        "note": "Strona PDF 7 obejrzana w całości: treść jest czytelna, kompletna i bez uciętych elementów."
-      }
-    ],
+    "status": "NOT_REQUIRED",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_method": null,
+    "views": {},
+    "images": [],
+    "pdf_pages": [],
     "errors": []
   },
   "timing": {
-    "technical_ms": 6998,
-    "review_wait_ms": 3260986
+    "technical_ms": 14971,
+    "review_wait_ms": null
   },
   "errors": []
 }
