@@ -511,3 +511,7 @@ title: "VO2 Max po 50: Dlaczego wydolność jest ważniejsza niż waga? | FitPo5
   title: "Spacer po jedzeniu a cukier po 50: co naprawdę mówią badania | FitPo50"
   section: "Ruch"
   summary: "Krótki spacer po posiłku może łagodzić wzrost cukru. Badania u osób około 60. roku życia: ile minut testowano, kiedy zacząć i kiedy uważać przy insulinie."
+- url: https://fitpo50.pl/cholesterol-ldl-norma-po-50.html
+  title: "Cholesterol LDL norma po 50: cele według ryzyka, nie wieku | FitPo50"
+  section: "Zdrowie"
+  summary: "Cel LDL po 50 zależy od ryzyka serca, nie od wieku. Jak czytać lipidogram (mg/dl i mmol/l, nie-HDL, TG) i co dalej z wynikiem: SCORE2, wizyta w POZ, leki."

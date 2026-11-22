@@ -2,8 +2,8 @@
 
 source: https://fitpo50.pl/
 language: pl-PL
-generated_at: 2026-11-20T06:23:34.000Z
-articles_count: 120
+generated_at: 2026-11-22T08:30:00.000Z
+articles_count: 121
 
 ## Otyłość sarkopeniczna: mięśnie, tłuszcz i diagnoza
 URL: https://fitpo50.pl/sarkopeniczna-otylosc-problem-ktorego-nie-widac-w-lustrze.html
@@ -10163,5 +10163,107 @@ Amerykańskie zalecenia ADA 2026 radzą przerywać długotrwałe siedzenie co na
 ### Czy spacer po jedzeniu jest dobry?
 
  Dla wielu osób po pięćdziesiątce krótki, spokojny spacer po posiłku może być dobrym nawykiem, bo w badaniach u osób około 60. roku życia łagodził wzrost cukru po jedzeniu. Nie jest jednak dobry „zawsze i u każdego”: przy insulinie albo pochodnych sulfonylomocznika trzeba najpierw porozmawiać z lekarzem, a przy ranie lub owrzodzeniu stopy nie obciążać stopy.
+
+---
+
+## Cholesterol LDL norma po 50: cele wg ryzyka, nie wieku
+URL: https://fitpo50.pl/cholesterol-ldl-norma-po-50.html
+Opis: Cel LDL po 50 zależy od ryzyka serca, nie od wieku. Jak czytać lipidogram (mg/dl i mmol/l, nie-HDL, TG) i co dalej z wynikiem: SCORE2, wizyta w POZ, leki.
+
+Cholesterol LDL norma po 50 nie jest jedną liczbą, którą laboratorium wpisuje przy wieku. Cel LDL zależy od całkowitego ryzyka chorób serca i naczyń, a nie od samej pięćdziesiątki. Wiek wchodzi do oceny przez skale SCORE2 (do 69. roku życia) i SCORE2-OP (od 70. roku), które lekarz stosuje u osób bez rozpoznanej choroby miażdżycowej, cukrzycy, przewlekłej choroby nerek czy rodzinnej hipercholesterolemii. Ten poradnik pokazuje, jak czytać lipidogram w mg/dl i w mmol/l, jakie są cele według ryzyka i co zrobić z wynikiem w przychodni POZ.
+
+## Szybka odpowiedź
+
+ U osób po pięćdziesiątce nie ma jednej „normy LDL”. W polskich wytycznych cele wynoszą poniżej 115, 100, 70, 55 albo 40 mg/dl (czyli 3,0; 2,6; 1,8; 1,4 albo 1,0 mmol/l) — zależnie od kategorii ryzyka, którą ustala lekarz. Przy chorobie miażdżycowej albo dużym ryzyku cel jest wyraźnie niższy niż przy małym ryzyku.
+
+## Kluczowe wnioski
+
+- Cel LDL po pięćdziesiątce zależy od całkowitego ryzyka sercowo-naczyniowego, a nie od wieku; jednej „normy dla 50-latka” nie ma.
+
+- W polskich wytycznych cele LDL to poniżej 115, 100, 70, 55 albo 40 mg/dl (3,0; 2,6; 1,8; 1,4 albo 1,0 mmol/l); ESC/EAS dla małego ryzyka podaje 116 mg/dl.
+
+- Dla wieku 50–69 lat progi SCORE2 to poniżej 5, od 5 do poniżej 10 oraz 10 procent i więcej; od 70. roku życia SCORE2-OP ma progi 7,5 i 15 procent. Polska jest w regionie wysokiego ryzyka.
+
+- Bezpłatny lipidogram można zrobić na zlecenie lekarza POZ, w programie Moje zdrowie (po wypełnieniu ankiety) albo — jeśli spełniasz warunki — w programie CHUK, do którego zgłaszasz się sam, bez skierowania.
+
+## Cel LDL zależy od ryzyka, nie od wieku
+
+U osób po 50. roku życia nie ma jednej, wspólnej „normy LDL”. Cel, do którego powinien zejść wynik LDL, zależy od całkowitego ryzyka sercowo-naczyniowego (czyli łącznego ryzyka zawału i udaru, które lekarz ocenia na podstawie wieku, ciśnienia, palenia, cukrzycy i innych chorób).
+
+Cholesterol LDL to ta część cholesterolu we krwi, która najbardziej wiąże się z odkładaniem blaszek miażdżycowych w tętnicach. Im wyższe ryzyko zawału, udaru lub choroby tętnic, tym niższy bywa cel LDL. Dlatego ten sam wynik może być akceptowalny u jednej osoby i zbyt wysoki u drugiej.
+
+Gwiazdka albo kolor przy liczbie na wydruku zwykle oznacza, że wynik wykracza poza zakres referencyjny laboratorium. To nie jest automatycznie Twój osobisty cel leczenia. Ten cel ustala lekarz na podstawie całego ryzyka, chorób współistniejących i wytycznych.
+
+ Cel LDL zależy od całego ryzyka, nie od daty w dowodzie.
+
+## Cele LDL według kategorii ryzyka
+
+W najnowszych polskich wytycznych leczenia zaburzeń lipidowych cele LDL są rozpisane według kategorii ryzyka. Chodzi o Wytyczne PTL z 2026 r. w wersji przed ostateczną korektą („Uncorrected Proof”), opublikowanej 2 listopada 2026 r. na stronie Polskiego Towarzystwa Lipidologicznego. Poniższa tabela podaje pary jednostek stosowane w Polsce.
+
+ Cele cholesterolu LDL według kategorii ryzyka w wytycznych Polskiego Towarzystwa Lipidologicznego z 2026 r. (wersja Uncorrected Proof z 2 listopada 2026 r.). Wartości podano w mg/dl i w mmol/l. Kategoria ryzyka Cel LDL (mg/dl) Cel LDL (mmol/l) Ekstremalne poniżej 40 poniżej 1,0 Bardzo duże poniżej 55 poniżej 1,4 Duże poniżej 70 poniżej 1,8 Umiarkowane poniżej 100 poniżej 2,6 Małe poniżej 115 poniżej 3,0
+
+W aktualizacji wytycznych ESC/EAS z 2025 r. cele LDL nie zmieniły się względem dokumentu z 2019 r. Dla małego ryzyka ESC/EAS podaje próg poniżej 116 mg/dl (3,0 mmol/l), a nie 115 mg/dl. Różnica wynika z przeliczenia jednostek i z ujednolicenia zapisu w polskich dokumentach.
+
+Przy ryzyku dużym, bardzo dużym i ekstremalnym wytyczne chcą nie tylko zejścia poniżej progu, lecz także obniżenia LDL o co najmniej 50 procent względem wartości wyjściowej. Polskie wytyczne wyróżniają też kategorię ryzyka ekstremalnego (pojawia się ona także w aktualizacji ESC/EAS z 2025 r.), na przykład po drugim zawale lub udarze w ciągu dwóch lat albo przy miażdżycy w kilku obszarach tętnic jednocześnie, np. w sercu i w nogach; wtedy cel LDL wynosi poniżej 40 mg/dl (1,0 mmol/l). Tej kategorii nie ustala się samodzielnie.
+
+ Cele LDL są rozpisane według kategorii ryzyka; konkretne progi są w tabeli w tekście.
+
+## Lipidogram w praktyce: jednostki, nie-HDL i trójglicerydy
+
+Lipidogram to zestaw badań krwi, w którym zwykle są cholesterol całkowity, LDL, HDL, nie-HDL i trójglicerydy. Sprawdź, w jakich jednostkach jest wynik — mg/dl czy mmol/l. Laboratoria podają je różnie, a wytyczne używają obu.
+
+Przybliżone przeliczenie dla cholesterolu to miligramy na decylitr pomnożone przez 0,026, co daje milimole na litr. W dokumentach europejskich przyjmuje się też, że 1 mmol/l odpowiada 38,67 mg/dl; stąd 3,0 mmol/l to około 116 mg/dl.
+
+Nie-HDL to cholesterol całkowity minus HDL. Polskie wytyczne PTL z 2026 r. traktują nie-HDL jako cel równorzędny z LDL (jeden z głównych celów leczenia). Wytyczne ESC z 2019 r. ujmowały go jako cel pomocniczy (drugorzędowy). Jego cel jest zwykle o około 30 mg/dl (0,8 mmol/l) wyższy niż cel LDL; przy małym ryzyku różnica jest mniejsza i wynosi 15 mg/dl (cel nie-HDL to poniżej 130 mg/dl). HDL nie jest celem leczenia — niskiego HDL nie „podnosi się” osobnym lekiem na podstawie samego wyniku.
+
+Polskie wytyczne od 2024 r., potwierdzone w dokumencie PTL z 2026 r., podają pożądane trójglicerydy poniżej 100 mg/dl na czczo i poniżej 125 mg/dl, gdy badanie nie jest na czczo.
+
+LDL na wyniku jest zwykle wyliczany z innych składowych lipidogramu; stary wzór Friedewalda bywa niedokładny przy wysokich trójglicerydach (powyżej ok. 200 mg/dl) i przy niskim LDL, dlatego polskie wytyczne zalecają laboratoriom nowsze wzory (Martina-Hopkins lub Sampson-NIH).
+
+Gdy lekarz chce dokładniej ocenić liczbę cząstek sprzyjających miażdżycy, może dodać oznaczenie apolipoproteiny B (apoB); ten pomiar ma osobny poradnik i nie powtarzamy tu jego norm.
+
+ Na wydruku warto zobaczyć LDL, nie-HDL i trójglicerydy oraz to, w jakich jednostkach podano wynik.
+
+## Wynik lipidogramu, SCORE2 i wizyta w POZ
+
+Po otrzymaniu lipidogramu kolejnym krokiem nie jest samodzielne wpisanie się w kategorię ryzyka, tylko omówienie wyniku z lekarzem, zwykle w POZ. Lekarz ocenia, czy u Ciebie stosuje się skalę SCORE2 albo SCORE2-OP, czy też ryzyko wynika już z rozpoznanej choroby, cukrzycy, przewlekłej choroby nerek lub rodzinnej hipercholesterolemii. Jeśli LDL wynosi 190 mg/dl (4,9 mmol/l) lub więcej, umów wizytę u lekarza bez czekania na kolejny bilans — taki wynik może wskazywać na rodzinną hipercholesterolemię.
+
+SCORE2 szacuje 10-letnie ryzyko zawału, udaru lub zgonu z przyczyn sercowo-naczyniowych u osób pozornie zdrowych. W wytycznych ESC z 2021 r. dla wieku 50–69 lat ryzyko niskie do umiarkowanego to poniżej 5 procent, wysokie — od 5 do poniżej 10 procent, a bardzo wysokie — 10 procent i więcej.
+
+Od 70. roku życia stosuje się SCORE2-OP, z innymi progami: ryzyko niskie do umiarkowanego to poniżej 7,5 procent, wysokie — od 7,5 do poniżej 15 procent, a bardzo wysokie — 15 procent i więcej. Polska należy do regionu wysokiego ryzyka, więc te same czynniki dają wyższe oszacowanie niż w krajach regionu umiarkowanego albo niskiego. W praktyce wynik SCORE2 w przedziale „wysokim” zwykle odpowiada w tabeli celów ryzyku dużemu (LDL poniżej 70 mg/dl), a w przedziale „bardzo wysokim” — ryzyku bardzo dużemu (poniżej 55 mg/dl); przy niższym wyniku cel to poniżej 100 albo poniżej 115 mg/dl. Ostateczną kategorię ustala lekarz.
+
+Różne dokumenty klasyfikują te procenty inaczej — na przykład aktualizacja ESC/EAS z 2025 r. stosuje jednolite progi, niezależne od wieku. Który dokument ma zastosowanie w Twojej sytuacji, decyduje lekarz. Sama kategoria ryzyka nie przesądza jeszcze o leku — o tym rozmawia się z lekarzem.
+
+ Po lipidogramie przychodzi kolej na rozmowę w POZ i ocenę ryzyka, której nie robi się samodzielnie.
+
+## Bezpłatny lipidogram: POZ, Moje zdrowie i CHUK
+
+Bezpłatny lipidogram można zrobić na trzy sposoby. W zwykłej wizycie w POZ o badaniu decyduje lekarz na podstawie wskazań medycznych — samo życzenie pacjenta nie wystarczy. Do programu Moje zdrowie i do programu CHUK możesz natomiast zgłosić się sam, jeśli spełniasz warunki.
+
+W ramach podstawowej opieki zdrowotnej lekarz może zlecić cholesterol całkowity, HDL, LDL i trójglicerydy, gdy uzna to za potrzebne. To najprostsza droga, gdy masz już wynik do omówienia, nowe objawy albo inną chorobę wymagającą kontroli lipidów.
+
+Świadczenie „Moje zdrowie – bilans zdrowia osoby dorosłej” przysługuje osobom ubezpieczonym od 20. roku życia. Badania podstawowe, w tym lipidogram (cholesterol całkowity, LDL, HDL, nie-HDL i trójglicerydy), wykonuje się co 5 lat u osób od 20. do 49. roku życia i co 3 lata u osób powyżej 49. roku życia; lata liczy się rocznikowo, a nie od daty urodzin. Najpierw wypełnia się ankietę (na przykład w Internetowym Koncie Pacjenta), a przychodnia POZ ma skontaktować się w ciągu 30 dni.
+
+Program profilaktyki chorób układu krążenia (CHUK) jest przeznaczony dla osób w wieku 35–65 lat, raz na 5 lat, które nie mają rozpoznanej choroby sercowo-naczyniowej, cukrzycy, przewlekłej choroby nerek ani rodzinnej hipercholesterolemii. Z programu nie skorzystasz, jeśli w ostatnich 12 miesiącach był u Ciebie wykonany bilans „Moje zdrowie”. Skierowanie nie jest potrzebne, a każda poradnia POZ ma obowiązek ten program prowadzić. W programie wykonuje się m.in. lipidogram (cholesterol całkowity, LDL, HDL, trójglicerydy) i glukozę na czczo — przed tym badaniem trzeba więc być na czczo.
+
+Do rutynowego lipidogramu nie trzeba być na czczo. Przy bardzo wysokich trójglicerydach lekarz może zlecić powtórkę na czczo, żeby pewniej odczytać wynik.
+
+ Lipidogram to zwykłe badanie krwi; w POZ, programie Moje zdrowie albo CHUK może być bezpłatny na określonych zasadach.
+
+## Temat leków w rozmowie z lekarzem
+
+Przy małym i umiarkowanym ryzyku zwykle zaczyna się od zmiany stylu życia, a o leku myśli się wtedy, gdy LDL nadal jest powyżej celu. Przy chorobie miażdżycowej, bardzo dużym ryzyku albo bardzo wysokim LDL (od 190 mg/dl, 4,9 mmol/l) lekarz zwykle od razu proponuje lek równolegle ze zmianą stylu życia. Ani celu, ani leku nie wybiera się samemu — to ustalenie z lekarzem.
+
+Lekarz bierze pod uwagę cały obraz: choroby współistniejące, inne wyniki i to, czy chodzi o zapobieganie chorobie, czy o leczenie już rozpoznanej miażdżycy. Nie zaczynaj i nie odstawiaj leków obniżających cholesterol na własną rękę, także wtedy, gdy pojawi się ból mięśni albo inny niepokojący objaw — najpierw skontaktuj się z lekarzem.
+
+Aktualizacja wytycznych ESC/EAS z 2025 r. nie zaleca suplementów diety ani witamin bez udokumentowanego bezpieczeństwa i istotnego wpływu na obniżenie LDL, jeżeli celem ma być zmniejszenie ryzyka chorób serca i naczyń. Wynik lipidogramu omów z lekarzem; nie odkładaj wizyty, jeśli masz objawy, które Cię niepokoją, zwłaszcza ból w klatce piersiowej, duszność albo objawy udaru.
+
+ Po rozmowie z lekarzem zostaje plan na co dzień; leków nie włącza się i nie odstawia samodzielnie.
+
+## Najczęściej zadawane pytania
+
+### Jaki wynik ldl jest niepokojący?
+
+ Nie ma jednej liczby, która u każdej osoby po pięćdziesiątce oznacza „niepokojący LDL”. Ocena zależy od całkowitego ryzyka. Wynik, który laboratorium oznacza jako mieszczący się w zakresie referencyjnym, może być zbyt wysoki przy chorobie miażdżycowej albo bardzo dużym ryzyku, gdzie cel wynosi poniżej 55 mg/dl (1,4 mmol/l), a w wybranych sytuacjach poniżej 40 mg/dl (1,0 mmol/l). Z kolei wynik od 100 do 114 mg/dl (2,6–2,9 mmol/l) mieści się w celu tylko przy małym ryzyku. Jeśli LDL wynosi 190 mg/dl (4,9 mmol/l) lub więcej, umów wizytę u lekarza bez czekania na kolejny bilans — taki wynik może wskazywać na rodzinną hipercholesterolemię. Wynik zawsze omów z lekarzem.
 
 ---

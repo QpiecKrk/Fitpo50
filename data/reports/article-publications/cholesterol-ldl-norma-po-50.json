@@ -1,0 +1,497 @@
+{
+  "version": 1,
+  "transaction_id": "article-cholesterol-ldl-norma-po-50-1795316750360-68100",
+  "validation_profile": "technical",
+  "generated_at": "2026-11-22T04:06:07+01:00",
+  "status": "PUBLISHED",
+  "operation": "CREATE",
+  "slug": "cholesterol-ldl-norma-po-50",
+  "source_package_sha256": "9bc58e44472b777d6a744944cddfe42ab0476f6f8ec57cf96a77661db1e10903",
+  "url": "https://fitpo50.pl/cholesterol-ldl-norma-po-50.html",
+  "manifest_file": "data/reports/article-publications/cholesterol-ldl-norma-po-50.json",
+  "validation_receipt": "acbe83b642220642c4884f28353751205bf9e8b9a18dbf5f7746a36e9a4b55f0",
+  "gates": [
+    "CONTENT_READY",
+    "ARTICLE_PREFLIGHT",
+    "MEDIA_MANIFEST",
+    "ARTICLE_CONTRACT",
+    "SCHEMA_VALIDATION",
+    "MIRROR_SYNC",
+    "PREDEPLOY_STAGING",
+    "TECHNICAL_PREVIEW_DESKTOP_MOBILE_PDF",
+    "POST_PROMOTION_VALIDATION",
+    "POST_PUBLICATION_BASELINE_AND_GSC_QUEUE"
+  ],
+  "files": [
+    {
+      "path": "cholesterol-ldl-norma-po-50.html",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "95554dfccdd86f8ad87e9db8083d31fe178f904636570c1a5461830da688d011",
+      "bytes": 54167
+    },
+    {
+      "path": "index.html",
+      "action": "UPDATE",
+      "before_sha256": "38f35961b662d27bd51eea3c916da817d18eaf41dd863f5865a37d708a06e0f7",
+      "after_sha256": "29599b2bb512ee8c2212e9c6f102ca0b0126ca5c2bde2613c1d6c55afb768da1",
+      "bytes": 71498
+    },
+    {
+      "path": "porady.html",
+      "action": "UPDATE",
+      "before_sha256": "d762bfeb1d95d856b0398087ba4489b1918be1043d76bc4f8764611e649fc171",
+      "after_sha256": "87bfbbeb60fa71a0e3ba9fde26d0981a0452e47d8bcaf7b8cd8bc8ecce794413",
+      "bytes": 172240
+    },
+    {
+      "path": "zdrowie.html",
+      "action": "UPDATE",
+      "before_sha256": "04c679e3001bc38d610dc6245ff7c772a412e66ca5177e552fa2eb938d394a58",
+      "after_sha256": "cf6bc3cf1efd73e0aad8c4564bf90ffceca4531a1ac5c446e138498c85adf169",
+      "bytes": 64674
+    },
+    {
+      "path": "sitemap.xml",
+      "action": "UPDATE",
+      "before_sha256": "a4ba2c23395b17a3adddcca0b5c0134b7d844d3d01e8a9fe2c981059da1de13d",
+      "after_sha256": "f837a97be67644ea7ed79a9bd3ffef224b23174f97fc5562265abc0a791384f0",
+      "bytes": 21710
+    },
+    {
+      "path": "llms.txt",
+      "action": "UPDATE",
+      "before_sha256": "f73b873fcafe1b408e041d83da2be60d9f2a5224b79c148f27622e8f9d493d8d",
+      "after_sha256": "521b617fa2ba4a904b387cc5ae8313e2658a1ae54e224a918c5cfd8644b0847c",
+      "bytes": 42348
+    },
+    {
+      "path": "llms-full.txt",
+      "action": "UPDATE",
+      "before_sha256": "077610bb996b2c96822868fb46acd5e50a21a371a10ef3c413ffe4558422e7ed",
+      "after_sha256": "5f9b83e1f6e74f5072cebd7c72cf9e279383bfef12087c9ffaa4946fbee113eb",
+      "bytes": 1009337
+    },
+    {
+      "path": "assets/data/search-index.json",
+      "action": "UPDATE",
+      "before_sha256": "9d8874f9038bc9c88e4fcaef86139824d5b14887adfd298b377942c80476277e",
+      "after_sha256": "510e012945375de5fe21318845e5f909381786a0da142bed46a62b55385bbc61",
+      "bytes": 1057449
+    },
+    {
+      "path": "assets/pdf/cholesterol-ldl-norma-po-50.pdf",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "b087143e7f8a9877a7120c8e72486ddb152b4c1f4e95ff7cd8172e9d231ccd50",
+      "bytes": 696934
+    },
+    {
+      "path": "data/crosslink-suggestions/cholesterol-ldl-norma-po-50.json",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5f5d218eea49839a88b0fda41cb3cabfb76468e2aaa5240a9a694b01f550e8b2",
+      "bytes": 1295
+    },
+    {
+      "path": "data/reports/article-preview/cholesterol-ldl-norma-po-50.json",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "d9eb40b57e1e455dbaeafc786416f74da227046ada3bee9a0ace94513984bdef",
+      "bytes": 21115
+    },
+    {
+      "path": "data/reports/article-preview/cholesterol-ldl-norma-po-50.md",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5247a9bcb055e9f849259fd63ccc7acd4cc4742b52edce4eebbe632df8688be7",
+      "bytes": 349
+    },
+    {
+      "path": "data/reports/published-articles-log.json",
+      "action": "UPDATE",
+      "before_sha256": "c6b94e423ad42a04c1a986cbfb810e84e851245875029bbf3a33abc5230fdd36",
+      "after_sha256": "3c3db3fe48e175d6ab8090785c10c6490607832e29fc790171d724ff6fd2603f",
+      "bytes": 91668
+    },
+    {
+      "path": "data/reports/gsc-after-publication-queue.json",
+      "action": "UPDATE",
+      "before_sha256": "39095c4b59a97a3f2271f271b86a566c57b71344090a629e07fb1e8af27c276f",
+      "after_sha256": "e3530b03407bff57d75d45da55898058b6a42cfdceea8ebccf52857125669f70",
+      "bytes": 10624
+    },
+    {
+      "path": "data/reports/gsc-after-publication-queue.txt",
+      "action": "UPDATE",
+      "before_sha256": "e7f86b937a6f01857ffd1be04ed19739ce922fba191f356dc5141bccd1457595",
+      "after_sha256": "c1dde0197ef3ab7ab44f93111e00a4caf83a09cbac0e216e642126f4afa3a571",
+      "bytes": 5202
+    },
+    {
+      "path": "_site/cholesterol-ldl-norma-po-50.html",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "95554dfccdd86f8ad87e9db8083d31fe178f904636570c1a5461830da688d011",
+      "bytes": 54167
+    },
+    {
+      "path": "_site/index.html",
+      "action": "UPDATE",
+      "before_sha256": "38f35961b662d27bd51eea3c916da817d18eaf41dd863f5865a37d708a06e0f7",
+      "after_sha256": "29599b2bb512ee8c2212e9c6f102ca0b0126ca5c2bde2613c1d6c55afb768da1",
+      "bytes": 71498
+    },
+    {
+      "path": "_site/porady.html",
+      "action": "UPDATE",
+      "before_sha256": "d762bfeb1d95d856b0398087ba4489b1918be1043d76bc4f8764611e649fc171",
+      "after_sha256": "87bfbbeb60fa71a0e3ba9fde26d0981a0452e47d8bcaf7b8cd8bc8ecce794413",
+      "bytes": 172240
+    },
+    {
+      "path": "_site/zdrowie.html",
+      "action": "UPDATE",
+      "before_sha256": "04c679e3001bc38d610dc6245ff7c772a412e66ca5177e552fa2eb938d394a58",
+      "after_sha256": "cf6bc3cf1efd73e0aad8c4564bf90ffceca4531a1ac5c446e138498c85adf169",
+      "bytes": 64674
+    },
+    {
+      "path": "_site/sitemap.xml",
+      "action": "UPDATE",
+      "before_sha256": "a4ba2c23395b17a3adddcca0b5c0134b7d844d3d01e8a9fe2c981059da1de13d",
+      "after_sha256": "f837a97be67644ea7ed79a9bd3ffef224b23174f97fc5562265abc0a791384f0",
+      "bytes": 21710
+    },
+    {
+      "path": "_site/llms.txt",
+      "action": "UPDATE",
+      "before_sha256": "f73b873fcafe1b408e041d83da2be60d9f2a5224b79c148f27622e8f9d493d8d",
+      "after_sha256": "521b617fa2ba4a904b387cc5ae8313e2658a1ae54e224a918c5cfd8644b0847c",
+      "bytes": 42348
+    },
+    {
+      "path": "_site/llms-full.txt",
+      "action": "UPDATE",
+      "before_sha256": "077610bb996b2c96822868fb46acd5e50a21a371a10ef3c413ffe4558422e7ed",
+      "after_sha256": "5f9b83e1f6e74f5072cebd7c72cf9e279383bfef12087c9ffaa4946fbee113eb",
+      "bytes": 1009337
+    },
+    {
+      "path": "_site/assets/data/search-index.json",
+      "action": "UPDATE",
+      "before_sha256": "9d8874f9038bc9c88e4fcaef86139824d5b14887adfd298b377942c80476277e",
+      "after_sha256": "510e012945375de5fe21318845e5f909381786a0da142bed46a62b55385bbc61",
+      "bytes": 1057449
+    },
+    {
+      "path": "_site/assets/pdf/cholesterol-ldl-norma-po-50.pdf",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "b087143e7f8a9877a7120c8e72486ddb152b4c1f4e95ff7cd8172e9d231ccd50",
+      "bytes": 696934
+    },
+    {
+      "path": "_site/data/crosslink-suggestions/cholesterol-ldl-norma-po-50.json",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5f5d218eea49839a88b0fda41cb3cabfb76468e2aaa5240a9a694b01f550e8b2",
+      "bytes": 1295
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-hero-para-czyta-lipidogram-przy-stole-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "65e9eab278a6b93f4116848badaa2c7592fed43bf8309654f0e58b3ce848e58a",
+      "bytes": 121256
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-hero-para-czyta-lipidogram-przy-stole-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "65e9eab278a6b93f4116848badaa2c7592fed43bf8309654f0e58b3ce848e58a",
+      "bytes": 121256
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-hero-para-czyta-lipidogram-przy-stole-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "413c73310627738bd1f5c8528769963e92d7294763921464c8f0e50d04d3da50",
+      "bytes": 146012
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-hero-para-czyta-lipidogram-przy-stole-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "413c73310627738bd1f5c8528769963e92d7294763921464c8f0e50d04d3da50",
+      "bytes": 146012
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-hero-para-czyta-lipidogram-przy-stole-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f92d98fa0517499669fb36da96e45e0cc32e81fad68385e812d3659dacdabc27",
+      "bytes": 251247
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-hero-para-czyta-lipidogram-przy-stole-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f92d98fa0517499669fb36da96e45e0cc32e81fad68385e812d3659dacdabc27",
+      "bytes": 251247
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-rozmowa-o-ryzyku-nie-o-wieku-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "0ab5452c088ea95d9a6049a5fbe2221a32f982cab1a189102fae9c37a8a71682",
+      "bytes": 113829
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-rozmowa-o-ryzyku-nie-o-wieku-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "0ab5452c088ea95d9a6049a5fbe2221a32f982cab1a189102fae9c37a8a71682",
+      "bytes": 113829
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-rozmowa-o-ryzyku-nie-o-wieku-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "6cbc4db7ba185628e00cd33a8215727b668eb4f2b26d39e4865799b1f55267a6",
+      "bytes": 129892
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-rozmowa-o-ryzyku-nie-o-wieku-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "6cbc4db7ba185628e00cd33a8215727b668eb4f2b26d39e4865799b1f55267a6",
+      "bytes": 129892
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-rozmowa-o-ryzyku-nie-o-wieku-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "91ea50bb3be9f39d3d00aa5292c71692bba4dc921fad32878a8c9955b93e412a",
+      "bytes": 241870
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-rozmowa-o-ryzyku-nie-o-wieku-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "91ea50bb3be9f39d3d00aa5292c71692bba4dc921fad32878a8c9955b93e412a",
+      "bytes": 241870
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-kolaz-kategorii-ryzyka-bez-liczb-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5ac8543f734c42ec4dc7d81481c75739db1fee1f81584598636efd65c9f3ab6b",
+      "bytes": 102548
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-kolaz-kategorii-ryzyka-bez-liczb-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5ac8543f734c42ec4dc7d81481c75739db1fee1f81584598636efd65c9f3ab6b",
+      "bytes": 102548
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-kolaz-kategorii-ryzyka-bez-liczb-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "0579d378eb6fed183f68f3ab175271796e0fa6b3c263e773ea72a175bf832a2d",
+      "bytes": 125842
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-kolaz-kategorii-ryzyka-bez-liczb-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "0579d378eb6fed183f68f3ab175271796e0fa6b3c263e773ea72a175bf832a2d",
+      "bytes": 125842
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-kolaz-kategorii-ryzyka-bez-liczb-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "299d2e4d3f0fb52faa366d1c0c2a1c631a9f7b8e8c00281bc1d861e221b8911b",
+      "bytes": 234501
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-kolaz-kategorii-ryzyka-bez-liczb-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "299d2e4d3f0fb52faa366d1c0c2a1c631a9f7b8e8c00281bc1d861e221b8911b",
+      "bytes": 234501
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-czytanie-lipidogramu-przy-stole-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "edf69adb2a456140cf1d4629dc3476414e6d6135ead8c0030b15dcd74f3765e8",
+      "bytes": 140547
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-czytanie-lipidogramu-przy-stole-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "edf69adb2a456140cf1d4629dc3476414e6d6135ead8c0030b15dcd74f3765e8",
+      "bytes": 140547
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-czytanie-lipidogramu-przy-stole-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a5b676cd33b012e7774b3fa700bde395f167348306d8089f39a32992464e8a66",
+      "bytes": 172192
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-czytanie-lipidogramu-przy-stole-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a5b676cd33b012e7774b3fa700bde395f167348306d8089f39a32992464e8a66",
+      "bytes": 172192
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-czytanie-lipidogramu-przy-stole-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "cc432c45e6759538da92d9717decb411e88998e2ac4f07accfcddb275c27f1f6",
+      "bytes": 285075
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-czytanie-lipidogramu-przy-stole-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "cc432c45e6759538da92d9717decb411e88998e2ac4f07accfcddb275c27f1f6",
+      "bytes": 285075
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-wizyta-w-poz-omowienie-wyniku-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "67baf295b820185a5f76fcbb5e7569a128327c7c962326b4fc7de963f17464fe",
+      "bytes": 101643
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-wizyta-w-poz-omowienie-wyniku-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "67baf295b820185a5f76fcbb5e7569a128327c7c962326b4fc7de963f17464fe",
+      "bytes": 101643
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-wizyta-w-poz-omowienie-wyniku-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "52236c129f00c188bc7bec0ff461837f6850059da84e4acf58cd24dc17b8ea22",
+      "bytes": 120228
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-wizyta-w-poz-omowienie-wyniku-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "52236c129f00c188bc7bec0ff461837f6850059da84e4acf58cd24dc17b8ea22",
+      "bytes": 120228
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-wizyta-w-poz-omowienie-wyniku-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a096f67ded6da2733f262b3c340a3ee2fac489611b8e7f0cb227883a04f76b2c",
+      "bytes": 226948
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-wizyta-w-poz-omowienie-wyniku-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a096f67ded6da2733f262b3c340a3ee2fac489611b8e7f0cb227883a04f76b2c",
+      "bytes": 226948
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-pobranie-krwi-do-lipidogramu-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f3e4081523fe9c5ef48ba70a53e90139e7fd879045c0142e95fed6edfc9a34bb",
+      "bytes": 117034
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-pobranie-krwi-do-lipidogramu-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f3e4081523fe9c5ef48ba70a53e90139e7fd879045c0142e95fed6edfc9a34bb",
+      "bytes": 117034
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-pobranie-krwi-do-lipidogramu-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5c5263291e32bf717c7ee7c2bb286b17f045c9ba1f4abdb73597dd5cf7bc5977",
+      "bytes": 135616
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-pobranie-krwi-do-lipidogramu-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5c5263291e32bf717c7ee7c2bb286b17f045c9ba1f4abdb73597dd5cf7bc5977",
+      "bytes": 135616
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-pobranie-krwi-do-lipidogramu-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5f46c9351ec695615bbcaad2825a0d3a4276a7545dab266717bf93fac4f67ecf",
+      "bytes": 252323
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-pobranie-krwi-do-lipidogramu-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5f46c9351ec695615bbcaad2825a0d3a4276a7545dab266717bf93fac4f67ecf",
+      "bytes": 252323
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-poranny-spacer-po-rozmowie-z-lekarzem-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "527e2a9edabe0e7ad7f24d2b2e73743459d0e9d28e6f1e5b1233f7d7480412a3",
+      "bytes": 134175
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-poranny-spacer-po-rozmowie-z-lekarzem-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "527e2a9edabe0e7ad7f24d2b2e73743459d0e9d28e6f1e5b1233f7d7480412a3",
+      "bytes": 134175
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-poranny-spacer-po-rozmowie-z-lekarzem-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "8e79c827e37175eccb70fe7e6a21e3b11dc57fd035ed7a1f2b9e4b6e6ab28605",
+      "bytes": 160040
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-poranny-spacer-po-rozmowie-z-lekarzem-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "8e79c827e37175eccb70fe7e6a21e3b11dc57fd035ed7a1f2b9e4b6e6ab28605",
+      "bytes": 160040
+    },
+    {
+      "path": "assets/cholesterol-ldl-norma-po-50-poranny-spacer-po-rozmowie-z-lekarzem-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "066736218642bc4e459b5afeabf0e9dbfd94fff6ea1c76a59c51b46e7b651ec5",
+      "bytes": 271535
+    },
+    {
+      "path": "_site/assets/cholesterol-ldl-norma-po-50-poranny-spacer-po-rozmowie-z-lekarzem-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "066736218642bc4e459b5afeabf0e9dbfd94fff6ea1c76a59c51b46e7b651ec5",
+      "bytes": 271535
+    }
+  ],
+  "files_count": 67
+}
