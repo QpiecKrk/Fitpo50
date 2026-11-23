@@ -1,0 +1,693 @@
+{
+  "version": 1,
+  "transaction_id": "article-powrot-do-formy-po-50-kompletny-przewodnik-1795423473017-87655",
+  "validation_profile": "technical",
+  "generated_at": "2026-11-23T09:44:57+01:00",
+  "status": "PUBLISHED",
+  "operation": "UPDATE",
+  "slug": "powrot-do-formy-po-50-kompletny-przewodnik",
+  "source_package_sha256": "11803a863b376d587071bb0a1df9a947dad98206c8a1ddb315ba52104b52c9ca",
+  "url": "https://fitpo50.pl/powrot-do-formy-po-50-kompletny-przewodnik.html",
+  "manifest_file": "data/reports/article-publications/powrot-do-formy-po-50-kompletny-przewodnik.json",
+  "validation_receipt": "28537b91c58c73de2eb7a722bdc61d0143fea930a94f5e6250e78a9217aa137e",
+  "gates": [
+    "CONTENT_READY",
+    "ARTICLE_PREFLIGHT",
+    "MEDIA_MANIFEST",
+    "ARTICLE_CONTRACT",
+    "SCHEMA_VALIDATION",
+    "MIRROR_SYNC",
+    "PREDEPLOY_STAGING",
+    "TECHNICAL_PREVIEW_DESKTOP_MOBILE_PDF",
+    "POST_PROMOTION_VALIDATION",
+    "POST_PUBLICATION_BASELINE_AND_GSC_QUEUE"
+  ],
+  "files": [
+    {
+      "path": "powrot-do-formy-po-50-kompletny-przewodnik.html",
+      "action": "UPDATE",
+      "before_sha256": "5a2b2f37b40917c6934028763cb23980ed464fb696e86b572bb9d5247a58b427",
+      "after_sha256": "cecc7452b8c029f794e6d662aacb28df9bc0c48a4739e0a8459cdbe72814d080",
+      "bytes": 84386
+    },
+    {
+      "path": "index.html",
+      "action": "UPDATE",
+      "before_sha256": "00f3e29e345bf4f9a3d0feb5fd015e586a7b1be459f9b23965f02a81fe2f5cfa",
+      "after_sha256": "f99e412336363678b921dcd70f5c785e867cecab2a37848fd9cb7b2afc585828",
+      "bytes": 71520
+    },
+    {
+      "path": "porady.html",
+      "action": "UPDATE",
+      "before_sha256": "166e0eff2cc4d280c60200461f8b0690e851bcc8d0255636d49ee1121e39397a",
+      "after_sha256": "2d3a0e8eb248c977ca106a5c555020d72e63c0b69e6bf47d4d18473ebc3e749d",
+      "bytes": 172367
+    },
+    {
+      "path": "sitemap.xml",
+      "action": "UPDATE",
+      "before_sha256": "f0fb441f96dc09dd5dbae799f499f17c1d83979bb5c2bc11cf00b53540f65593",
+      "after_sha256": "68b1960f6c46076553748fd6d190fdb816b55ba803ebf68963d4c8e264c91624",
+      "bytes": 21710
+    },
+    {
+      "path": "llms.txt",
+      "action": "UPDATE",
+      "before_sha256": "74421fc6fc3fd3f8586b3a5bb809319f4df84b77c99f10048051bf0b67857ab0",
+      "after_sha256": "ced9e3f82bb3158062a1872854f533027d953c1acd0c4cf5170b83dea47b4196",
+      "bytes": 42398
+    },
+    {
+      "path": "llms-full.txt",
+      "action": "UPDATE",
+      "before_sha256": "e642a4e4afe911485743aabde8edcacb58686a97b56937194c39bd38f033fe2e",
+      "after_sha256": "237394b7c7b797332025a61a4ee877c60fcb41442da4a5238873090c7b6d9269",
+      "bytes": 1060721
+    },
+    {
+      "path": "assets/data/search-index.json",
+      "action": "UPDATE",
+      "before_sha256": "9c106c3a094ec1923886db9ea02453c33810e2f20f247797688f666bfc704a37",
+      "after_sha256": "d9034a6afab227e136dd898a66aea50401ff9b72f08a16d1ec17efd81c5299c3",
+      "bytes": 1109128
+    },
+    {
+      "path": "assets/pdf/powrot-do-formy-po-50-kompletny-przewodnik.pdf",
+      "action": "UPDATE",
+      "before_sha256": "85f8bb4103d8407980370855e2d937522b3e7e0152c497763b5e5c7d78d810cc",
+      "after_sha256": "b59ca68f924c351507536a7f0cb6c2332b43c14325c9fcbcb9765372780be9d2",
+      "bytes": 1056911
+    },
+    {
+      "path": "data/crosslink-suggestions/powrot-do-formy-po-50-kompletny-przewodnik.json",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "32ed69288a82e7f477a8edb4490be6b74065875fe6e9edf9b3c2b620ed2be518",
+      "bytes": 1343
+    },
+    {
+      "path": "data/reports/article-preview/powrot-do-formy-po-50-kompletny-przewodnik.json",
+      "action": "UPDATE",
+      "before_sha256": "f43fe9b48aefad5c2ce7d252063c4230b032a767e296d8dd7f63707b674e8a0a",
+      "after_sha256": "d7137af8544c2f1f0f0b16f2a230ecda966b0a0b1e3c97a526361564864e7131",
+      "bytes": 39117
+    },
+    {
+      "path": "data/reports/article-preview/powrot-do-formy-po-50-kompletny-przewodnik.md",
+      "action": "UPDATE",
+      "before_sha256": "dbe4f8a1d0bc9050db80d7b6a2c21d8547a3786ddbb8e2331cba1d0763b76072",
+      "after_sha256": "73cb94c41c629c2afc690776390891336ab344a3cad77de923e89e401ee1a075",
+      "bytes": 366
+    },
+    {
+      "path": "data/reports/published-articles-log.json",
+      "action": "UPDATE",
+      "before_sha256": "ec1e1a89fab61f3c04341514ef9c80bfdd7ee819dce206bc51705f628311be49",
+      "after_sha256": "4f144c2e1c5bb3550870c585afa27884f819c1fdac417740cc684b722847f81d",
+      "bytes": 99308
+    },
+    {
+      "path": "data/reports/gsc-after-publication-queue.json",
+      "action": "UPDATE",
+      "before_sha256": "6cd23ef7924414c86bc909cbfdcb54a90435fa3d51921c9bf595805952df9f00",
+      "after_sha256": "d2b49de9409d9cd0af6217382f47e6ac62bbfeab74be30d9cc4e9c1d2eaa9396",
+      "bytes": 11697
+    },
+    {
+      "path": "data/reports/gsc-after-publication-queue.txt",
+      "action": "UPDATE",
+      "before_sha256": "531a1d2c1748e5ee4d57c8549e81f251e6f700ecab1b720dced11260520b1fbe",
+      "after_sha256": "d4bb764a7bae3447cd033c10e81dd48d391bf5aced7a2ab38a9a592df33bab29",
+      "bytes": 5736
+    },
+    {
+      "path": "_site/powrot-do-formy-po-50-kompletny-przewodnik.html",
+      "action": "UPDATE",
+      "before_sha256": "5a2b2f37b40917c6934028763cb23980ed464fb696e86b572bb9d5247a58b427",
+      "after_sha256": "cecc7452b8c029f794e6d662aacb28df9bc0c48a4739e0a8459cdbe72814d080",
+      "bytes": 84386
+    },
+    {
+      "path": "_site/index.html",
+      "action": "UPDATE",
+      "before_sha256": "00f3e29e345bf4f9a3d0feb5fd015e586a7b1be459f9b23965f02a81fe2f5cfa",
+      "after_sha256": "f99e412336363678b921dcd70f5c785e867cecab2a37848fd9cb7b2afc585828",
+      "bytes": 71520
+    },
+    {
+      "path": "_site/porady.html",
+      "action": "UPDATE",
+      "before_sha256": "166e0eff2cc4d280c60200461f8b0690e851bcc8d0255636d49ee1121e39397a",
+      "after_sha256": "2d3a0e8eb248c977ca106a5c555020d72e63c0b69e6bf47d4d18473ebc3e749d",
+      "bytes": 172367
+    },
+    {
+      "path": "_site/sitemap.xml",
+      "action": "UPDATE",
+      "before_sha256": "f0fb441f96dc09dd5dbae799f499f17c1d83979bb5c2bc11cf00b53540f65593",
+      "after_sha256": "68b1960f6c46076553748fd6d190fdb816b55ba803ebf68963d4c8e264c91624",
+      "bytes": 21710
+    },
+    {
+      "path": "_site/llms.txt",
+      "action": "UPDATE",
+      "before_sha256": "74421fc6fc3fd3f8586b3a5bb809319f4df84b77c99f10048051bf0b67857ab0",
+      "after_sha256": "ced9e3f82bb3158062a1872854f533027d953c1acd0c4cf5170b83dea47b4196",
+      "bytes": 42398
+    },
+    {
+      "path": "_site/llms-full.txt",
+      "action": "UPDATE",
+      "before_sha256": "e642a4e4afe911485743aabde8edcacb58686a97b56937194c39bd38f033fe2e",
+      "after_sha256": "237394b7c7b797332025a61a4ee877c60fcb41442da4a5238873090c7b6d9269",
+      "bytes": 1060721
+    },
+    {
+      "path": "_site/assets/data/search-index.json",
+      "action": "UPDATE",
+      "before_sha256": "9c106c3a094ec1923886db9ea02453c33810e2f20f247797688f666bfc704a37",
+      "after_sha256": "d9034a6afab227e136dd898a66aea50401ff9b72f08a16d1ec17efd81c5299c3",
+      "bytes": 1109128
+    },
+    {
+      "path": "_site/assets/pdf/powrot-do-formy-po-50-kompletny-przewodnik.pdf",
+      "action": "UPDATE",
+      "before_sha256": "85f8bb4103d8407980370855e2d937522b3e7e0152c497763b5e5c7d78d810cc",
+      "after_sha256": "b59ca68f924c351507536a7f0cb6c2332b43c14325c9fcbcb9765372780be9d2",
+      "bytes": 1056911
+    },
+    {
+      "path": "_site/data/crosslink-suggestions/powrot-do-formy-po-50-kompletny-przewodnik.json",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "32ed69288a82e7f477a8edb4490be6b74065875fe6e9edf9b3c2b620ed2be518",
+      "bytes": 1343
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "474e03fa83462702ec2dfb150405202898f108ec1a999d289b080075c1304a49",
+      "bytes": 125088
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "474e03fa83462702ec2dfb150405202898f108ec1a999d289b080075c1304a49",
+      "bytes": 125088
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f793dc42d7f73dc2c1bdeb6b17e95e89ac2f7d4059a1f0fa1ea838ebbd4754ec",
+      "bytes": 166068
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f793dc42d7f73dc2c1bdeb6b17e95e89ac2f7d4059a1f0fa1ea838ebbd4754ec",
+      "bytes": 166068
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "808131d982b53dde6dbe6de358eff1ef2e2b33c1e0121859902abdbacf3d6c05",
+      "bytes": 274739
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "808131d982b53dde6dbe6de358eff1ef2e2b33c1e0121859902abdbacf3d6c05",
+      "bytes": 274739
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ade29cdbb66f14be831c35882293f2512e43f669d3d68f3acef37cfcff7ae4ff",
+      "bytes": 146779
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ade29cdbb66f14be831c35882293f2512e43f669d3d68f3acef37cfcff7ae4ff",
+      "bytes": 146779
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5fb04a0e4f4497c97e06ae85a445f34cb0e20b1d1884db91186efdacad9fc959",
+      "bytes": 186990
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5fb04a0e4f4497c97e06ae85a445f34cb0e20b1d1884db91186efdacad9fc959",
+      "bytes": 186990
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ab2adb5ebf8a002dbc7a4d1f48790037f6bc36b7af31876fb4f525e0e798de1e",
+      "bytes": 291759
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ab2adb5ebf8a002dbc7a4d1f48790037f6bc36b7af31876fb4f525e0e798de1e",
+      "bytes": 291759
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "afe0a85411db1c2295c1abce9412510657785aaaaae004c2b03fcd692c996e94",
+      "bytes": 79510
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "afe0a85411db1c2295c1abce9412510657785aaaaae004c2b03fcd692c996e94",
+      "bytes": 79510
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2e8d247649855f6b082064eea2abdae80c076f0a646004f26ffab0d19f83933e",
+      "bytes": 94338
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2e8d247649855f6b082064eea2abdae80c076f0a646004f26ffab0d19f83933e",
+      "bytes": 94338
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c84f26540f8d07235244178fba2cc2ce20f3281de256b7efd262ac40746489bd",
+      "bytes": 212970
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c84f26540f8d07235244178fba2cc2ce20f3281de256b7efd262ac40746489bd",
+      "bytes": 212970
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ee399e883434f1e173f54ad67b6a6b2b587fd6e764a8c5127d704e55bad36af8",
+      "bytes": 74717
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ee399e883434f1e173f54ad67b6a6b2b587fd6e764a8c5127d704e55bad36af8",
+      "bytes": 74717
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "238479e904edac597650d6c409a40ab7ef0057875a159d993c872ea403967519",
+      "bytes": 80324
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "238479e904edac597650d6c409a40ab7ef0057875a159d993c872ea403967519",
+      "bytes": 80324
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f17f45080ff99873ed07ef04039e9e275818a1e767e8df69435bc0c40a4927f9",
+      "bytes": 190321
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f17f45080ff99873ed07ef04039e9e275818a1e767e8df69435bc0c40a4927f9",
+      "bytes": 190321
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "199c1644468b4d925f94b3823195ee7f54ab6276230bd561e9db4456f7b0fc12",
+      "bytes": 57918
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "199c1644468b4d925f94b3823195ee7f54ab6276230bd561e9db4456f7b0fc12",
+      "bytes": 57918
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f42e0137dd455276be427501c5962b2411031df1f8514b8ee045f7fddec87d08",
+      "bytes": 67482
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f42e0137dd455276be427501c5962b2411031df1f8514b8ee045f7fddec87d08",
+      "bytes": 67482
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "036d1390ebc1abe103f5e670d66600d1e5673fb0f68a24a2faffd6592740c55f",
+      "bytes": 156213
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "036d1390ebc1abe103f5e670d66600d1e5673fb0f68a24a2faffd6592740c55f",
+      "bytes": 156213
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "36728b3d75a7814be910d80834cad3570e51dea339bc9427249977583419ea08",
+      "bytes": 74744
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "36728b3d75a7814be910d80834cad3570e51dea339bc9427249977583419ea08",
+      "bytes": 74744
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2f31f82102ff2e10e0c586cb3338daf19aa04da1b4e1d4c08c7a00d879f540db",
+      "bytes": 89336
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2f31f82102ff2e10e0c586cb3338daf19aa04da1b4e1d4c08c7a00d879f540db",
+      "bytes": 89336
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "868021d6f3db3f1be6308658209eca7fb803550c0dc66b3255720956be44196d",
+      "bytes": 194308
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "868021d6f3db3f1be6308658209eca7fb803550c0dc66b3255720956be44196d",
+      "bytes": 194308
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "29620b160c47910beb127b33a43ce9012f5a033e39ce09f23eadddbd186c98db",
+      "bytes": 118926
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "29620b160c47910beb127b33a43ce9012f5a033e39ce09f23eadddbd186c98db",
+      "bytes": 118926
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a895ecb98cfc573faf50a837154c3ed16705e26b05503fb08a3c3a74c74e9730",
+      "bytes": 146134
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a895ecb98cfc573faf50a837154c3ed16705e26b05503fb08a3c3a74c74e9730",
+      "bytes": 146134
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "24215d26faf5eb529c8e4786ba82ef70baa9c3091ad8908c4d23dadc1125374d",
+      "bytes": 273884
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "24215d26faf5eb529c8e4786ba82ef70baa9c3091ad8908c4d23dadc1125374d",
+      "bytes": 273884
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "d865fc45a1304e2c339def484c9d382375b78ef555fed13b224a488941eeaa1b",
+      "bytes": 123886
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "d865fc45a1304e2c339def484c9d382375b78ef555fed13b224a488941eeaa1b",
+      "bytes": 123886
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "d3000df7960c74a7cbdaaf5282c27fbfcc6ead1a9ebc46d203441adb5d0e9132",
+      "bytes": 163538
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "d3000df7960c74a7cbdaaf5282c27fbfcc6ead1a9ebc46d203441adb5d0e9132",
+      "bytes": 163538
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "399fe772885483b78328620f9294f84d3fcb734fb78e587e3f4671fdd8333971",
+      "bytes": 297121
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "399fe772885483b78328620f9294f84d3fcb734fb78e587e3f4671fdd8333971",
+      "bytes": 297121
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "583a01d19f495b280cdd69ee5bc85107b7626477e990088ae2599c96c71edcac",
+      "bytes": 64066
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "583a01d19f495b280cdd69ee5bc85107b7626477e990088ae2599c96c71edcac",
+      "bytes": 64066
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "69007e1aed23d3bebb0bdeedbcd56894f436e43d25e750f841797260337bb674",
+      "bytes": 74090
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "69007e1aed23d3bebb0bdeedbcd56894f436e43d25e750f841797260337bb674",
+      "bytes": 74090
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "fe60d2428c22f2dcf0d7a726d8109ac92153163f158e565ac3a2c0f550340a09",
+      "bytes": 175530
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "fe60d2428c22f2dcf0d7a726d8109ac92153163f158e565ac3a2c0f550340a09",
+      "bytes": 175530
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "85eb0847f4bc2488cec532f6e9ce547cf8866ff291a0218854afeebde7af4aaa",
+      "bytes": 64760
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "85eb0847f4bc2488cec532f6e9ce547cf8866ff291a0218854afeebde7af4aaa",
+      "bytes": 64760
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a011553e0dc079407c61ea394c81623ffb1801f2b4f056daf507c3c8f5a2de57",
+      "bytes": 79206
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a011553e0dc079407c61ea394c81623ffb1801f2b4f056daf507c3c8f5a2de57",
+      "bytes": 79206
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "50d85d106c627f91bc6d0221a195ea645c2b7e3eea73c6d3755a4b4c6f99a3b2",
+      "bytes": 174244
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "50d85d106c627f91bc6d0221a195ea645c2b7e3eea73c6d3755a4b4c6f99a3b2",
+      "bytes": 174244
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ac250009e4331ee5cc19c42db834e07f8e955e66cd4178a25adcb62a3e96ba0c",
+      "bytes": 96153
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ac250009e4331ee5cc19c42db834e07f8e955e66cd4178a25adcb62a3e96ba0c",
+      "bytes": 96153
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1b4bfffab2edc66633fa0829a9dbb11d8be3792c65b95e5b4497a6d6858e3d37",
+      "bytes": 116224
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1b4bfffab2edc66633fa0829a9dbb11d8be3792c65b95e5b4497a6d6858e3d37",
+      "bytes": 116224
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "0d037f7ea07694f1f6ba0b9c1ab4e35acfbd5d7441992eb1af09c8b581f0432f",
+      "bytes": 242944
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "0d037f7ea07694f1f6ba0b9c1ab4e35acfbd5d7441992eb1af09c8b581f0432f",
+      "bytes": 242944
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "275a4e0306923827407a1a5b33262a9073b26921a1cd1a74d1d529b95e1241ad",
+      "bytes": 71991
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "275a4e0306923827407a1a5b33262a9073b26921a1cd1a74d1d529b95e1241ad",
+      "bytes": 71991
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "cab8a41801a4e607c1f97a4996619cea9236ffe15d3b19a16b8c6ada8e385ea5",
+      "bytes": 85414
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "cab8a41801a4e607c1f97a4996619cea9236ffe15d3b19a16b8c6ada8e385ea5",
+      "bytes": 85414
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "887848df0985d727b554ba9641d6c58bebb30f2b071a38a61e140278e0043cb5",
+      "bytes": 186783
+    },
+    {
+      "path": "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "887848df0985d727b554ba9641d6c58bebb30f2b071a38a61e140278e0043cb5",
+      "bytes": 186783
+    }
+  ],
+  "files_count": 95
+}

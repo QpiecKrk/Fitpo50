@@ -1,7 +1,117 @@
 {
   "version": 2,
-  "updated_at": "2026-11-22T06:34:39+01:00",
+  "updated_at": "2026-11-23T09:44:57+01:00",
   "items": [
+    {
+      "slug": "powrot-do-formy-po-50-kompletny-przewodnik",
+      "url": "https://fitpo50.pl/powrot-do-formy-po-50-kompletny-przewodnik.html",
+      "operation": "UPDATE",
+      "transaction_id": "article-powrot-do-formy-po-50-kompletny-przewodnik-1795423473017-87655",
+      "first_published_at": "2026-11-23T09:44:57+01:00",
+      "last_published_at": "2026-11-23T09:44:57+01:00",
+      "status": "PUBLISHED_AWAITING_GSC",
+      "baseline": {
+        "captured_at": "2026-11-23T09:44:57+01:00",
+        "status": "GSC_INPUT_UNAVAILABLE",
+        "gsc_generated_at": "2026-11-20T07:51:59+01:00",
+        "window": "rolling_28_days",
+        "range": {
+          "start": "2026-10-23",
+          "end": "2026-11-19"
+        },
+        "metrics": {
+          "clicks": 0,
+          "impressions": 12,
+          "ctr": 0,
+          "position": 21.416666666666668
+        },
+        "source_file": "web-28-current-pages.csv",
+        "contract_status": "FAIL",
+        "contract_errors": [
+          "Dane GSC są nieaktualne: 73.9 h, limit 72 h.",
+          "Końcowa data GSC jest zbyt stara: 2026-11-19 (4.0 dnia; limit 3)."
+        ]
+      },
+      "checkpoints": {
+        "day_7": {
+          "due_date": "2026-11-30",
+          "snapshot": null
+        },
+        "day_14": {
+          "due_date": "2026-12-07",
+          "snapshot": null
+        },
+        "day_28": {
+          "due_date": "2026-12-21",
+          "snapshot": null
+        }
+      },
+      "first_impression_after_publication_at": null,
+      "first_click_after_publication_at": null,
+      "indexed_without_impressions_at": null,
+      "gsc_submission_urls": [
+        "https://fitpo50.pl/powrot-do-formy-po-50-kompletny-przewodnik.html"
+      ],
+      "source_urls_for_recrawl": [
+        "https://fitpo50.pl/",
+        "https://fitpo50.pl/porady.html",
+        "https://fitpo50.pl/rusz-sie.html"
+      ],
+      "sitemap_url": "https://fitpo50.pl/sitemap.xml",
+      "publication_events": [
+        {
+          "event_id": "article-powrot-do-formy-po-50-kompletny-przewodnik-1795423473017-87655",
+          "operation": "UPDATE",
+          "published_at": "2026-11-23T09:44:57+01:00",
+          "baseline": {
+            "captured_at": "2026-11-23T09:44:57+01:00",
+            "status": "GSC_INPUT_UNAVAILABLE",
+            "gsc_generated_at": "2026-11-20T07:51:59+01:00",
+            "window": "rolling_28_days",
+            "range": {
+              "start": "2026-10-23",
+              "end": "2026-11-19"
+            },
+            "metrics": {
+              "clicks": 0,
+              "impressions": 12,
+              "ctr": 0,
+              "position": 21.416666666666668
+            },
+            "source_file": "web-28-current-pages.csv",
+            "contract_status": "FAIL",
+            "contract_errors": [
+              "Dane GSC są nieaktualne: 73.9 h, limit 72 h.",
+              "Końcowa data GSC jest zbyt stara: 2026-11-19 (4.0 dnia; limit 3)."
+            ]
+          },
+          "checkpoints": {
+            "day_7": {
+              "due_date": "2026-11-30",
+              "snapshot": null
+            },
+            "day_14": {
+              "due_date": "2026-12-07",
+              "snapshot": null
+            },
+            "day_28": {
+              "due_date": "2026-12-21",
+              "snapshot": null
+            }
+          },
+          "gsc_submission_urls": [
+            "https://fitpo50.pl/powrot-do-formy-po-50-kompletny-przewodnik.html"
+          ],
+          "source_urls_for_recrawl": [
+            "https://fitpo50.pl/",
+            "https://fitpo50.pl/porady.html",
+            "https://fitpo50.pl/rusz-sie.html"
+          ]
+        }
+      ],
+      "signal_definition": "Pierwszy sygnał oznacza pierwszy odczyt, w którym krocząca metryka 28-dniowa przekroczyła baseline; przy baseline równym 0 jest to pierwsze widoczne wyświetlenie lub kliknięcie.",
+      "monitoring_note": "Metryki GSC są kroczącym oknem 28 dni; różnice są sygnałem po publikacji, nie czystą atrybucją efektu."
+    },
     {
       "slug": "jak-zaczac-na-silowni-po-50",
       "url": "https://fitpo50.pl/jak-zaczac-na-silowni-po-50.html",

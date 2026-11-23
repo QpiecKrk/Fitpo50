@@ -111,9 +111,9 @@ section: "Ciekawe"
   section: "Ruch"
   summary: "Pilates to nie zajęcia dla pań w leginsach. Trening, który po 50-tce może uchronić Cię przed niepełnosprawnością. Twarde fakty."
 - url: https://fitpo50.pl/powrot-do-formy-po-50-kompletny-przewodnik.html
-  title: "Powrót do formy po 50-tce — kompletny przewodnik od kanapy do siłowni | FitPo50"
+  title: "Powrót do formy po 50-tce: bezpieczny plan na sześć tygodni | FitPo50"
   section: "Ruch"
-  summary: "Praktyczny plan powrotu do formy po 50-tce: badania, pierwsze treningi, dieta i regeneracja krok po kroku. Bez chaosu i bez kontuzji."
+  summary: "Powrót do formy po 50: kto zaczyna sam, a kto z lekarzem, 6 prostych ćwiczeń, pierwszy tydzień dzień po dniu, marsz, równowaga, sen i plan na 6 tygodni."
 - url: https://fitpo50.pl/sen-po-50.html
   title: "Sen po 50-tce: regeneracja, mięśnie i energia | FitPo50"
   section: "Zdrowie"

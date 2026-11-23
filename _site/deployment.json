@@ -1,28 +1,435 @@
 {
   "version": 4,
-  "release_id": "6e28b2d8-c1b4-4749-994d-be06bf26e58d",
-  "prepared_at": "2026-11-22T09:14:02+01:00",
-  "prepared_from_head": "b578c6fbdc59e4279609166b7d44b8cb46c4e3c5",
-  "publication_state_sha256": "68f0fc225bd29916fdee8c5ed139341b0103e219df8084c1168d4161fcebe02c",
-  "public_fingerprint_sha256": "f2b81e6224df937c3ef17f89cf569142b1f19f257d7c2b001dacffb397c42c02",
+  "release_id": "6fa56ef9-82dc-4d5b-ba01-a3833f9f7600",
+  "prepared_at": "2026-11-23T09:46:56+01:00",
+  "prepared_from_head": "63dfc53f2045c3b9310c9fcbaa95a45b191a3e06",
+  "publication_state_sha256": "2ced0b37842a7a62352e0b486e6490acf4d326238fbcfc7984613896dbcdc216",
+  "public_fingerprint_sha256": "90bed92c461027a1d096979ec303980e2c7a2725f1cd0826cf16dd7cdb25462f",
   "release_files": [
+    "_site/assets/data/search-index.json",
+    "_site/assets/pdf/powrot-do-formy-po-50-kompletny-przewodnik.pdf",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.avif",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.jpg",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.webp",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.avif",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.jpg",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.webp",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.avif",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.jpg",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.avif",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.jpg",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.webp",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.avif",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.jpg",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.webp",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.avif",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.jpg",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.webp",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.avif",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.jpg",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.webp",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.avif",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.jpg",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.webp",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.avif",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.jpg",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.webp",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.avif",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.jpg",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.webp",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.avif",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.jpg",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.webp",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.avif",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.jpg",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.webp",
+    "_site/data/crosslink-suggestions/powrot-do-formy-po-50-kompletny-przewodnik.json",
     "_site/deployment.json",
+    "_site/index.html",
+    "_site/llms-full.txt",
+    "_site/llms.txt",
+    "_site/porady.html",
+    "_site/powrot-do-formy-po-50-kompletny-przewodnik.html",
     "_site/sitemap.xml",
+    "assets/data/search-index.json",
+    "assets/pdf/powrot-do-formy-po-50-kompletny-przewodnik.pdf",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.avif",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.jpg",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.webp",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.avif",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.jpg",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.webp",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.avif",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.jpg",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.avif",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.jpg",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.webp",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.avif",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.jpg",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.webp",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.avif",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.jpg",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.webp",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.avif",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.jpg",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.webp",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.avif",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.jpg",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.webp",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.avif",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.jpg",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.webp",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.avif",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.jpg",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.webp",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.avif",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.jpg",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.webp",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.avif",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.jpg",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.webp",
+    "data/crosslink-suggestions/powrot-do-formy-po-50-kompletny-przewodnik.json",
+    "data/reports/article-preview/powrot-do-formy-po-50-kompletny-przewodnik.json",
+    "data/reports/article-preview/powrot-do-formy-po-50-kompletny-przewodnik.md",
+    "data/reports/article-publications/powrot-do-formy-po-50-kompletny-przewodnik.json",
+    "data/reports/gsc-after-publication-queue.json",
+    "data/reports/gsc-after-publication-queue.txt",
+    "data/reports/published-articles-log.json",
     "deployment.json",
+    "index.html",
+    "llms-full.txt",
+    "llms.txt",
+    "porady.html",
+    "powrot-do-formy-po-50-kompletny-przewodnik.html",
     "sitemap.xml"
   ],
   "release_file_hashes": {
-    "_site/sitemap.xml": "f0fb441f96dc09dd5dbae799f499f17c1d83979bb5c2bc11cf00b53540f65593",
-    "sitemap.xml": "f0fb441f96dc09dd5dbae799f499f17c1d83979bb5c2bc11cf00b53540f65593"
+    "_site/assets/data/search-index.json": "d9034a6afab227e136dd898a66aea50401ff9b72f08a16d1ec17efd81c5299c3",
+    "_site/assets/pdf/powrot-do-formy-po-50-kompletny-przewodnik.pdf": "b59ca68f924c351507536a7f0cb6c2332b43c14325c9fcbcb9765372780be9d2",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.avif": "afe0a85411db1c2295c1abce9412510657785aaaaae004c2b03fcd692c996e94",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.jpg": "c84f26540f8d07235244178fba2cc2ce20f3281de256b7efd262ac40746489bd",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.webp": "2e8d247649855f6b082064eea2abdae80c076f0a646004f26ffab0d19f83933e",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.avif": "d865fc45a1304e2c339def484c9d382375b78ef555fed13b224a488941eeaa1b",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.jpg": "399fe772885483b78328620f9294f84d3fcb734fb78e587e3f4671fdd8333971",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.webp": "d3000df7960c74a7cbdaaf5282c27fbfcc6ead1a9ebc46d203441adb5d0e9132",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.avif": "474e03fa83462702ec2dfb150405202898f108ec1a999d289b080075c1304a49",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.jpg": "808131d982b53dde6dbe6de358eff1ef2e2b33c1e0121859902abdbacf3d6c05",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp": "f793dc42d7f73dc2c1bdeb6b17e95e89ac2f7d4059a1f0fa1ea838ebbd4754ec",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.avif": "36728b3d75a7814be910d80834cad3570e51dea339bc9427249977583419ea08",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.jpg": "868021d6f3db3f1be6308658209eca7fb803550c0dc66b3255720956be44196d",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.webp": "2f31f82102ff2e10e0c586cb3338daf19aa04da1b4e1d4c08c7a00d879f540db",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.avif": "ee399e883434f1e173f54ad67b6a6b2b587fd6e764a8c5127d704e55bad36af8",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.jpg": "f17f45080ff99873ed07ef04039e9e275818a1e767e8df69435bc0c40a4927f9",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.webp": "238479e904edac597650d6c409a40ab7ef0057875a159d993c872ea403967519",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.avif": "199c1644468b4d925f94b3823195ee7f54ab6276230bd561e9db4456f7b0fc12",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.jpg": "036d1390ebc1abe103f5e670d66600d1e5673fb0f68a24a2faffd6592740c55f",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.webp": "f42e0137dd455276be427501c5962b2411031df1f8514b8ee045f7fddec87d08",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.avif": "275a4e0306923827407a1a5b33262a9073b26921a1cd1a74d1d529b95e1241ad",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.jpg": "887848df0985d727b554ba9641d6c58bebb30f2b071a38a61e140278e0043cb5",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.webp": "cab8a41801a4e607c1f97a4996619cea9236ffe15d3b19a16b8c6ada8e385ea5",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.avif": "29620b160c47910beb127b33a43ce9012f5a033e39ce09f23eadddbd186c98db",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.jpg": "24215d26faf5eb529c8e4786ba82ef70baa9c3091ad8908c4d23dadc1125374d",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.webp": "a895ecb98cfc573faf50a837154c3ed16705e26b05503fb08a3c3a74c74e9730",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.avif": "583a01d19f495b280cdd69ee5bc85107b7626477e990088ae2599c96c71edcac",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.jpg": "fe60d2428c22f2dcf0d7a726d8109ac92153163f158e565ac3a2c0f550340a09",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.webp": "69007e1aed23d3bebb0bdeedbcd56894f436e43d25e750f841797260337bb674",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.avif": "ade29cdbb66f14be831c35882293f2512e43f669d3d68f3acef37cfcff7ae4ff",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.jpg": "ab2adb5ebf8a002dbc7a4d1f48790037f6bc36b7af31876fb4f525e0e798de1e",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.webp": "5fb04a0e4f4497c97e06ae85a445f34cb0e20b1d1884db91186efdacad9fc959",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.avif": "ac250009e4331ee5cc19c42db834e07f8e955e66cd4178a25adcb62a3e96ba0c",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.jpg": "0d037f7ea07694f1f6ba0b9c1ab4e35acfbd5d7441992eb1af09c8b581f0432f",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.webp": "1b4bfffab2edc66633fa0829a9dbb11d8be3792c65b95e5b4497a6d6858e3d37",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.avif": "85eb0847f4bc2488cec532f6e9ce547cf8866ff291a0218854afeebde7af4aaa",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.jpg": "50d85d106c627f91bc6d0221a195ea645c2b7e3eea73c6d3755a4b4c6f99a3b2",
+    "_site/assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.webp": "a011553e0dc079407c61ea394c81623ffb1801f2b4f056daf507c3c8f5a2de57",
+    "_site/data/crosslink-suggestions/powrot-do-formy-po-50-kompletny-przewodnik.json": "32ed69288a82e7f477a8edb4490be6b74065875fe6e9edf9b3c2b620ed2be518",
+    "_site/index.html": "f99e412336363678b921dcd70f5c785e867cecab2a37848fd9cb7b2afc585828",
+    "_site/llms-full.txt": "237394b7c7b797332025a61a4ee877c60fcb41442da4a5238873090c7b6d9269",
+    "_site/llms.txt": "ced9e3f82bb3158062a1872854f533027d953c1acd0c4cf5170b83dea47b4196",
+    "_site/porady.html": "2d3a0e8eb248c977ca106a5c555020d72e63c0b69e6bf47d4d18473ebc3e749d",
+    "_site/powrot-do-formy-po-50-kompletny-przewodnik.html": "cecc7452b8c029f794e6d662aacb28df9bc0c48a4739e0a8459cdbe72814d080",
+    "_site/sitemap.xml": "68b1960f6c46076553748fd6d190fdb816b55ba803ebf68963d4c8e264c91624",
+    "assets/data/search-index.json": "d9034a6afab227e136dd898a66aea50401ff9b72f08a16d1ec17efd81c5299c3",
+    "assets/pdf/powrot-do-formy-po-50-kompletny-przewodnik.pdf": "b59ca68f924c351507536a7f0cb6c2332b43c14325c9fcbcb9765372780be9d2",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.avif": "afe0a85411db1c2295c1abce9412510657785aaaaae004c2b03fcd692c996e94",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.jpg": "c84f26540f8d07235244178fba2cc2ce20f3281de256b7efd262ac40746489bd",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.webp": "2e8d247649855f6b082064eea2abdae80c076f0a646004f26ffab0d19f83933e",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.avif": "d865fc45a1304e2c339def484c9d382375b78ef555fed13b224a488941eeaa1b",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.jpg": "399fe772885483b78328620f9294f84d3fcb734fb78e587e3f4671fdd8333971",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.webp": "d3000df7960c74a7cbdaaf5282c27fbfcc6ead1a9ebc46d203441adb5d0e9132",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.avif": "474e03fa83462702ec2dfb150405202898f108ec1a999d289b080075c1304a49",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.jpg": "808131d982b53dde6dbe6de358eff1ef2e2b33c1e0121859902abdbacf3d6c05",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp": "f793dc42d7f73dc2c1bdeb6b17e95e89ac2f7d4059a1f0fa1ea838ebbd4754ec",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.avif": "36728b3d75a7814be910d80834cad3570e51dea339bc9427249977583419ea08",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.jpg": "868021d6f3db3f1be6308658209eca7fb803550c0dc66b3255720956be44196d",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.webp": "2f31f82102ff2e10e0c586cb3338daf19aa04da1b4e1d4c08c7a00d879f540db",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.avif": "ee399e883434f1e173f54ad67b6a6b2b587fd6e764a8c5127d704e55bad36af8",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.jpg": "f17f45080ff99873ed07ef04039e9e275818a1e767e8df69435bc0c40a4927f9",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.webp": "238479e904edac597650d6c409a40ab7ef0057875a159d993c872ea403967519",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.avif": "199c1644468b4d925f94b3823195ee7f54ab6276230bd561e9db4456f7b0fc12",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.jpg": "036d1390ebc1abe103f5e670d66600d1e5673fb0f68a24a2faffd6592740c55f",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.webp": "f42e0137dd455276be427501c5962b2411031df1f8514b8ee045f7fddec87d08",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.avif": "275a4e0306923827407a1a5b33262a9073b26921a1cd1a74d1d529b95e1241ad",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.jpg": "887848df0985d727b554ba9641d6c58bebb30f2b071a38a61e140278e0043cb5",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.webp": "cab8a41801a4e607c1f97a4996619cea9236ffe15d3b19a16b8c6ada8e385ea5",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.avif": "29620b160c47910beb127b33a43ce9012f5a033e39ce09f23eadddbd186c98db",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.jpg": "24215d26faf5eb529c8e4786ba82ef70baa9c3091ad8908c4d23dadc1125374d",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.webp": "a895ecb98cfc573faf50a837154c3ed16705e26b05503fb08a3c3a74c74e9730",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.avif": "583a01d19f495b280cdd69ee5bc85107b7626477e990088ae2599c96c71edcac",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.jpg": "fe60d2428c22f2dcf0d7a726d8109ac92153163f158e565ac3a2c0f550340a09",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.webp": "69007e1aed23d3bebb0bdeedbcd56894f436e43d25e750f841797260337bb674",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.avif": "ade29cdbb66f14be831c35882293f2512e43f669d3d68f3acef37cfcff7ae4ff",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.jpg": "ab2adb5ebf8a002dbc7a4d1f48790037f6bc36b7af31876fb4f525e0e798de1e",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.webp": "5fb04a0e4f4497c97e06ae85a445f34cb0e20b1d1884db91186efdacad9fc959",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.avif": "ac250009e4331ee5cc19c42db834e07f8e955e66cd4178a25adcb62a3e96ba0c",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.jpg": "0d037f7ea07694f1f6ba0b9c1ab4e35acfbd5d7441992eb1af09c8b581f0432f",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.webp": "1b4bfffab2edc66633fa0829a9dbb11d8be3792c65b95e5b4497a6d6858e3d37",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.avif": "85eb0847f4bc2488cec532f6e9ce547cf8866ff291a0218854afeebde7af4aaa",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.jpg": "50d85d106c627f91bc6d0221a195ea645c2b7e3eea73c6d3755a4b4c6f99a3b2",
+    "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.webp": "a011553e0dc079407c61ea394c81623ffb1801f2b4f056daf507c3c8f5a2de57",
+    "data/crosslink-suggestions/powrot-do-formy-po-50-kompletny-przewodnik.json": "32ed69288a82e7f477a8edb4490be6b74065875fe6e9edf9b3c2b620ed2be518",
+    "data/reports/article-preview/powrot-do-formy-po-50-kompletny-przewodnik.json": "d7137af8544c2f1f0f0b16f2a230ecda966b0a0b1e3c97a526361564864e7131",
+    "data/reports/article-preview/powrot-do-formy-po-50-kompletny-przewodnik.md": "73cb94c41c629c2afc690776390891336ab344a3cad77de923e89e401ee1a075",
+    "data/reports/article-publications/powrot-do-formy-po-50-kompletny-przewodnik.json": "8e2279672ee2e7c88dc8fe08509c1ae2b1b993275eedd9643e8409006aa2fb56",
+    "data/reports/gsc-after-publication-queue.json": "d2b49de9409d9cd0af6217382f47e6ac62bbfeab74be30d9cc4e9c1d2eaa9396",
+    "data/reports/gsc-after-publication-queue.txt": "d4bb764a7bae3447cd033c10e81dd48d391bf5aced7a2ab38a9a592df33bab29",
+    "data/reports/published-articles-log.json": "4f144c2e1c5bb3550870c585afa27884f819c1fdac417740cc684b722847f81d",
+    "index.html": "f99e412336363678b921dcd70f5c785e867cecab2a37848fd9cb7b2afc585828",
+    "llms-full.txt": "237394b7c7b797332025a61a4ee877c60fcb41442da4a5238873090c7b6d9269",
+    "llms.txt": "ced9e3f82bb3158062a1872854f533027d953c1acd0c4cf5170b83dea47b4196",
+    "porady.html": "2d3a0e8eb248c977ca106a5c555020d72e63c0b69e6bf47d4d18473ebc3e749d",
+    "powrot-do-formy-po-50-kompletny-przewodnik.html": "cecc7452b8c029f794e6d662aacb28df9bc0c48a4739e0a8459cdbe72814d080",
+    "sitemap.xml": "68b1960f6c46076553748fd6d190fdb816b55ba803ebf68963d4c8e264c91624"
   },
   "change_scope": [
     "articles"
   ],
   "verification_targets": [
     {
+      "path": "assets/data/search-index.json",
+      "mode": "sha256",
+      "sha256": "d9034a6afab227e136dd898a66aea50401ff9b72f08a16d1ec17efd81c5299c3"
+    },
+    {
+      "path": "assets/pdf/powrot-do-formy-po-50-kompletny-przewodnik.pdf",
+      "mode": "sha256",
+      "sha256": "b59ca68f924c351507536a7f0cb6c2332b43c14325c9fcbcb9765372780be9d2"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.avif",
+      "mode": "sha256",
+      "sha256": "afe0a85411db1c2295c1abce9412510657785aaaaae004c2b03fcd692c996e94"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.jpg",
+      "mode": "sha256",
+      "sha256": "c84f26540f8d07235244178fba2cc2ce20f3281de256b7efd262ac40746489bd"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.webp",
+      "mode": "sha256",
+      "sha256": "2e8d247649855f6b082064eea2abdae80c076f0a646004f26ffab0d19f83933e"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.avif",
+      "mode": "sha256",
+      "sha256": "d865fc45a1304e2c339def484c9d382375b78ef555fed13b224a488941eeaa1b"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.jpg",
+      "mode": "sha256",
+      "sha256": "399fe772885483b78328620f9294f84d3fcb734fb78e587e3f4671fdd8333971"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.webp",
+      "mode": "sha256",
+      "sha256": "d3000df7960c74a7cbdaaf5282c27fbfcc6ead1a9ebc46d203441adb5d0e9132"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.avif",
+      "mode": "sha256",
+      "sha256": "474e03fa83462702ec2dfb150405202898f108ec1a999d289b080075c1304a49"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.jpg",
+      "mode": "sha256",
+      "sha256": "808131d982b53dde6dbe6de358eff1ef2e2b33c1e0121859902abdbacf3d6c05"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp",
+      "mode": "sha256",
+      "sha256": "f793dc42d7f73dc2c1bdeb6b17e95e89ac2f7d4059a1f0fa1ea838ebbd4754ec"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.avif",
+      "mode": "sha256",
+      "sha256": "36728b3d75a7814be910d80834cad3570e51dea339bc9427249977583419ea08"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.jpg",
+      "mode": "sha256",
+      "sha256": "868021d6f3db3f1be6308658209eca7fb803550c0dc66b3255720956be44196d"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.webp",
+      "mode": "sha256",
+      "sha256": "2f31f82102ff2e10e0c586cb3338daf19aa04da1b4e1d4c08c7a00d879f540db"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.avif",
+      "mode": "sha256",
+      "sha256": "ee399e883434f1e173f54ad67b6a6b2b587fd6e764a8c5127d704e55bad36af8"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.jpg",
+      "mode": "sha256",
+      "sha256": "f17f45080ff99873ed07ef04039e9e275818a1e767e8df69435bc0c40a4927f9"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.webp",
+      "mode": "sha256",
+      "sha256": "238479e904edac597650d6c409a40ab7ef0057875a159d993c872ea403967519"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.avif",
+      "mode": "sha256",
+      "sha256": "199c1644468b4d925f94b3823195ee7f54ab6276230bd561e9db4456f7b0fc12"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.jpg",
+      "mode": "sha256",
+      "sha256": "036d1390ebc1abe103f5e670d66600d1e5673fb0f68a24a2faffd6592740c55f"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.webp",
+      "mode": "sha256",
+      "sha256": "f42e0137dd455276be427501c5962b2411031df1f8514b8ee045f7fddec87d08"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.avif",
+      "mode": "sha256",
+      "sha256": "275a4e0306923827407a1a5b33262a9073b26921a1cd1a74d1d529b95e1241ad"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.jpg",
+      "mode": "sha256",
+      "sha256": "887848df0985d727b554ba9641d6c58bebb30f2b071a38a61e140278e0043cb5"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.webp",
+      "mode": "sha256",
+      "sha256": "cab8a41801a4e607c1f97a4996619cea9236ffe15d3b19a16b8c6ada8e385ea5"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.avif",
+      "mode": "sha256",
+      "sha256": "29620b160c47910beb127b33a43ce9012f5a033e39ce09f23eadddbd186c98db"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.jpg",
+      "mode": "sha256",
+      "sha256": "24215d26faf5eb529c8e4786ba82ef70baa9c3091ad8908c4d23dadc1125374d"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.webp",
+      "mode": "sha256",
+      "sha256": "a895ecb98cfc573faf50a837154c3ed16705e26b05503fb08a3c3a74c74e9730"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.avif",
+      "mode": "sha256",
+      "sha256": "583a01d19f495b280cdd69ee5bc85107b7626477e990088ae2599c96c71edcac"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.jpg",
+      "mode": "sha256",
+      "sha256": "fe60d2428c22f2dcf0d7a726d8109ac92153163f158e565ac3a2c0f550340a09"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.webp",
+      "mode": "sha256",
+      "sha256": "69007e1aed23d3bebb0bdeedbcd56894f436e43d25e750f841797260337bb674"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.avif",
+      "mode": "sha256",
+      "sha256": "ade29cdbb66f14be831c35882293f2512e43f669d3d68f3acef37cfcff7ae4ff"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.jpg",
+      "mode": "sha256",
+      "sha256": "ab2adb5ebf8a002dbc7a4d1f48790037f6bc36b7af31876fb4f525e0e798de1e"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.webp",
+      "mode": "sha256",
+      "sha256": "5fb04a0e4f4497c97e06ae85a445f34cb0e20b1d1884db91186efdacad9fc959"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.avif",
+      "mode": "sha256",
+      "sha256": "ac250009e4331ee5cc19c42db834e07f8e955e66cd4178a25adcb62a3e96ba0c"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.jpg",
+      "mode": "sha256",
+      "sha256": "0d037f7ea07694f1f6ba0b9c1ab4e35acfbd5d7441992eb1af09c8b581f0432f"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.webp",
+      "mode": "sha256",
+      "sha256": "1b4bfffab2edc66633fa0829a9dbb11d8be3792c65b95e5b4497a6d6858e3d37"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.avif",
+      "mode": "sha256",
+      "sha256": "85eb0847f4bc2488cec532f6e9ce547cf8866ff291a0218854afeebde7af4aaa"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.jpg",
+      "mode": "sha256",
+      "sha256": "50d85d106c627f91bc6d0221a195ea645c2b7e3eea73c6d3755a4b4c6f99a3b2"
+    },
+    {
+      "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.webp",
+      "mode": "sha256",
+      "sha256": "a011553e0dc079407c61ea394c81623ffb1801f2b4f056daf507c3c8f5a2de57"
+    },
+    {
+      "path": "data/crosslink-suggestions/powrot-do-formy-po-50-kompletny-przewodnik.json",
+      "mode": "reachable"
+    },
+    {
+      "path": "index.html",
+      "mode": "sha256",
+      "sha256": "f99e412336363678b921dcd70f5c785e867cecab2a37848fd9cb7b2afc585828"
+    },
+    {
+      "path": "llms-full.txt",
+      "mode": "sha256",
+      "sha256": "237394b7c7b797332025a61a4ee877c60fcb41442da4a5238873090c7b6d9269"
+    },
+    {
+      "path": "llms.txt",
+      "mode": "sha256",
+      "sha256": "ced9e3f82bb3158062a1872854f533027d953c1acd0c4cf5170b83dea47b4196"
+    },
+    {
+      "path": "porady.html",
+      "mode": "sha256",
+      "sha256": "2d3a0e8eb248c977ca106a5c555020d72e63c0b69e6bf47d4d18473ebc3e749d"
+    },
+    {
+      "path": "powrot-do-formy-po-50-kompletny-przewodnik.html",
+      "mode": "sha256",
+      "sha256": "cecc7452b8c029f794e6d662aacb28df9bc0c48a4739e0a8459cdbe72814d080"
+    },
+    {
       "path": "sitemap.xml",
       "mode": "sha256",
-      "sha256": "f0fb441f96dc09dd5dbae799f499f17c1d83979bb5c2bc11cf00b53540f65593"
+      "sha256": "68b1960f6c46076553748fd6d190fdb816b55ba803ebf68963d4c8e264c91624"
     }
   ],
   "news": {
@@ -105,5 +512,211 @@
       }
     ]
   },
-  "articles": []
+  "articles": [
+    {
+      "file": "powrot-do-formy-po-50-kompletny-przewodnik.html",
+      "slug": "powrot-do-formy-po-50-kompletny-przewodnik",
+      "url": "https://fitpo50.pl/powrot-do-formy-po-50-kompletny-przewodnik.html",
+      "date_modified": "2026-11-23T09:30:00+01:00",
+      "html_sha256": "cecc7452b8c029f794e6d662aacb28df9bc0c48a4739e0a8459cdbe72814d080",
+      "pdf_path": "assets/pdf/powrot-do-formy-po-50-kompletny-przewodnik.pdf",
+      "pdf_sha256": "b59ca68f924c351507536a7f0cb6c2332b43c14325c9fcbcb9765372780be9d2",
+      "images": [
+        {
+          "path": "assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.avif",
+          "sha256": "0169d2e1d9d85c0b7bd5bb3c6a2dd6d6cbe1e28e388a6b637ef51e75268a7087"
+        },
+        {
+          "path": "assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.jpg",
+          "sha256": "1e3b51e5a87f714ce6e35aa7c16bb6bf2793bfcc74b16aa5a2629c206674450d"
+        },
+        {
+          "path": "assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.webp",
+          "sha256": "74f2dccb8cf42d1223705e92883f02f32607035af756ac65b026e89450af74f5"
+        },
+        {
+          "path": "assets/logo-fitpo50.png",
+          "sha256": "f7d2017595c8e5cc1d9a7a28dc38b388dc2d4c3038fb08e572db8855e623214d"
+        },
+        {
+          "path": "assets/logo.jpg",
+          "sha256": "7236c20e37e07cc287e8ac9b7e15b24f0062b6d632488b90186943d3bc4da9e7"
+        },
+        {
+          "path": "assets/podciaganie-hero-2026.avif",
+          "sha256": "358d96e3e1d8f50e062148896c9cb44d68f3f188ae38e5a4e24234d83d681a29"
+        },
+        {
+          "path": "assets/podciaganie-hero-2026.jpg",
+          "sha256": "71374a39708b12a83b84472f7bdbbaadb75b87d38b68e5703be834b841d6d86c"
+        },
+        {
+          "path": "assets/podciaganie-hero-2026.webp",
+          "sha256": "759a646bb235bce53f04925f1d6a31bab18856055b5d8df0eee7b6728b0c7bf2"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.avif",
+          "sha256": "afe0a85411db1c2295c1abce9412510657785aaaaae004c2b03fcd692c996e94"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.jpg",
+          "sha256": "c84f26540f8d07235244178fba2cc2ce20f3281de256b7efd262ac40746489bd"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.webp",
+          "sha256": "2e8d247649855f6b082064eea2abdae80c076f0a646004f26ffab0d19f83933e"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.avif",
+          "sha256": "d865fc45a1304e2c339def484c9d382375b78ef555fed13b224a488941eeaa1b"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.jpg",
+          "sha256": "399fe772885483b78328620f9294f84d3fcb734fb78e587e3f4671fdd8333971"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.webp",
+          "sha256": "d3000df7960c74a7cbdaaf5282c27fbfcc6ead1a9ebc46d203441adb5d0e9132"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.avif",
+          "sha256": "474e03fa83462702ec2dfb150405202898f108ec1a999d289b080075c1304a49"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.jpg",
+          "sha256": "808131d982b53dde6dbe6de358eff1ef2e2b33c1e0121859902abdbacf3d6c05"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp",
+          "sha256": "f793dc42d7f73dc2c1bdeb6b17e95e89ac2f7d4059a1f0fa1ea838ebbd4754ec"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.avif",
+          "sha256": "36728b3d75a7814be910d80834cad3570e51dea339bc9427249977583419ea08"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.jpg",
+          "sha256": "868021d6f3db3f1be6308658209eca7fb803550c0dc66b3255720956be44196d"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.webp",
+          "sha256": "2f31f82102ff2e10e0c586cb3338daf19aa04da1b4e1d4c08c7a00d879f540db"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.avif",
+          "sha256": "ee399e883434f1e173f54ad67b6a6b2b587fd6e764a8c5127d704e55bad36af8"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.jpg",
+          "sha256": "f17f45080ff99873ed07ef04039e9e275818a1e767e8df69435bc0c40a4927f9"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.webp",
+          "sha256": "238479e904edac597650d6c409a40ab7ef0057875a159d993c872ea403967519"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.avif",
+          "sha256": "199c1644468b4d925f94b3823195ee7f54ab6276230bd561e9db4456f7b0fc12"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.jpg",
+          "sha256": "036d1390ebc1abe103f5e670d66600d1e5673fb0f68a24a2faffd6592740c55f"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.webp",
+          "sha256": "f42e0137dd455276be427501c5962b2411031df1f8514b8ee045f7fddec87d08"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.avif",
+          "sha256": "275a4e0306923827407a1a5b33262a9073b26921a1cd1a74d1d529b95e1241ad"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.jpg",
+          "sha256": "887848df0985d727b554ba9641d6c58bebb30f2b071a38a61e140278e0043cb5"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.webp",
+          "sha256": "cab8a41801a4e607c1f97a4996619cea9236ffe15d3b19a16b8c6ada8e385ea5"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.avif",
+          "sha256": "29620b160c47910beb127b33a43ce9012f5a033e39ce09f23eadddbd186c98db"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.jpg",
+          "sha256": "24215d26faf5eb529c8e4786ba82ef70baa9c3091ad8908c4d23dadc1125374d"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.webp",
+          "sha256": "a895ecb98cfc573faf50a837154c3ed16705e26b05503fb08a3c3a74c74e9730"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.avif",
+          "sha256": "583a01d19f495b280cdd69ee5bc85107b7626477e990088ae2599c96c71edcac"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.jpg",
+          "sha256": "fe60d2428c22f2dcf0d7a726d8109ac92153163f158e565ac3a2c0f550340a09"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.webp",
+          "sha256": "69007e1aed23d3bebb0bdeedbcd56894f436e43d25e750f841797260337bb674"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.avif",
+          "sha256": "ade29cdbb66f14be831c35882293f2512e43f669d3d68f3acef37cfcff7ae4ff"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.jpg",
+          "sha256": "ab2adb5ebf8a002dbc7a4d1f48790037f6bc36b7af31876fb4f525e0e798de1e"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.webp",
+          "sha256": "5fb04a0e4f4497c97e06ae85a445f34cb0e20b1d1884db91186efdacad9fc959"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.avif",
+          "sha256": "ac250009e4331ee5cc19c42db834e07f8e955e66cd4178a25adcb62a3e96ba0c"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.jpg",
+          "sha256": "0d037f7ea07694f1f6ba0b9c1ab4e35acfbd5d7441992eb1af09c8b581f0432f"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.webp",
+          "sha256": "1b4bfffab2edc66633fa0829a9dbb11d8be3792c65b95e5b4497a6d6858e3d37"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.avif",
+          "sha256": "85eb0847f4bc2488cec532f6e9ce547cf8866ff291a0218854afeebde7af4aaa"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.jpg",
+          "sha256": "50d85d106c627f91bc6d0221a195ea645c2b7e3eea73c6d3755a4b4c6f99a3b2"
+        },
+        {
+          "path": "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.webp",
+          "sha256": "a011553e0dc079407c61ea394c81623ffb1801f2b4f056daf507c3c8f5a2de57"
+        },
+        {
+          "path": "assets/trening-silowy-cisnienie-po-50-hero.avif",
+          "sha256": "233fc548e89a2dd959cfc77264a99f4f16b1502317d7d750d553e9bf8ac3bc9d"
+        },
+        {
+          "path": "assets/trening-silowy-cisnienie-po-50-hero.jpg",
+          "sha256": "68b755675c6489edc3dd3b1cc84a5f775aab82674d76427c267991e28ca83ebf"
+        },
+        {
+          "path": "assets/trening-silowy-cisnienie-po-50-hero.webp",
+          "sha256": "40cd3853760aa9260089d6db01487e1910f238b35c79c4e93423d83cb5d4dd47"
+        }
+      ],
+      "listing_paths": [
+        "index.html",
+        "porady.html",
+        "rusz-sie.html",
+        "assets/data/search-index.json"
+      ]
+    }
+  ]
 }

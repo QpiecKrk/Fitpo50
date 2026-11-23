@@ -1,35 +1,683 @@
 {
-  "version": 1,
+  "version": 3,
   "status": "PREVIEW_READY",
-  "generated_at": "2026-09-30T08:43:43.979Z",
+  "generated_at": "2026-11-23T09:44:54+01:00",
+  "reviewed_at": null,
   "slug": "powrot-do-formy-po-50-kompletny-przewodnik",
-  "html_sha256": "c2468b75c6592257b4980b6c6755f2825c2a73337150e6c1ac1ffd4710d6bb2c",
-  "site_html_sha256": "c2468b75c6592257b4980b6c6755f2825c2a73337150e6c1ac1ffd4710d6bb2c",
-  "pdf_sha256": "85f8bb4103d8407980370855e2d937522b3e7e0152c497763b5e5c7d78d810cc",
-  "site_pdf_sha256": "85f8bb4103d8407980370855e2d937522b3e7e0152c497763b5e5c7d78d810cc",
+  "html_sha256": "cecc7452b8c029f794e6d662aacb28df9bc0c48a4739e0a8459cdbe72814d080",
+  "site_html_sha256": "cecc7452b8c029f794e6d662aacb28df9bc0c48a4739e0a8459cdbe72814d080",
+  "pdf_sha256": "b59ca68f924c351507536a7f0cb6c2332b43c14325c9fcbcb9765372780be9d2",
+  "site_pdf_sha256": "b59ca68f924c351507536a7f0cb6c2332b43c14325c9fcbcb9765372780be9d2",
+  "technical_review": {
+    "status": "TECHNICAL_PASS",
+    "completed_at": "2026-11-23T09:44:54+01:00",
+    "errors": []
+  },
   "html": {
+    "semantic_tables": 3
+  },
+  "artifacts": {
+    "html_source": {
+      "file": "powrot-do-formy-po-50-kompletny-przewodnik.html",
+      "sha256": "cecc7452b8c029f794e6d662aacb28df9bc0c48a4739e0a8459cdbe72814d080",
+      "bytes": 84386
+    },
+    "html_site": {
+      "file": "_site/powrot-do-formy-po-50-kompletny-przewodnik.html",
+      "sha256": "cecc7452b8c029f794e6d662aacb28df9bc0c48a4739e0a8459cdbe72814d080",
+      "bytes": 84386
+    },
+    "pdf_source": {
+      "file": "assets/pdf/powrot-do-formy-po-50-kompletny-przewodnik.pdf",
+      "sha256": "b59ca68f924c351507536a7f0cb6c2332b43c14325c9fcbcb9765372780be9d2",
+      "bytes": 1056911
+    },
+    "pdf_site": {
+      "file": "_site/assets/pdf/powrot-do-formy-po-50-kompletny-przewodnik.pdf",
+      "sha256": "b59ca68f924c351507536a7f0cb6c2332b43c14325c9fcbcb9765372780be9d2",
+      "bytes": 1056911
+    }
+  },
+  "views": {
     "desktop": {
-      "bodyOverflow": false,
-      "overflow": [],
-      "tinyText": [],
-      "brokenImages": [],
-      "badDeclaredRatios": [],
-      "fontStatus": "loaded"
+      "technical_status": "PASS",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "screenshot_file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/desktop.png",
+      "screenshot_sha256": "da8f722bf481e1e7f68d5311340e833e90df67b096fcd640108b53e8d3b19717",
+      "errors": []
     },
     "mobile": {
-      "bodyOverflow": false,
-      "overflow": [],
-      "tinyText": [],
-      "brokenImages": [],
-      "badDeclaredRatios": [],
-      "fontStatus": "loaded"
-    },
-    "semantic_tables": 1
+      "technical_status": "PASS",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screenshot_file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/mobile.png",
+      "screenshot_sha256": "b0509d64aae558deaaa29f35fba2dff3ce1a649fe1b047b62110dfe96a9bd1c6",
+      "errors": []
+    }
   },
+  "images": [
+    {
+      "placement": "hero",
+      "role": "hero",
+      "heading": "",
+      "context": "RUCH 22 min czytania Powrót do formy po 50-tce: bezpieczny plan na sześć tygodni 50 lat to nie koniec. To dopiero początek najlepszej wersji Ciebie.",
+      "alt": "Wiosenny poranek w parku z perspektywy ziemi: na pierwszym planie buty sportowe osoby patrzącej na alejkę z płatkami kwiatów. Kobieta po pięćdziesiątce robi pompkę opartą o siedzisko ławki normalnej wysokości, para idzie alejką i śmieje się w rozmowie, a mężczyzna po pięćdziesiątce stoi obok drugiej ławki na jednej nodze z rozłożonymi rękami. Na ławce leży notes z jedną zaznaczoną kratką, guma oporowa i butelka wody, a w tle alejka wznosi się niskimi stopniami.",
+      "caption": "",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.avif",
+          "sha256": "474e03fa83462702ec2dfb150405202898f108ec1a999d289b080075c1304a49",
+          "bytes": 125088,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp",
+          "sha256": "f793dc42d7f73dc2c1bdeb6b17e95e89ac2f7d4059a1f0fa1ea838ebbd4754ec",
+          "bytes": 166068,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.jpg",
+          "sha256": "808131d982b53dde6dbe6de358eff1ef2e2b33c1e0121859902abdbacf3d6c05",
+          "bytes": 274739,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "081d04abda4356b6d008091b94b3c076d733cda479ec821aea5f8375485d23f8"
+    },
+    {
+      "placement": "content:2:od-czego-zaczac-powrot-do-formy-po-50-tce",
+      "role": "content",
+      "heading": "Od czego zacząć powrót do formy po 50-tce?",
+      "context": "Do powrotu do formy po 50 nie potrzeba karnetu ani heroicznego planu. Potrzeba dobrej kolejności. Ten przewodnik jest punktem startu FitPo50: najpierw sprawdzisz, czy możesz zacząć sam. Potem dostaniesz sześć prostych ćwiczeń i pierwszy tydzień rozpisany dzień po dniu. Dalej są marsz, równowaga i plan na sześć tygodni, a na końcu sen, jedzenie, siedzenie i sposoby, żeby nie odpuścić. Każda część kończy się jedną konkretną rzeczą do zrobienia. Tekst nie zastępuje porady lekarza, jeśli leczysz się przewlekle albo masz niepokojące objawy. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów siłowych w tygodniu, marszu w tempie, w którym da się rozmawiać, i kilku minut równowagi 3 razy w tygodniu. Najpierw odpowiedz na 7 pytań PAR-Q+: przy samych „nie” możesz zacząć lekko, przy „tak” for",
+      "alt": "Zdjęcie z góry: trzy alejki w kwitnącym parku zbiegają się przy młodym drzewku. Na jednej kobieta po pięćdziesiątce wchodzi na niski murek, na drugiej mężczyzna idzie szybkim marszem, na trzeciej kobieta idzie stopa za stopą po krawężniku. W miejscu spotkania dwie osoby przybijają piątkę.",
+      "caption": "Siła, marsz i równowaga działają inaczej: mięśnie, wydolność i pewny krok. NIA podkreśla, że ważne są wszystkie trzy rodzaje ruchu, dlatego plan od pierwszego tygodnia łączy je w jeden start.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.avif",
+          "sha256": "ade29cdbb66f14be831c35882293f2512e43f669d3d68f3acef37cfcff7ae4ff",
+          "bytes": 146779,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.webp",
+          "sha256": "5fb04a0e4f4497c97e06ae85a445f34cb0e20b1d1884db91186efdacad9fc959",
+          "bytes": 186990,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-trzy-sciezki-jeden-start-v1.jpg",
+          "sha256": "ab2adb5ebf8a002dbc7a4d1f48790037f6bc36b7af31876fb4f525e0e798de1e",
+          "bytes": 291759,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "d962cfc1fbeac8305f84ba5ff6d68870a2a4e570b8dc7b708ecd45b0b33e417f"
+    },
+    {
+      "placement": "content:3:czy-przed-startem-trzeba-isc-do-lekarza",
+      "role": "content",
+      "heading": "Czy przed startem trzeba iść do lekarza?",
+      "context": "Do powrotu do formy po 50 nie potrzeba karnetu ani heroicznego planu. Potrzeba dobrej kolejności. Ten przewodnik jest punktem startu FitPo50: najpierw sprawdzisz, czy możesz zacząć sam. Potem dostaniesz sześć prostych ćwiczeń i pierwszy tydzień rozpisany dzień po dniu. Dalej są marsz, równowaga i plan na sześć tygodni, a na końcu sen, jedzenie, siedzenie i sposoby, żeby nie odpuścić. Każda część kończy się jedną konkretną rzeczą do zrobienia. Tekst nie zastępuje porady lekarza, jeśli leczysz się przewlekle albo masz niepokojące objawy. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów siłowych w tygodniu, marszu w tempie, w którym da się rozmawiać, i kilku minut równowagi 3 razy w tygodniu. Najpierw odpowiedz na 7 pytań PAR-Q+: przy samych „nie” możesz zacząć lekko, przy „tak” for",
+      "alt": "Jasny hol przychodni. Kobieta po pięćdziesiątce siedzi na krześle i rozmawia z fizjoterapeutką, która wskazuje formularz na podkładce. Za oknem jej mąż w butach sportowych macha do niej i rusza na spacer.",
+      "caption": "Sam wiek nie decyduje o wizycie u lekarza. Według ACSM decydują objawy, choroby i planowany wysiłek, a kwestionariusz PAR-Q+ pomaga ustalić, czy zacząć od razu lekko, czy najpierw porozmawiać ze specjalistą.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.avif",
+          "sha256": "afe0a85411db1c2295c1abce9412510657785aaaaae004c2b03fcd692c996e94",
+          "bytes": 79510,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.webp",
+          "sha256": "2e8d247649855f6b082064eea2abdae80c076f0a646004f26ffab0d19f83933e",
+          "bytes": 94338,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-dwie-drogi-kwalifikacji-v1.jpg",
+          "sha256": "c84f26540f8d07235244178fba2cc2ce20f3281de256b7efd262ac40746489bd",
+          "bytes": 212970,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "c392ffd1b63ff6599bc667df7b2e663faee46cf5acf8ec748e480a4e8bcfb2bf"
+    },
+    {
+      "placement": "content:4:co-jest-naprawde-potrzebne-do-pierwszego-trening",
+      "role": "content",
+      "heading": "Co jest naprawdę potrzebne do pierwszego treningu?",
+      "context": "Do powrotu do formy po 50 nie potrzeba karnetu ani heroicznego planu. Potrzeba dobrej kolejności. Ten przewodnik jest punktem startu FitPo50: najpierw sprawdzisz, czy możesz zacząć sam. Potem dostaniesz sześć prostych ćwiczeń i pierwszy tydzień rozpisany dzień po dniu. Dalej są marsz, równowaga i plan na sześć tygodni, a na końcu sen, jedzenie, siedzenie i sposoby, żeby nie odpuścić. Każda część kończy się jedną konkretną rzeczą do zrobienia. Tekst nie zastępuje porady lekarza, jeśli leczysz się przewlekle albo masz niepokojące objawy. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów siłowych w tygodniu, marszu w tempie, w którym da się rozmawiać, i kilku minut równowagi 3 razy w tygodniu. Najpierw odpowiedz na 7 pytań PAR-Q+: przy samych „nie” możesz zacząć lekko, przy „tak” for",
+      "alt": "Widok z góry na podłogę salonu w słońcu: drewniane krzesło bez kółek i podłokietników przy ścianie, guma oporowa, buty sportowe, butelka wody i notes. Dłonie kobiety przysuwają krzesło, dłonie mężczyzny wiążą but. W rogu odsunięte pudełko po zegarku i karta klubowa.",
+      "caption": "Do pierwszego treningu wystarczy stabilne krzesło bez kółek i podłokietników, ściana i lekka guma. Drogi zegarek czy karnet mogą poczekać, bo nie zrobią treningu za Ciebie.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.avif",
+          "sha256": "ee399e883434f1e173f54ad67b6a6b2b587fd6e764a8c5127d704e55bad36af8",
+          "bytes": 74717,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.webp",
+          "sha256": "238479e904edac597650d6c409a40ab7ef0057875a159d993c872ea403967519",
+          "bytes": 80324,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-minimum-sprzetu-z-gory-v1.jpg",
+          "sha256": "f17f45080ff99873ed07ef04039e9e275818a1e767e8df69435bc0c40a4927f9",
+          "bytes": 190321,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "3dd44f6c156846fbdb7cca069cc32bfc3669b7b7fa22ad6580e34e6054fe84b9"
+    },
+    {
+      "placement": "content:5:pierwszy-tydzien-dzien-po-dniu-jakie-cwiczenia-i",
+      "role": "content",
+      "heading": "Pierwszy tydzień dzień po dniu: jakie ćwiczenia i ile powtórzeń?",
+      "context": "Do powrotu do formy po 50 nie potrzeba karnetu ani heroicznego planu. Potrzeba dobrej kolejności. Ten przewodnik jest punktem startu FitPo50: najpierw sprawdzisz, czy możesz zacząć sam. Potem dostaniesz sześć prostych ćwiczeń i pierwszy tydzień rozpisany dzień po dniu. Dalej są marsz, równowaga i plan na sześć tygodni, a na końcu sen, jedzenie, siedzenie i sposoby, żeby nie odpuścić. Każda część kończy się jedną konkretną rzeczą do zrobienia. Tekst nie zastępuje porady lekarza, jeśli leczysz się przewlekle albo masz niepokojące objawy. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów siłowych w tygodniu, marszu w tempie, w którym da się rozmawiać, i kilku minut równowagi 3 razy w tygodniu. Najpierw odpowiedz na 7 pytań PAR-Q+: przy samych „nie” możesz zacząć lekko, przy „tak” for",
+      "alt": "Jasny salon w porannym słońcu. Mężczyzna po pięćdziesiątce wstaje z krzesła z rękami skrzyżowanymi na piersi, obok kobieta robi pompkę przy ścianie i śmieje się. W tle notes z siatką tygodnia, dwie kratki zaznaczone.",
+      "caption": "Jeden trening w pierwszym tygodniu to po jednej serii kilku prostych ruchów, zakończonej z zapasem. Przy wstawaniu z krzesła pracują nogi, nie ręce, tak jak w domowym programie NHS.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.avif",
+          "sha256": "199c1644468b4d925f94b3823195ee7f54ab6276230bd561e9db4456f7b0fc12",
+          "bytes": 57918,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.webp",
+          "sha256": "f42e0137dd455276be427501c5962b2411031df1f8514b8ee045f7fddec87d08",
+          "bytes": 67482,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pierwszy-trening-w-salonie-v1.jpg",
+          "sha256": "036d1390ebc1abe103f5e670d66600d1e5673fb0f68a24a2faffd6592740c55f",
+          "bytes": 156213,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "619735a964478fa635220030e2a1b8fc734f4fcb7a140baea85a5998e73bc097"
+    },
+    {
+      "placement": "content:6:jak-chodzic-zeby-marsz-naprawde-cos-dawal",
+      "role": "content",
+      "heading": "Jak chodzić, żeby marsz naprawdę coś dawał?",
+      "context": "Do powrotu do formy po 50 nie potrzeba karnetu ani heroicznego planu. Potrzeba dobrej kolejności. Ten przewodnik jest punktem startu FitPo50: najpierw sprawdzisz, czy możesz zacząć sam. Potem dostaniesz sześć prostych ćwiczeń i pierwszy tydzień rozpisany dzień po dniu. Dalej są marsz, równowaga i plan na sześć tygodni, a na końcu sen, jedzenie, siedzenie i sposoby, żeby nie odpuścić. Każda część kończy się jedną konkretną rzeczą do zrobienia. Tekst nie zastępuje porady lekarza, jeśli leczysz się przewlekle albo masz niepokojące objawy. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów siłowych w tygodniu, marszu w tempie, w którym da się rozmawiać, i kilku minut równowagi 3 razy w tygodniu. Najpierw odpowiedz na 7 pytań PAR-Q+: przy samych „nie” możesz zacząć lekko, przy „tak” for",
+      "alt": "Dwie kobiety po pięćdziesiątce idą szybkim krokiem ulicą z kwitnącymi drzewami, machają rękami i śmieją się w rozmowie. W chłodnym powietrzu widać mgiełkę oddechu. W tle mężczyzna spaceruje z psem.",
+      "caption": "Dobre tempo marszu poznasz po rozmowie: oddychasz szybciej, ale mówisz pełnymi zdaniami, a śpiewać już nie dasz rady. Tak NHS opisuje wysiłek umiarkowany.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.avif",
+          "sha256": "36728b3d75a7814be910d80834cad3570e51dea339bc9427249977583419ea08",
+          "bytes": 74744,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.webp",
+          "sha256": "2f31f82102ff2e10e0c586cb3338daf19aa04da1b4e1d4c08c7a00d879f540db",
+          "bytes": 89336,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-marsz-test-rozmowy-v1.jpg",
+          "sha256": "868021d6f3db3f1be6308658209eca7fb803550c0dc66b3255720956be44196d",
+          "bytes": 194308,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "a386205a08dfb98725a087c17c6c0bd60b31871bc4712f8056d153dd0183397b"
+    },
+    {
+      "placement": "content:7:rownowaga-po-50-tce-ile-dni-w-tygodniu-i-jakie-c",
+      "role": "content",
+      "heading": "Równowaga po 50-tce: ile dni w tygodniu i jakie ćwiczenia?",
+      "context": "Do powrotu do formy po 50 nie potrzeba karnetu ani heroicznego planu. Potrzeba dobrej kolejności. Ten przewodnik jest punktem startu FitPo50: najpierw sprawdzisz, czy możesz zacząć sam. Potem dostaniesz sześć prostych ćwiczeń i pierwszy tydzień rozpisany dzień po dniu. Dalej są marsz, równowaga i plan na sześć tygodni, a na końcu sen, jedzenie, siedzenie i sposoby, żeby nie odpuścić. Każda część kończy się jedną konkretną rzeczą do zrobienia. Tekst nie zastępuje porady lekarza, jeśli leczysz się przewlekle albo masz niepokojące objawy. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów siłowych w tygodniu, marszu w tempie, w którym da się rozmawiać, i kilku minut równowagi 3 razy w tygodniu. Najpierw odpowiedz na 7 pytań PAR-Q+: przy samych „nie” możesz zacząć lekko, przy „tak” for",
+      "alt": "Kobieta po pięćdziesiątce idzie w ogrodzie stopa za stopą wzdłuż drewnianej poręczy, z palcami lekko opartymi o poręcz. Przed nią wnuk idzie tyłem z wyciągniętymi rękami i oboje się śmieją. Na schodku tarasu stoi kubek ze szczoteczką do zębów.",
+      "caption": "Chód stopa za stopą i stanie na jednej nodze ćwiczy się przy ścianie albo poręczy, tak jak radzi NHS. Podparcie pozwala trenować pewny krok bez ryzyka upadku.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.avif",
+          "sha256": "29620b160c47910beb127b33a43ce9012f5a033e39ce09f23eadddbd186c98db",
+          "bytes": 118926,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.webp",
+          "sha256": "a895ecb98cfc573faf50a837154c3ed16705e26b05503fb08a3c3a74c74e9730",
+          "bytes": 146134,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-rownowaga-stopa-za-stopa-v1.jpg",
+          "sha256": "24215d26faf5eb529c8e4786ba82ef70baa9c3091ad8908c4d23dadc1125374d",
+          "bytes": 273884,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "a79847fd76888eccf3e744c135ed2aee119ced23a97788a512ef2a32b198c1f1"
+    },
+    {
+      "placement": "content:8:jak-zwiekszac-obciazenie-od-trzeciego-do-szosteg",
+      "role": "content",
+      "heading": "Jak zwiększać obciążenie od trzeciego do szóstego tygodnia?",
+      "context": "Do powrotu do formy po 50 nie potrzeba karnetu ani heroicznego planu. Potrzeba dobrej kolejności. Ten przewodnik jest punktem startu FitPo50: najpierw sprawdzisz, czy możesz zacząć sam. Potem dostaniesz sześć prostych ćwiczeń i pierwszy tydzień rozpisany dzień po dniu. Dalej są marsz, równowaga i plan na sześć tygodni, a na końcu sen, jedzenie, siedzenie i sposoby, żeby nie odpuścić. Każda część kończy się jedną konkretną rzeczą do zrobienia. Tekst nie zastępuje porady lekarza, jeśli leczysz się przewlekle albo masz niepokojące objawy. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów siłowych w tygodniu, marszu w tempie, w którym da się rozmawiać, i kilku minut równowagi 3 razy w tygodniu. Najpierw odpowiedz na 7 pytań PAR-Q+: przy samych „nie” możesz zacząć lekko, przy „tak” for",
+      "alt": "Słoneczny taras z góry: cztery gumy oporowe coraz grubsze ułożone obok siebie jak niskie schody. Mężczyzna po pięćdziesiątce sięga po drugą gumę, kobieta na krześle wykonuje wiosłowanie pierwszą. Obok notes z dwoma znaczkami w jednym wierszu.",
+      "caption": "Obciążenie rośnie najmniejszym krokiem. Według zasady „2 za 2” American Heart Association zwiększasz je dopiero wtedy, gdy przez dwa kolejne treningi robisz o 2 powtórzenia więcej, niż zakładał plan.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.avif",
+          "sha256": "d865fc45a1304e2c339def484c9d382375b78ef555fed13b224a488941eeaa1b",
+          "bytes": 123886,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.webp",
+          "sha256": "d3000df7960c74a7cbdaaf5282c27fbfcc6ead1a9ebc46d203441adb5d0e9132",
+          "bytes": 163538,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-gumy-jak-schody-v1.jpg",
+          "sha256": "399fe772885483b78328620f9294f84d3fcb734fb78e587e3f4671fdd8333971",
+          "bytes": 297121,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "367317ab1d75d97eb85f110c90c352ba655366e4aa4538553edd661d7f03998a"
+    },
+    {
+      "placement": "content:9:sen-bialko-i-jedzenie-co-robic-poza-treningiem",
+      "role": "content",
+      "heading": "Sen, białko i jedzenie: co robić poza treningiem?",
+      "context": "Do powrotu do formy po 50 nie potrzeba karnetu ani heroicznego planu. Potrzeba dobrej kolejności. Ten przewodnik jest punktem startu FitPo50: najpierw sprawdzisz, czy możesz zacząć sam. Potem dostaniesz sześć prostych ćwiczeń i pierwszy tydzień rozpisany dzień po dniu. Dalej są marsz, równowaga i plan na sześć tygodni, a na końcu sen, jedzenie, siedzenie i sposoby, żeby nie odpuścić. Każda część kończy się jedną konkretną rzeczą do zrobienia. Tekst nie zastępuje porady lekarza, jeśli leczysz się przewlekle albo masz niepokojące objawy. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów siłowych w tygodniu, marszu w tempie, w którym da się rozmawiać, i kilku minut równowagi 3 razy w tygodniu. Najpierw odpowiedz na 7 pytań PAR-Q+: przy samych „nie” możesz zacząć lekko, przy „tak” for",
+      "alt": "Jasna kuchnia o poranku. Para po pięćdziesiątce przygotowuje razem śniadanie przy blacie: jajecznica, fasola, twarożek, jogurt i owoce. W tle przez otwarte drzwi widać pościelone łóżko w słońcu, a przy wejściu dwie pary butów sportowych.",
+      "caption": "Mięśnie wzmacniają się między treningami. Eksperci ESPEN podkreślają, że białko w diecie działa najlepiej razem z ruchem, a przespana noc daje ciału czas na regenerację.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.avif",
+          "sha256": "583a01d19f495b280cdd69ee5bc85107b7626477e990088ae2599c96c71edcac",
+          "bytes": 64066,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.webp",
+          "sha256": "69007e1aed23d3bebb0bdeedbcd56894f436e43d25e750f841797260337bb674",
+          "bytes": 74090,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-sniadanie-po-przespanej-nocy-v1.jpg",
+          "sha256": "fe60d2428c22f2dcf0d7a726d8109ac92153163f158e565ac3a2c0f550340a09",
+          "bytes": 175530,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "2184723852f38fdd6fc557e5f638cecce367afa095726aa3772d9e9997656ba8"
+    },
+    {
+      "placement": "content:10:siedzenie-dlaczego-sam-trening-nie-wystarcza",
+      "role": "content",
+      "heading": "Siedzenie: dlaczego sam trening nie wystarcza?",
+      "context": "Do powrotu do formy po 50 nie potrzeba karnetu ani heroicznego planu. Potrzeba dobrej kolejności. Ten przewodnik jest punktem startu FitPo50: najpierw sprawdzisz, czy możesz zacząć sam. Potem dostaniesz sześć prostych ćwiczeń i pierwszy tydzień rozpisany dzień po dniu. Dalej są marsz, równowaga i plan na sześć tygodni, a na końcu sen, jedzenie, siedzenie i sposoby, żeby nie odpuścić. Każda część kończy się jedną konkretną rzeczą do zrobienia. Tekst nie zastępuje porady lekarza, jeśli leczysz się przewlekle albo masz niepokojące objawy. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów siłowych w tygodniu, marszu w tempie, w którym da się rozmawiać, i kilku minut równowagi 3 razy w tygodniu. Najpierw odpowiedz na 7 pytań PAR-Q+: przy samych „nie” możesz zacząć lekko, przy „tak” for",
+      "alt": "Domowy gabinet w słońcu. Mężczyzna po pięćdziesiątce wstał od biurka z telefonem przy uchu i idzie w stronę okna, a puste krzesło jeszcze się obraca. Żona podaje mu konewkę do podlania kwiatów.",
+      "caption": "Przerwę w siedzeniu najłatwiej zrobić, gdy uruchamia ją zwykła czynność, na przykład rozmowa telefoniczna. Według WHO zastępowanie siedzenia nawet lekkim ruchem przynosi korzyści zdrowotne.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.avif",
+          "sha256": "85eb0847f4bc2488cec532f6e9ce547cf8866ff291a0218854afeebde7af4aaa",
+          "bytes": 64760,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.webp",
+          "sha256": "a011553e0dc079407c61ea394c81623ffb1801f2b4f056daf507c3c8f5a2de57",
+          "bytes": 79206,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-wstawanie-przy-telefonie-v1.jpg",
+          "sha256": "50d85d106c627f91bc6d0221a195ea645c2b7e3eea73c6d3755a4b4c6f99a3b2",
+          "bytes": 174244,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "49cf6333719046ffa69d1595e7a2bdf4300bb2fce47ef9ab8c1cea99f46aec6c"
+    },
+    {
+      "placement": "content:11:jak-nie-odpuscic-po-dwoch-tygodniach",
+      "role": "content",
+      "heading": "Jak nie odpuścić po dwóch tygodniach?",
+      "context": "Do powrotu do formy po 50 nie potrzeba karnetu ani heroicznego planu. Potrzeba dobrej kolejności. Ten przewodnik jest punktem startu FitPo50: najpierw sprawdzisz, czy możesz zacząć sam. Potem dostaniesz sześć prostych ćwiczeń i pierwszy tydzień rozpisany dzień po dniu. Dalej są marsz, równowaga i plan na sześć tygodni, a na końcu sen, jedzenie, siedzenie i sposoby, żeby nie odpuścić. Każda część kończy się jedną konkretną rzeczą do zrobienia. Tekst nie zastępuje porady lekarza, jeśli leczysz się przewlekle albo masz niepokojące objawy. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów siłowych w tygodniu, marszu w tempie, w którym da się rozmawiać, i kilku minut równowagi 3 razy w tygodniu. Najpierw odpowiedz na 7 pytań PAR-Q+: przy samych „nie” możesz zacząć lekko, przy „tak” for",
+      "alt": "Dwie sąsiadki po pięćdziesiątce w strojach sportowych przybijają żółwika przy furtce w kwitnącym ogrodzie, jedna pokazuje kalendarz w telefonie. Na furtce wiszą dwie pary kijków i dwie butelki wody. W oknie domu macha mężczyzna.",
+      "caption": "Umówiony marsz trudniej odwołać niż własne postanowienie. W przeglądzie badań Franco i współpracowników starsze osoby często wymieniały kontakt z innymi i zachętę bliskich jako coś, co pomaga ćwiczyć.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.avif",
+          "sha256": "ac250009e4331ee5cc19c42db834e07f8e955e66cd4178a25adcb62a3e96ba0c",
+          "bytes": 96153,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.webp",
+          "sha256": "1b4bfffab2edc66633fa0829a9dbb11d8be3792c65b95e5b4497a6d6858e3d37",
+          "bytes": 116224,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-umowiony-marsz-przy-furtce-v1.jpg",
+          "sha256": "0d037f7ea07694f1f6ba0b9c1ab4e35acfbd5d7441992eb1af09c8b581f0432f",
+          "bytes": 242944,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "b5c0a246774070b704e12af91f43210773357bdbc39c76dc65bfc6c5b2effb3b"
+    },
+    {
+      "placement": "content:12:jak-mierzyc-postepy-bez-obsesji-na-punkcie-wagi",
+      "role": "content",
+      "heading": "Jak mierzyć postępy bez obsesji na punkcie wagi?",
+      "context": "Do powrotu do formy po 50 nie potrzeba karnetu ani heroicznego planu. Potrzeba dobrej kolejności. Ten przewodnik jest punktem startu FitPo50: najpierw sprawdzisz, czy możesz zacząć sam. Potem dostaniesz sześć prostych ćwiczeń i pierwszy tydzień rozpisany dzień po dniu. Dalej są marsz, równowaga i plan na sześć tygodni, a na końcu sen, jedzenie, siedzenie i sposoby, żeby nie odpuścić. Każda część kończy się jedną konkretną rzeczą do zrobienia. Tekst nie zastępuje porady lekarza, jeśli leczysz się przewlekle albo masz niepokojące objawy. Szybka odpowiedź Po 50-tce zacznij od 2 krótkich treningów siłowych w tygodniu, marszu w tempie, w którym da się rozmawiać, i kilku minut równowagi 3 razy w tygodniu. Najpierw odpowiedz na 7 pytań PAR-Q+: przy samych „nie” możesz zacząć lekko, przy „tak” for",
+      "alt": "Jasny salon. Kobieta po pięćdziesiątce wstaje z krzesła z rękami skrzyżowanymi na piersi, mąż klęczy obok z telefonem jak stoperem i dopinguje ją uniesioną pięścią. Pod krzesłem leży odsunięta waga łazienkowa z metrem krawieckim.",
+      "caption": "Postęp lepiej widać w tym, co robisz, niż na wadze: łatwiejsze wstawanie z krzesła, dłuższy marsz i pewniejsze stanie na jednej nodze. Europejscy eksperci od sarkopenii (konsensus EWGSOP) też stawiają na pierwszym miejscu siłę mięśni.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.avif",
+          "sha256": "275a4e0306923827407a1a5b33262a9073b26921a1cd1a74d1d529b95e1241ad",
+          "bytes": 71991,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.webp",
+          "sha256": "cab8a41801a4e607c1f97a4996619cea9236ffe15d3b19a16b8c6ada8e385ea5",
+          "bytes": 85414,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/powrot-do-formy-po-50-kompletny-przewodnik-pomiar-funkcja-zamiast-wagi-v1.jpg",
+          "sha256": "887848df0985d727b554ba9641d6c58bebb30f2b071a38a61e140278e0043cb5",
+          "bytes": 186783,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "f5fe15988a8710a7280518322da72ef6f041a7f07377743a8ca274890bb7bc3a"
+    }
+  ],
   "pdf": {
-    "pages": 5,
+    "pages": 14,
     "text_coverage": 1,
-    "rendered_pages": 5
+    "rendered_pages": 14,
+    "page_reviews": [
+      {
+        "page": 1,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-01.png",
+        "sha256": "caf6b7200e56b4dfe6626668f87d8905ccfecf0f9e38418ed2d99bfefd8d53b9",
+        "bytes": 990285,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 59,
+          "width": 1051,
+          "height": 1591
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 2,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-02.png",
+        "sha256": "dc4e9cfc2dd115824be7bb4dda9e5f6666837d76b278e8b16419d4ad2cd59817",
+        "bytes": 369221,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 57,
+          "width": 1078,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 3,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-03.png",
+        "sha256": "674feaaf57946ce4c9437ca2df4a7f786088f5b7d78768c1238b84a058e4a23d",
+        "bytes": 941956,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 60,
+          "y": 56,
+          "width": 1067,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 4,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-04.png",
+        "sha256": "aecc725c7c7e9dad0532eb90836ce1072c95df922174285c92b92277a400b90c",
+        "bytes": 696491,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 61,
+          "y": 57,
+          "width": 1066,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 5,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-05.png",
+        "sha256": "d32a61579da9089ee881df7aa444ba722d817acba0f42e8bb73d6700343a6176",
+        "bytes": 615323,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 56,
+          "width": 1078,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 6,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-06.png",
+        "sha256": "d5b4657128dff9dbe9b6c173340aebb90d565afbe5fcf61694cf2ed9a1ec3202",
+        "bytes": 682547,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 59,
+          "y": 57,
+          "width": 1066,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 7,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-07.png",
+        "sha256": "af8eabd279de16bb518f8bc8432ec3c855ee99e48f0852f249de55b82855bb87",
+        "bytes": 732364,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 60,
+          "y": 57,
+          "width": 1064,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 8,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-08.png",
+        "sha256": "dc0d731af43ce45b6f94859688b62437105f0f4d39bc61f3dd900f8645c0ddb0",
+        "bytes": 746293,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 56,
+          "width": 1078,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 9,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-09.png",
+        "sha256": "97d1652c6ffe69254305b979ba418cf0c0dec351207d5276108369096f169025",
+        "bytes": 1005502,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 56,
+          "width": 1066,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 10,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-10.png",
+        "sha256": "c0e186ce4a810e5caa90e2737429a78b9789dae34594a7398457265f85c08ec1",
+        "bytes": 655185,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 59,
+          "y": 57,
+          "width": 1059,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 11,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-11.png",
+        "sha256": "bbd62576c8679cd56d2f392171ef2a5c70a968f827a13330b56fe6d22183ccde",
+        "bytes": 670822,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 59,
+          "y": 57,
+          "width": 1064,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 12,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-12.png",
+        "sha256": "660bc22b109cf61259ff2ddec12ddd2cb78473e19327bc05b738ed0bfbaaabd1",
+        "bytes": 576784,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 60,
+          "y": 56,
+          "width": 1066,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 13,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-13.png",
+        "sha256": "f261ffa112cee0658c6724ac34e6bda8c74de46cb5173145ed917c0c2ae1c5ac",
+        "bytes": 520373,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 50,
+          "y": 57,
+          "width": 1078,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 14,
+        "file": ".tmp/article-preview/powrot-do-formy-po-50-kompletny-przewodnik/pdf-pages/page-14.png",
+        "sha256": "394f359e9d7bb51459c1c6b85fa4c4b7e0b0a3f460d6be7427c5cd6d61626661",
+        "bytes": 514871,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 49,
+          "y": 57,
+          "width": 1078,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      }
+    ]
+  },
+  "visual_review": {
+    "status": "NOT_REQUIRED",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_method": null,
+    "views": {},
+    "images": [],
+    "pdf_pages": [],
+    "errors": []
+  },
+  "timing": {
+    "technical_ms": 13075,
+    "review_wait_ms": null
   },
   "errors": []
 }
