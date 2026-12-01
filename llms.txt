@@ -515,3 +515,7 @@ title: "VO2 Max po 50: Dlaczego wydolność jest ważniejsza niż waga? | FitPo5
   title: "Cholesterol LDL norma po 50: cele według ryzyka, nie wieku | FitPo50"
   section: "Zdrowie"
   summary: "Cel LDL po 50 zależy od ryzyka serca, nie od wieku. Jak czytać lipidogram (mg/dl i mmol/l, nie-HDL, TG) i co dalej z wynikiem: SCORE2, wizyta w POZ, leki."
+- url: https://fitpo50.pl/ferrytyna-norma-po-50.html
+  title: "Ferrytyna norma po 50: niski, wysoki wynik, kiedy nie brać żelaza | FitPo50"
+  section: "Zdrowie"
+  summary: "Po 50 ferrytyna bywa częściej wysoka niż niska. Zobacz, jak czytać niski i wysoki wynik, czym różni się od żelaza i kiedy nie brać suplementu na ślepo."

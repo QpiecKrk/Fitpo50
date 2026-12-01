@@ -1292,16 +1292,16 @@
 
       <section id="najnowszy-artykul" class="card sand latest-article" data-title="najnowszy artykul">
         <picture aria-hidden="true">
-          <source id="latestArticleImageAvifSource" srcset="./assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.avif" type="image/avif">
-          <source srcset="./assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp" type="image/webp">
-          <img class="latest-article__bg" id="latestArticleImage" src="./assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp" alt="" width="1200" height="654" loading="lazy" decoding="async" aria-hidden="true">
+          <source id="latestArticleImageAvifSource" srcset="./assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.avif" type="image/avif">
+          <source srcset="./assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.webp" type="image/webp">
+          <img class="latest-article__bg" id="latestArticleImage" src="./assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.webp" alt="" width="1200" height="654" loading="lazy" decoding="async" aria-hidden="true">
         </picture>
         <div class="card-body">
           <div class="latest-article__wrap">
             <span class="latest-article__eyebrow">Nowy artykuł</span>
-            <h4 class="latest-article__title" id="latestArticleTitle">Powrót do formy po 50-tce: bezpieczny plan na sześć tygodni</h4>
-            <p class="latest-article__excerpt" id="latestArticleExcerpt">Powrót do formy po 50: kto zaczyna sam, a kto z lekarzem, 6 prostych ćwiczeń, pierwszy tydzień dzień po dniu, marsz, równowaga, sen i plan na 6 tygodni.</p>
-            <a class="latest-article__cta" id="latestArticleLink" href="powrot-do-formy-po-50-kompletny-przewodnik.html">Przeczytaj pełny przewodnik →</a>
+            <h4 class="latest-article__title" id="latestArticleTitle">Ferrytyna norma po 50: niski, wysoki wynik, kiedy nie brać żelaza</h4>
+            <p class="latest-article__excerpt" id="latestArticleExcerpt">Po 50 ferrytyna bywa częściej wysoka niż niska. Zobacz, jak czytać niski i wysoki wynik, czym różni się od żelaza i kiedy nie brać suplementu na ślepo.</p>
+            <a class="latest-article__cta" id="latestArticleLink" href="ferrytyna-norma-po-50.html">Przeczytaj pełny przewodnik →</a>
           </div>
         </div>
       </section>
@@ -1644,10 +1644,10 @@
 
     async function loadLatestArticle() {
       const fallback = {
-        title: 'Powrót do formy po 50-tce: bezpieczny plan na sześć tygodni',
-        excerpt: 'Powrót do formy po 50: kto zaczyna sam, a kto z lekarzem, 6 prostych ćwiczeń, pierwszy tydzień dzień po dniu, marsz, równowaga, sen i plan na 6 tygodni.',
-        image: './assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp',
-        url: 'powrot-do-formy-po-50-kompletny-przewodnik.html'
+        title: 'Ferrytyna norma po 50: niski, wysoki wynik, kiedy nie brać żelaza',
+        excerpt: 'Po 50 ferrytyna bywa częściej wysoka niż niska. Zobacz, jak czytać niski i wysoki wynik, czym różni się od żelaza i kiedy nie brać suplementu na ślepo.',
+        image: './assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.webp',
+        url: 'ferrytyna-norma-po-50.html'
       };
       latestArticleTitle.textContent = fallback.title;
       latestArticleExcerpt.textContent = fallback.excerpt;
@@ -1677,6 +1677,13 @@
       if (!readingRoomGrid) return;
       const fallback = [
         {
+          category: 'Zdrowie',
+          title: 'Ferrytyna norma po 50: niski, wysoki wynik, kiedy nie brać żelaza',
+          excerpt: 'Po 50 ferrytyna bywa częściej wysoka niż niska. Zobacz, jak czytać niski i wysoki wynik, czym różni się od żelaza i kiedy nie brać suplementu na ślepo.',
+          image: './assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.webp',
+          url: 'ferrytyna-norma-po-50.html'
+        },
+        {
           category: 'Ruch',
           title: 'Powrót do formy po 50-tce: bezpieczny plan na sześć tygodni',
           excerpt: 'Powrót do formy po 50: kto zaczyna sam, a kto z lekarzem, 6 prostych ćwiczeń, pierwszy tydzień dzień po dniu, marsz, równowaga, sen i plan na 6 tygodni.',
@@ -1689,13 +1696,6 @@
           excerpt: 'Pierwszy raz na siłowni po 50? Plan 4 tygodni: co zabrać, rozgrzewka, maszyny, lekki ciężar i kiedy przerwać. Co zrobić jutro na pierwszym treningu.',
           image: './assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.webp',
           url: 'jak-zaczac-na-silowni-po-50.html'
-        },
-        {
-          category: 'Zdrowie',
-          title: 'Cholesterol LDL norma po 50: cele według ryzyka, nie wieku',
-          excerpt: 'Cel LDL po 50 zależy od ryzyka serca, nie od wieku. Jak czytać lipidogram (mg/dl i mmol/l, nie-HDL, TG) i co dalej z wynikiem: SCORE2, wizyta w POZ, leki.',
-          image: './assets/cholesterol-ldl-norma-po-50-hero-para-czyta-lipidogram-przy-stole-v1.webp',
-          url: 'cholesterol-ldl-norma-po-50.html'
         }
       ];
       readingRoomGrid.innerHTML = fallback.map(createReadingCard).join('');

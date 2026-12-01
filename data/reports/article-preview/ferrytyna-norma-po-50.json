@@ -1,0 +1,714 @@
+{
+  "version": 3,
+  "status": "PREVIEW_READY",
+  "generated_at": "2026-12-01T13:18:42+01:00",
+  "reviewed_at": null,
+  "slug": "ferrytyna-norma-po-50",
+  "html_sha256": "8159c66040df8e1fb169df3af4157b39fc8f8d95cdba0d9325d757e126eca700",
+  "site_html_sha256": "8159c66040df8e1fb169df3af4157b39fc8f8d95cdba0d9325d757e126eca700",
+  "pdf_sha256": "2f18eed0b52abd66337eadcadeee7ab04163ad020923edbea1a971cbafaaeaff",
+  "site_pdf_sha256": "2f18eed0b52abd66337eadcadeee7ab04163ad020923edbea1a971cbafaaeaff",
+  "technical_review": {
+    "status": "TECHNICAL_PASS",
+    "completed_at": "2026-12-01T13:18:42+01:00",
+    "errors": []
+  },
+  "html": {
+    "semantic_tables": 1
+  },
+  "artifacts": {
+    "html_source": {
+      "file": "ferrytyna-norma-po-50.html",
+      "sha256": "8159c66040df8e1fb169df3af4157b39fc8f8d95cdba0d9325d757e126eca700",
+      "bytes": 82021
+    },
+    "html_site": {
+      "file": "_site/ferrytyna-norma-po-50.html",
+      "sha256": "8159c66040df8e1fb169df3af4157b39fc8f8d95cdba0d9325d757e126eca700",
+      "bytes": 82021
+    },
+    "pdf_source": {
+      "file": "assets/pdf/ferrytyna-norma-po-50.pdf",
+      "sha256": "2f18eed0b52abd66337eadcadeee7ab04163ad020923edbea1a971cbafaaeaff",
+      "bytes": 1106981
+    },
+    "pdf_site": {
+      "file": "_site/assets/pdf/ferrytyna-norma-po-50.pdf",
+      "sha256": "2f18eed0b52abd66337eadcadeee7ab04163ad020923edbea1a971cbafaaeaff",
+      "bytes": 1106981
+    }
+  },
+  "views": {
+    "desktop": {
+      "technical_status": "PASS",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "screenshot_file": ".tmp/article-preview/ferrytyna-norma-po-50/desktop.png",
+      "screenshot_sha256": "b84bd9eff00ffeab650e0cd0555a79839326b8945671771d0d4a291f180291a0",
+      "errors": []
+    },
+    "mobile": {
+      "technical_status": "PASS",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screenshot_file": ".tmp/article-preview/ferrytyna-norma-po-50/mobile.png",
+      "screenshot_sha256": "45db6bf01fc2889f0a29317e04d7058482eeb4e2fd641d27cd36500314f7968e",
+      "errors": []
+    }
+  },
+  "images": [
+    {
+      "placement": "hero",
+      "role": "hero",
+      "heading": "",
+      "context": "ZDROWIE 18 min czytania Ferrytyna norma po 50: niski, wysoki wynik, kiedy nie brać żelaza Wynik ferrytyny czyta się z kontekstem, a nie z jednej liczby z wydruku.",
+      "alt": "Wrześniowy poranek w parku nad jeziorem: kobieta po pięćdziesiątce i mężczyzna około sześćdziesiątki stoją przy rozwidleniu ścieżki i rozmawiają. Ona trzyma w lewej dłoni płaski wydruk badań, on z lekkim uśmiechem wskazuje szlak wzdłuż wody.",
+      "caption": "",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.avif",
+          "sha256": "8eb3362ad9938af5d08aed9a226198515894338bcd9da43b652b87d4cbb88eb0",
+          "bytes": 135177,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.webp",
+          "sha256": "ada8fbb13ec5273dfb95918f6aebe86757d2d62a43ec1eb87400eca6601a8859",
+          "bytes": 172342,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.jpg",
+          "sha256": "20e0dbc4254abf52d1f9f6f9fb38880fe94e66b6a6ec5c31d496680e3cf42e79",
+          "bytes": 284446,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "c2d8d20286f85a4bc80bdc76386584193dd6a6a01bffded5ea48a9812e6a3c6d"
+    },
+    {
+      "placement": "content:2:co-pokazuje-badanie-ferrytyny-i-czym-rozni-sie-o",
+      "role": "content",
+      "heading": "Co pokazuje badanie ferrytyny i czym różni się od żelaza w surowicy?",
+      "context": "Ferrytyna norma po 50 nie jest jedną liczbą, którą laboratorium dopisuje do wieku. Wynik mówi o zapasach żelaza, ale rośnie też w zapaleniu, przy chorobie wątroby i w zespole metabolicznym. Ten artykuł pokazuje, jak czytać niski i wysoki wynik, czym ferrytyna różni się od żelaza w surowicy i kiedy nie brać suplementu na ślepo. Szybka odpowiedź U osób po pięćdziesiątce nie ma jednej osobnej normy ferrytyny. W diagnostyce stężenie poniżej 30 µg/l potwierdza niedobór żelaza — ten próg niezależnie podają NICE CKS i amerykańskie wytyczne ASH 2026. Wynik czyta się z morfologią i CRP, a przy wysokim wyniku także z wysyceniem transferyny; żelaza nie bierze się na ślepo. Kluczowe wnioski Po pięćdziesiątce nie ma jednej normy ferrytyny; w diagnostyce wynik poniżej 30 µg/l potwierdza niedobór (NICE C",
+      "alt": "Późną jesienią w punkcie pobrań kobieta po pięćdziesiątce w rdzawym płaszczu siedzi na fotelu do pobierania krwi i z cichą ciekawością przygląda się dwóm probówkom. Pielęgniarka w błękitnej odzieży medycznej i rękawiczkach stoi przy blacie i opisuje rurki z napisami żelazo i ferrytyna.",
+      "caption": "Ferrytyna i żelazo w surowicy to dwa różne badania. Samo stężenie żelaza w surowicy nie mówi, jakie są zapasy w organizmie, dlatego wynik czyta się w zestawie, a nie w izolacji.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/ferrytyna-norma-po-50-dwa-badania-punkt-pobran-v2.avif",
+          "sha256": "56c6d851bb24c96f650c1395e8c501840dc8ca3de01724fd2d1aceba2027897c",
+          "bytes": 54682,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/ferrytyna-norma-po-50-dwa-badania-punkt-pobran-v2.webp",
+          "sha256": "f829c634e6638cf3ad0738f1bd1d6d018acb1098cb8ff28a2bf7c3b1820d6cbe",
+          "bytes": 62102,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/ferrytyna-norma-po-50-dwa-badania-punkt-pobran-v2.jpg",
+          "sha256": "1be50b3c14f3f79c71f622db7d9dab32a5320cb939a2c4d157fb6c539058092f",
+          "bytes": 147561,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "2c5f5bf203ea61f5b97a901bc38d61d7d7ecb68b53e2f42ee3f5f9dc5fdfe58f"
+    },
+    {
+      "placement": "content:3:jaka-jest-norma-ferrytyny-po-50-roku-zycia-i-dla",
+      "role": "content",
+      "heading": "Jaka jest norma ferrytyny po 50. roku życia i dlaczego laboratoria podają różne zakresy?",
+      "context": "Ferrytyna norma po 50 nie jest jedną liczbą, którą laboratorium dopisuje do wieku. Wynik mówi o zapasach żelaza, ale rośnie też w zapaleniu, przy chorobie wątroby i w zespole metabolicznym. Ten artykuł pokazuje, jak czytać niski i wysoki wynik, czym ferrytyna różni się od żelaza w surowicy i kiedy nie brać suplementu na ślepo. Szybka odpowiedź U osób po pięćdziesiątce nie ma jednej osobnej normy ferrytyny. W diagnostyce stężenie poniżej 30 µg/l potwierdza niedobór żelaza — ten próg niezależnie podają NICE CKS i amerykańskie wytyczne ASH 2026. Wynik czyta się z morfologią i CRP, a przy wysokim wyniku także z wysyceniem transferyny; żelaza nie bierze się na ślepo. Kluczowe wnioski Po pięćdziesiątce nie ma jednej normy ferrytyny; w diagnostyce wynik poniżej 30 µg/l potwierdza niedobór (NICE C",
+      "alt": "Marcowy poranek w korytarzu przychodni: dwie kobiety po pięćdziesiątce porównują koperty z różnych laboratoriów. Jedna, w kurtce jeansowej, marszczy brwi z lekkim zdziwieniem; druga, w granatowym płaszczu i okularach, tłumaczy spokojnym gestem.",
+      "caption": "Zakres referencyjny z laboratorium to nie to samo, co próg niedoboru z wytycznych. Ten sam wynik może mieścić się w zakresie jednego laboratorium i wymagać rozmowy przy zakresie z innego, dlatego liczbę czyta się razem z metodą i z kontekstem klinicznym.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/ferrytyna-norma-po-50-rozne-zakresy-przychodnia-v2.avif",
+          "sha256": "770c2ca5d123d7d98da1a13f5fa562e70254d3ed40591c82598612ab4cf8f779",
+          "bytes": 62386,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/ferrytyna-norma-po-50-rozne-zakresy-przychodnia-v2.webp",
+          "sha256": "639b613c91ce464502490dea5e8abb3d402cab341e8f35080d730c116eb91ff0",
+          "bytes": 65530,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/ferrytyna-norma-po-50-rozne-zakresy-przychodnia-v2.jpg",
+          "sha256": "daa46b6b11a1ffc5f8fb1aedf258cbef49b3d3a2e5eb651986ef3955be56fdc0",
+          "bytes": 168207,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "6f758a267b5158b236a884f3e29bc131a2ddf3007fb074eb0e1841231aa4f8c4"
+    },
+    {
+      "placement": "content:4:kiedy-wynik-jest-niski-i-co-to-oznacza-u-osoby-p",
+      "role": "content",
+      "heading": "Kiedy wynik jest niski i co to oznacza u osoby po pięćdziesiątce?",
+      "context": "Ferrytyna norma po 50 nie jest jedną liczbą, którą laboratorium dopisuje do wieku. Wynik mówi o zapasach żelaza, ale rośnie też w zapaleniu, przy chorobie wątroby i w zespole metabolicznym. Ten artykuł pokazuje, jak czytać niski i wysoki wynik, czym ferrytyna różni się od żelaza w surowicy i kiedy nie brać suplementu na ślepo. Szybka odpowiedź U osób po pięćdziesiątce nie ma jednej osobnej normy ferrytyny. W diagnostyce stężenie poniżej 30 µg/l potwierdza niedobór żelaza — ten próg niezależnie podają NICE CKS i amerykańskie wytyczne ASH 2026. Wynik czyta się z morfologią i CRP, a przy wysokim wyniku także z wysyceniem transferyny; żelaza nie bierze się na ślepo. Kluczowe wnioski Po pięćdziesiątce nie ma jednej normy ferrytyny; w diagnostyce wynik poniżej 30 µg/l potwierdza niedobór (NICE C",
+      "alt": "Słoneczne majowe popołudnie na dworcu: mężczyzna około sześćdziesiątki w grafitowej kurtce sam wchodzi po schodach, z lekkim wysiłkiem i determinacją. Obok stoi pusta, otwarta winda, której nie wybrał.",
+      "caption": "Niska ferrytyna bywa związana ze zmęczeniem, ale samopoczucie nie zastępuje wyniku, a wynik nie zastępuje rozmowy z lekarzem. Schody na dworcu to codzienny ruch, nie test zapasów żelaza.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/ferrytyna-norma-po-50-schody-dworzec-wiosna-v2.avif",
+          "sha256": "ea3ce5a15a6c7da05d10ee7a8644bd129f7b4d0c13dbf33fc014dabaa0aec891",
+          "bytes": 74498,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/ferrytyna-norma-po-50-schody-dworzec-wiosna-v2.webp",
+          "sha256": "304438d102edeabf66df5cfe1ffa47595932b8d45e86dead82f81ab01fc678cc",
+          "bytes": 84676,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/ferrytyna-norma-po-50-schody-dworzec-wiosna-v2.jpg",
+          "sha256": "bf158d19cc0e6ea8c623f7963369aea5dea648874d35d5d5432dc79e5c08fc54",
+          "bytes": 177390,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "5ff1e6f0d785cf62b02d35dc8df9aa3fb3f7ad52f5de5c1ddb9cdffd896e1a3f"
+    },
+    {
+      "placement": "content:5:kiedy-wynik-jest-wysoki-i-od-czego-moze-wzrosnac",
+      "role": "content",
+      "heading": "Kiedy wynik jest wysoki i od czego może wzrosnąć ferrytyna?",
+      "context": "Ferrytyna norma po 50 nie jest jedną liczbą, którą laboratorium dopisuje do wieku. Wynik mówi o zapasach żelaza, ale rośnie też w zapaleniu, przy chorobie wątroby i w zespole metabolicznym. Ten artykuł pokazuje, jak czytać niski i wysoki wynik, czym ferrytyna różni się od żelaza w surowicy i kiedy nie brać suplementu na ślepo. Szybka odpowiedź U osób po pięćdziesiątce nie ma jednej osobnej normy ferrytyny. W diagnostyce stężenie poniżej 30 µg/l potwierdza niedobór żelaza — ten próg niezależnie podają NICE CKS i amerykańskie wytyczne ASH 2026. Wynik czyta się z morfologią i CRP, a przy wysokim wyniku także z wysyceniem transferyny; żelaza nie bierze się na ślepo. Kluczowe wnioski Po pięćdziesiątce nie ma jednej normy ferrytyny; w diagnostyce wynik poniżej 30 µg/l potwierdza niedobór (NICE C",
+      "alt": "Letni wieczór na działce: kobieta w zielonym fartuchu ogrodniczym podlewa pomidory i z małym uśmiechem patrzy na rośliny. Obok stoi mężczyzna w kraciastej koszuli i czapce z koszem warzyw, a na skrzynce z boku zostaje zamknięta butelka wina.",
+      "caption": "Wysoka ferrytyna częściej idzie w parze z zapaleniem, stłuszczeniem wątroby albo stylem życia niż z rzadką chorobą spichrzania żelaza. Najpierw szuka się przyczyny razem z lekarzem, a nie diagnozy w wyszukiwarce.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/ferrytyna-norma-po-50-dzialka-letni-wieczor-v2.avif",
+          "sha256": "eeb1eb520d784b16470b0fdae63e34f4cb4a5e5708dc1e5f58a10fc9da1b63af",
+          "bytes": 149515,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/ferrytyna-norma-po-50-dzialka-letni-wieczor-v2.webp",
+          "sha256": "c8732bae1cc1a1b99cffcc3b55524df1b12161a05da07ac0ac956ad056ed80e1",
+          "bytes": 194750,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/ferrytyna-norma-po-50-dzialka-letni-wieczor-v2.jpg",
+          "sha256": "5b8aadb18c315ab20be8628697f1f14928f8bd7fde54da38330839a7d7e2298e",
+          "bytes": 312883,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "f8930c9810127360de4b9727679077d439b10c6b2d81b71ea883a7a64e1760da"
+    },
+    {
+      "placement": "content:6:czy-wysoka-ferrytyne-trzeba-od-razu-wiazac-z-now",
+      "role": "content",
+      "heading": "Czy wysoką ferrytynę trzeba od razu wiązać z nowotworem?",
+      "context": "Ferrytyna norma po 50 nie jest jedną liczbą, którą laboratorium dopisuje do wieku. Wynik mówi o zapasach żelaza, ale rośnie też w zapaleniu, przy chorobie wątroby i w zespole metabolicznym. Ten artykuł pokazuje, jak czytać niski i wysoki wynik, czym ferrytyna różni się od żelaza w surowicy i kiedy nie brać suplementu na ślepo. Szybka odpowiedź U osób po pięćdziesiątce nie ma jednej osobnej normy ferrytyny. W diagnostyce stężenie poniżej 30 µg/l potwierdza niedobór żelaza — ten próg niezależnie podają NICE CKS i amerykańskie wytyczne ASH 2026. Wynik czyta się z morfologią i CRP, a przy wysokim wyniku także z wysyceniem transferyny; żelaza nie bierze się na ślepo. Kluczowe wnioski Po pięćdziesiątce nie ma jednej normy ferrytyny; w diagnostyce wynik poniżej 30 µg/l potwierdza niedobór (NICE C",
+      "alt": "Słoneczny styczniowy poranek na plaży: kobieta około sześćdziesiątki w koralowym płaszczu idzie sama w stronę małej przychodni w oddali, spokojna, z cichą ulgą. Za nią na drewnianej ostrodze leży odłożony telefon.",
+      "caption": "Wysoka ferrytyna sama w sobie nie oznacza nowotworu. Uporczywie wysoki wynik wymaga spokojnej diagnostyki u lekarza, a nie natychmiastowej paniki ani samodzielnego wyroku z wyszukiwarki.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/ferrytyna-norma-po-50-zimowa-plaza-bez-paniki-v2.avif",
+          "sha256": "c689c9d794ab4b65934405a12f4159b1ad8b616214bb3bb8a8da5310d9e5b3ce",
+          "bytes": 87223,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/ferrytyna-norma-po-50-zimowa-plaza-bez-paniki-v2.webp",
+          "sha256": "bb1113692d876e20741c825874ca3417e9dfbffd310759cd738720e37e01eca8",
+          "bytes": 101438,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/ferrytyna-norma-po-50-zimowa-plaza-bez-paniki-v2.jpg",
+          "sha256": "b14a23bfc2a3cb4f0f7e646a6439d97e8bab456b32b5763e24a293ea93165c2e",
+          "bytes": 187893,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "cadbd4d68cf524faa8fa73fe8bb4de6fd78b16dc779a083d6d450b01e9f6e2e1"
+    },
+    {
+      "placement": "content:7:dlaczego-wynik-czyta-sie-razem-z-crp-i-wysycenie",
+      "role": "content",
+      "heading": "Dlaczego wynik czyta się razem z CRP i wysyceniem transferyny?",
+      "context": "Ferrytyna norma po 50 nie jest jedną liczbą, którą laboratorium dopisuje do wieku. Wynik mówi o zapasach żelaza, ale rośnie też w zapaleniu, przy chorobie wątroby i w zespole metabolicznym. Ten artykuł pokazuje, jak czytać niski i wysoki wynik, czym ferrytyna różni się od żelaza w surowicy i kiedy nie brać suplementu na ślepo. Szybka odpowiedź U osób po pięćdziesiątce nie ma jednej osobnej normy ferrytyny. W diagnostyce stężenie poniżej 30 µg/l potwierdza niedobór żelaza — ten próg niezależnie podają NICE CKS i amerykańskie wytyczne ASH 2026. Wynik czyta się z morfologią i CRP, a przy wysokim wyniku także z wysyceniem transferyny; żelaza nie bierze się na ślepo. Kluczowe wnioski Po pięćdziesiątce nie ma jednej normy ferrytyny; w diagnostyce wynik poniżej 30 µg/l potwierdza niedobór (NICE C",
+      "alt": "Październikowy deszcz za oknem gabinetu lekarza POZ: lekarz w białym fartuchu siedzi przy biurku z monitorem i skupia się na dwóch wydrukach. Z boku na krześle siedzi zamyślona pacjentka w rdzawym swetrze i uważnie słucha; w głębi widać kozetkę, szafkę medyczną i umywalkę.",
+      "caption": "Ferrytynę czyta się razem z CRP i wysyceniem transferyny, bo samo stężenie zapasów bywa mylące przy zapaleniu. Dwa arkusze na biurku przypominają, że jeden wynik rzadko wystarcza do decyzji.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/ferrytyna-norma-po-50-dwa-wyniki-gabinet-poz-v2.avif",
+          "sha256": "fc87702e144817642c4b86f97d5e87e00b7dcaff999da5277645c70e5e906eb8",
+          "bytes": 65554,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/ferrytyna-norma-po-50-dwa-wyniki-gabinet-poz-v2.webp",
+          "sha256": "b6478eed4a0869ef7f0b030dfb567462947aa73d48bf42d91a5addae9932fc90",
+          "bytes": 70874,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/ferrytyna-norma-po-50-dwa-wyniki-gabinet-poz-v2.jpg",
+          "sha256": "dd22729b3b5eb3c5a71d7720e197869b268f0f4d17e1c877f8cf495cf23deab5",
+          "bytes": 164368,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "0d5e070f2628ace792a926f86ebb6828a744e7559c7061caa8842fd5aacae676"
+    },
+    {
+      "placement": "content:8:kiedy-niedobor-zelaza-po-50-roku-zycia-wymaga-di",
+      "role": "content",
+      "heading": "Kiedy niedobór żelaza po 50. roku życia wymaga diagnostyki przewodu pokarmowego?",
+      "context": "Ferrytyna norma po 50 nie jest jedną liczbą, którą laboratorium dopisuje do wieku. Wynik mówi o zapasach żelaza, ale rośnie też w zapaleniu, przy chorobie wątroby i w zespole metabolicznym. Ten artykuł pokazuje, jak czytać niski i wysoki wynik, czym ferrytyna różni się od żelaza w surowicy i kiedy nie brać suplementu na ślepo. Szybka odpowiedź U osób po pięćdziesiątce nie ma jednej osobnej normy ferrytyny. W diagnostyce stężenie poniżej 30 µg/l potwierdza niedobór żelaza — ten próg niezależnie podają NICE CKS i amerykańskie wytyczne ASH 2026. Wynik czyta się z morfologią i CRP, a przy wysokim wyniku także z wysyceniem transferyny; żelaza nie bierze się na ślepo. Kluczowe wnioski Po pięćdziesiątce nie ma jednej normy ferrytyny; w diagnostyce wynik poniżej 30 µg/l potwierdza niedobór (NICE C",
+      "alt": "Czerwcowy poranek w ogrodzie przychodni: kobieta po pięćdziesiątce w oliwkowej kurtce stoi na ścieżce kilka kroków przed wejściem, z płócienną torbą na ramieniu i pustymi dłońmi, zamyślona.",
+      "caption": "Niedobór żelaza po pięćdziesiątce to sygnał, żeby szukać przyczyny, w tym w przewodzie pokarmowym, a nie zaczynać na własną rękę próby z suplementem. Najpierw wizyta i plan badań, potem ewentualne leczenie.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/ferrytyna-norma-po-50-ogrod-przychodni-diagnostyka-v2.avif",
+          "sha256": "8b6ed1a1656f239c876313a880a38917c2ae77b91741bc62a2db36bbbaa86f0e",
+          "bytes": 143164,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/ferrytyna-norma-po-50-ogrod-przychodni-diagnostyka-v2.webp",
+          "sha256": "a8caf9603f4d31a883c75be7ef9ea342ee487991bec55108fa28dbd16614f378",
+          "bytes": 180634,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/ferrytyna-norma-po-50-ogrod-przychodni-diagnostyka-v2.jpg",
+          "sha256": "6dbcc0b6a929fa5d6b85023b1cbb8aa8b83629bf89fb8693db5582b867945c0c",
+          "bytes": 287873,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "5b09ee3d07787a69d7147d62c3b738b12080986beefd35fd8f8886ef4f773117"
+    },
+    {
+      "placement": "content:9:kiedy-nie-brac-zelaza-na-slepo",
+      "role": "content",
+      "heading": "Kiedy nie brać żelaza na ślepo?",
+      "context": "Ferrytyna norma po 50 nie jest jedną liczbą, którą laboratorium dopisuje do wieku. Wynik mówi o zapasach żelaza, ale rośnie też w zapaleniu, przy chorobie wątroby i w zespole metabolicznym. Ten artykuł pokazuje, jak czytać niski i wysoki wynik, czym ferrytyna różni się od żelaza w surowicy i kiedy nie brać suplementu na ślepo. Szybka odpowiedź U osób po pięćdziesiątce nie ma jednej osobnej normy ferrytyny. W diagnostyce stężenie poniżej 30 µg/l potwierdza niedobór żelaza — ten próg niezależnie podają NICE CKS i amerykańskie wytyczne ASH 2026. Wynik czyta się z morfologią i CRP, a przy wysokim wyniku także z wysyceniem transferyny; żelaza nie bierze się na ślepo. Kluczowe wnioski Po pięćdziesiątce nie ma jednej normy ferrytyny; w diagnostyce wynik poniżej 30 µg/l potwierdza niedobór (NICE C",
+      "alt": "Sierpniowy poranek w aptece: mężczyzna około sześćdziesiątki w szarej kurtce odkłada pudełko z żelazem z powrotem na półkę i z pytającą miną słucha farmaceutki. Ona stoi za ladą w białej tunice i spokojnie tłumaczy, na blacie leżą torebki z receptą.",
+      "caption": "Żelaza nie zaczyna się na własną rękę. W aptece najpierw warto zapytać i odłożyć pudełko, dopóki lekarz nie potwierdzi niedoboru i nie ustali planu; suplement bez tej zgody nie jest dobrym wzorem.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/ferrytyna-norma-po-50-apteka-odstawia-suplement-v2.avif",
+          "sha256": "c7d5ea23b1598b4e536dc62491a32abede16d748e3807d734b7e0180d99f190a",
+          "bytes": 65524,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/ferrytyna-norma-po-50-apteka-odstawia-suplement-v2.webp",
+          "sha256": "09266fc47f82fc15599951d852e884f2a6e7aadfb674fedcc2d2e1d61679f997",
+          "bytes": 70742,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/ferrytyna-norma-po-50-apteka-odstawia-suplement-v2.jpg",
+          "sha256": "28c775d1998ea2ae74b2a5eeb1ccb40670b1578202b23ec8ff57e56102c99047",
+          "bytes": 165444,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "fd57aa65d84d80eabe1d0a1fd85c0640dead28d0e2b88c60ace0afd242a016f5"
+    },
+    {
+      "placement": "content:10:jak-uzupelniac-niedobor-dieta-i-suplementem-takz",
+      "role": "content",
+      "heading": "Jak uzupełniać niedobór dietą i suplementem, także co drugi dzień?",
+      "context": "Ferrytyna norma po 50 nie jest jedną liczbą, którą laboratorium dopisuje do wieku. Wynik mówi o zapasach żelaza, ale rośnie też w zapaleniu, przy chorobie wątroby i w zespole metabolicznym. Ten artykuł pokazuje, jak czytać niski i wysoki wynik, czym ferrytyna różni się od żelaza w surowicy i kiedy nie brać suplementu na ślepo. Szybka odpowiedź U osób po pięćdziesiątce nie ma jednej osobnej normy ferrytyny. W diagnostyce stężenie poniżej 30 µg/l potwierdza niedobór żelaza — ten próg niezależnie podają NICE CKS i amerykańskie wytyczne ASH 2026. Wynik czyta się z morfologią i CRP, a przy wysokim wyniku także z wysyceniem transferyny; żelaza nie bierze się na ślepo. Kluczowe wnioski Po pięćdziesiątce nie ma jednej normy ferrytyny; w diagnostyce wynik poniżej 30 µg/l potwierdza niedobór (NICE C",
+      "alt": "Sobotni ranek na targu pod koniec lata: kobieta w żółtej kurtce z namysłem ogląda czerwoną paprykę przed straganem. Przyjaciółka w kwiecistej bluzce wskazuje soczewicę, sprzedawca w fartuchu podaje kolejny worek, a z boku na słupku stoi odstawiony kubek kawy.",
+      "caption": "Dieta z nasionami roślin strączkowych i źródłem witaminy C pomaga w codziennym bilansie żelaza, ale przy potwierdzonym niedoborze nie zastępuje suplementu ustalonego z lekarzem. Kawę i herbatę lepiej odsunąć od posiłku.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/ferrytyna-norma-po-50-targ-papryka-soczewica-v2.avif",
+          "sha256": "5d620f5ebc1ae1ba860a48d652c5d7bde4dd010e0c676e4e95ca96693b3e20d9",
+          "bytes": 108164,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/ferrytyna-norma-po-50-targ-papryka-soczewica-v2.webp",
+          "sha256": "16df9accdaaa69b711acc7857612afbd28de9446e28e609ab826b6cd6352ca03",
+          "bytes": 133922,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/ferrytyna-norma-po-50-targ-papryka-soczewica-v2.jpg",
+          "sha256": "2f368a6abc5d4872884f80d2e136426c277ecc911b46e46b2660d8ccb2da074f",
+          "bytes": 240051,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "9414bbc3fc651bd7f218db51d6e752355641b0eb6d8006dec1167ccdd63c9d7b"
+    },
+    {
+      "placement": "content:11:z-jakimi-lekami-zelazo-wchodzi-w-interakcje",
+      "role": "content",
+      "heading": "Z jakimi lekami żelazo wchodzi w interakcje?",
+      "context": "Ferrytyna norma po 50 nie jest jedną liczbą, którą laboratorium dopisuje do wieku. Wynik mówi o zapasach żelaza, ale rośnie też w zapaleniu, przy chorobie wątroby i w zespole metabolicznym. Ten artykuł pokazuje, jak czytać niski i wysoki wynik, czym ferrytyna różni się od żelaza w surowicy i kiedy nie brać suplementu na ślepo. Szybka odpowiedź U osób po pięćdziesiątce nie ma jednej osobnej normy ferrytyny. W diagnostyce stężenie poniżej 30 µg/l potwierdza niedobór żelaza — ten próg niezależnie podają NICE CKS i amerykańskie wytyczne ASH 2026. Wynik czyta się z morfologią i CRP, a przy wysokim wyniku także z wysyceniem transferyny; żelaza nie bierze się na ślepo. Kluczowe wnioski Po pięćdziesiątce nie ma jednej normy ferrytyny; w diagnostyce wynik poniżej 30 µg/l potwierdza niedobór (NICE C",
+      "alt": "Lutowy poranek w domowej kuchni: mężczyzna w granatowym polarze i okularach nalewa wodę do szklanki, z zamyśloną twarzą. Na blacie leży pudełko z lewotyroksyną, a pudełko z żelazem zostaje w uchylonej szafce.",
+      "caption": "Żelazo wchodzi w interakcje z wieloma lekami, w tym z lewotyroksyną. Rano zostaje tylko to, co ustalił lekarz, a suplement czeka w szafce, bo nie przyjmuje się ich w tym samym momencie.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/ferrytyna-norma-po-50-kuchnia-odstep-lekow-v2.avif",
+          "sha256": "a87692a466a2ef764d03f8262e6f2fb4bd69078239300a8f646b3049c6dd1816",
+          "bytes": 46208,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/ferrytyna-norma-po-50-kuchnia-odstep-lekow-v2.webp",
+          "sha256": "d1231f924dca55310465efded763e5da35b6d37f20da700bf37a79241e55b047",
+          "bytes": 47364,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/ferrytyna-norma-po-50-kuchnia-odstep-lekow-v2.jpg",
+          "sha256": "b08de937a624de67c76e5ba717e3231a8e4a3c62dbabde85d594ab3b1bcd6e48",
+          "bytes": 139134,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "44f62ac48a624e7369d7d840ca2141fbf1509e1da2b2d911f0fcbcd1b379c4dc"
+    },
+    {
+      "placement": "content:12:kiedy-myslec-o-hemochromatozie",
+      "role": "content",
+      "heading": "Kiedy myśleć o hemochromatozie?",
+      "context": "Ferrytyna norma po 50 nie jest jedną liczbą, którą laboratorium dopisuje do wieku. Wynik mówi o zapasach żelaza, ale rośnie też w zapaleniu, przy chorobie wątroby i w zespole metabolicznym. Ten artykuł pokazuje, jak czytać niski i wysoki wynik, czym ferrytyna różni się od żelaza w surowicy i kiedy nie brać suplementu na ślepo. Szybka odpowiedź U osób po pięćdziesiątce nie ma jednej osobnej normy ferrytyny. W diagnostyce stężenie poniżej 30 µg/l potwierdza niedobór żelaza — ten próg niezależnie podają NICE CKS i amerykańskie wytyczne ASH 2026. Wynik czyta się z morfologią i CRP, a przy wysokim wyniku także z wysyceniem transferyny; żelaza nie bierze się na ślepo. Kluczowe wnioski Po pięćdziesiątce nie ma jednej normy ferrytyny; w diagnostyce wynik poniżej 30 µg/l potwierdza niedobór (NICE C",
+      "alt": "Majowy poranek po deszczu na szlaku w Beskidach: rodzeństwo po pięćdziesiątce idzie w kurtkach trekkingowych, pomarańczowej i seledynowej. On mówi, ona słucha z ciepłym uśmiechem; z kieszeni jego kurtki wystaje notes ze szkicem drzewa rodziny.",
+      "caption": "O hemochromatozie warto pomyśleć, gdy rodzic albo rodzeństwo ma hemochromatozę albo gdy wysoka ferrytyna idzie w parze z wysokim wysyceniem transferyny. To temat do lekarza i do badań, a nie do samodzielnej diagnozy na podstawie jednego wyniku.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/ferrytyna-norma-po-50-rodzenstwo-szlak-gorski-v2.avif",
+          "sha256": "21c6c35a771c92b8e2d5b790379646a67accdc6181b9bf46228194f2c6d280c8",
+          "bytes": 125728,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/ferrytyna-norma-po-50-rodzenstwo-szlak-gorski-v2.webp",
+          "sha256": "dd394bd3b6b0bf7554a60c9d42e71b0ed5ad23b9bfed6b5b26da1d05268bd69b",
+          "bytes": 160404,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/ferrytyna-norma-po-50-rodzenstwo-szlak-gorski-v2.jpg",
+          "sha256": "f53b410225a6dbe40892ea96347fdf9fb53a37f17884dd848306556639ecc523",
+          "bytes": 268902,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "d05bcf99cf2220450820cad8b80d02a4b89c532aa847f7752881d7a4dfcfbd2a"
+    },
+    {
+      "placement": "content:13:jakie-pytania-zabrac-do-lekarza-z-wydrukiem-wyni",
+      "role": "content",
+      "heading": "Jakie pytania zabrać do lekarza z wydrukiem wyniku?",
+      "context": "Ferrytyna norma po 50 nie jest jedną liczbą, którą laboratorium dopisuje do wieku. Wynik mówi o zapasach żelaza, ale rośnie też w zapaleniu, przy chorobie wątroby i w zespole metabolicznym. Ten artykuł pokazuje, jak czytać niski i wysoki wynik, czym ferrytyna różni się od żelaza w surowicy i kiedy nie brać suplementu na ślepo. Szybka odpowiedź U osób po pięćdziesiątce nie ma jednej osobnej normy ferrytyny. W diagnostyce stężenie poniżej 30 µg/l potwierdza niedobór żelaza — ten próg niezależnie podają NICE CKS i amerykańskie wytyczne ASH 2026. Wynik czyta się z morfologią i CRP, a przy wysokim wyniku także z wysyceniem transferyny; żelaza nie bierze się na ślepo. Kluczowe wnioski Po pięćdziesiątce nie ma jednej normy ferrytyny; w diagnostyce wynik poniżej 30 µg/l potwierdza niedobór (NICE C",
+      "alt": "Listopadowe złote popołudnie przed przychodnią POZ: kobieta w camelowym płaszczu i wełnianym berecie stoi sama przed zamkniętymi drzwiami i z skupieniem, z lekkim oczekiwaniem, czyta listę pytań z notesu. W drugiej dłoni trzyma teczkę.",
+      "caption": "Na wizytę warto zabrać wydruk i krótką listę pytań: o CRP, o dalsze badania i o to, czy w ogóle zaczynać żelazo. Gotowe pytania ułatwiają rozmowę lepiej niż sam niepokój z domu.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/ferrytyna-norma-po-50-pytania-do-lekarza-poz-v2.avif",
+          "sha256": "bd29042ee1f76802a6228980cb6d4a8fc2ba146ed479823368b31f3170982762",
+          "bytes": 104272,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/ferrytyna-norma-po-50-pytania-do-lekarza-poz-v2.webp",
+          "sha256": "42d71477ca5242da862d91ddb5775e82ecf1818f23c4cb013e820a0005534da3",
+          "bytes": 127486,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/ferrytyna-norma-po-50-pytania-do-lekarza-poz-v2.jpg",
+          "sha256": "5472a0dcc8ccfd8abea4e42574b3f1df319e01b2120f6cbc7856536952a3901f",
+          "bytes": 233710,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "a2f2938134b71397cf7ae23a72252d6d5f6606bf861ba0e9c193371163be5893"
+    }
+  ],
+  "pdf": {
+    "pages": 14,
+    "text_coverage": 1,
+    "rendered_pages": 14,
+    "page_reviews": [
+      {
+        "page": 1,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-01.png",
+        "sha256": "8f37c915d6158a16a4d5ef68ec8c44a781f3768a65a90d4fe71195722485e91a",
+        "bytes": 966062,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 63,
+          "y": 59,
+          "width": 1059,
+          "height": 1591
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 2,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-02.png",
+        "sha256": "bd0034d534b11acdcbf1e90880e7df24e3a4ef9e928734aa94f31d97cd732e1b",
+        "bytes": 639228,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 59,
+          "y": 53,
+          "width": 1066,
+          "height": 1597
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 3,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-03.png",
+        "sha256": "8e6b9fe80fe405ebd55bddb992b73c3c34f9137453db7d70004864dda3a0da58",
+        "bytes": 636281,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 57,
+          "width": 1078,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 4,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-04.png",
+        "sha256": "c81aefee9ab13f2dc923e5c3b98dc952e3a23146154788f7433c6018b289dc3a",
+        "bytes": 632936,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 57,
+          "width": 1064,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 5,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-05.png",
+        "sha256": "923a55b00f5254b11f08a209127f28f7352b7ca6fdcbdb81e9ff64eedf8ddc65",
+        "bytes": 935038,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 61,
+          "y": 57,
+          "width": 1064,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 6,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-06.png",
+        "sha256": "1a0df56804ecb4f29043946c0718e94003d1b0b3946f718d69e1400d810a8818",
+        "bytes": 639758,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 60,
+          "y": 57,
+          "width": 1062,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 7,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-07.png",
+        "sha256": "a535004e222c24a019903399da4d207581afa87fd159be5398eea93674219ad0",
+        "bytes": 537532,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 56,
+          "width": 1063,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 8,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-08.png",
+        "sha256": "ef352e2d812708da2dd10e930a4a76184d581547950915948a377cf344b6a29d",
+        "bytes": 1102864,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 60,
+          "y": 56,
+          "width": 1059,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 9,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-09.png",
+        "sha256": "a95465369988acb76e99201ec4b260b7864ea0ccb2bc89c86798a92727e872f3",
+        "bytes": 795834,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 59,
+          "y": 59,
+          "width": 1065,
+          "height": 1591
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 10,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-10.png",
+        "sha256": "a3c79d99bb58eb76349a94194eb7895a4d8d3b5494e8745aa4f3f6b91a95bfd6",
+        "bytes": 502579,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 57,
+          "width": 1063,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 11,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-11.png",
+        "sha256": "ea36450cf4df6a7c67f15a8b7d13869e8796d786300c49809b99df2f955ab690",
+        "bytes": 913319,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 59,
+          "y": 57,
+          "width": 1050,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 12,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-12.png",
+        "sha256": "d139f988cad1e76649ce164ccd2ad6f037a41c4d17f53f9aa3764b15d6789225",
+        "bytes": 658500,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 60,
+          "y": 57,
+          "width": 1066,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 13,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-13.png",
+        "sha256": "52ca222481fd3ceaea68279d9f34291f70a3215c2036a585cee8a2a0bf7ed532",
+        "bytes": 470847,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 50,
+          "y": 57,
+          "width": 1074,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 14,
+        "file": ".tmp/article-preview/ferrytyna-norma-po-50/pdf-pages/page-14.png",
+        "sha256": "f7ffbbe00452b2f09cfb0ceeb321aab235ce6aa860943d5041c0e07a7fd307cb",
+        "bytes": 463331,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 49,
+          "y": 57,
+          "width": 1079,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      }
+    ]
+  },
+  "visual_review": {
+    "status": "NOT_REQUIRED",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_method": null,
+    "views": {},
+    "images": [],
+    "pdf_pages": [],
+    "errors": []
+  },
+  "timing": {
+    "technical_ms": 16447,
+    "review_wait_ms": null
+  },
+  "errors": []
+}
