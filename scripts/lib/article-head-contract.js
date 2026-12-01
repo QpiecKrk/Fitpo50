@@ -182,6 +182,23 @@ function validateArticleHeadContract(raw, opts = {}) {
   if (!blogPostingNode) {
     errors.push('Brak schema BlogPosting.');
   } else {
+    errors.push(...validateBlogPostingAuthor(blogPostingNode.author));
+    const authorName = String(blogPostingNode.author?.name || '');
+    const metaAuthor = firstTagAttribute(raw, 'meta', 'name', 'author', 'content');
+    const articleAuthor = firstTagAttribute(raw, 'meta', 'property', 'article:author', 'content');
+    if (metaAuthor !== authorName || (articleAuthor && articleAuthor !== authorName)) {
+      errors.push('Meta author i article:author muszą być zgodne z BlogPosting.author.name.');
+    }
+    if (blogPostingNode.author?.['@type'] === 'Person' && authorName === 'Grzegorz Kupiec') {
+      if (blogPostingNode.author['@id'] !== 'https://fitpo50.pl/o-mnie.html#grzegorz-kupiec'
+        || blogPostingNode.author.url !== 'https://fitpo50.pl/o-mnie.html') {
+        errors.push('Autor Grzegorz Kupiec musi wskazywać właściwe @id i URL strony autora.');
+      }
+      const byline = String(raw).match(/<div\b[^>]*class="article-byline"[^>]*>([\s\S]*?)<\/div>/i)?.[1] || '';
+      if (!/<a\b[^>]*href=["']\/o-mnie\.html["'][^>]*>\s*Grzegorz Kupiec\s*<\/a>/i.test(byline)) {
+        errors.push('Podpis Grzegorz Kupiec musi linkować do /o-mnie.html.');
+      }
+    }
     const datePublished = String(blogPostingNode.datePublished || '').trim();
     const dateModified = String(blogPostingNode.dateModified || '').trim();
     if (!datePublished || !POLICY.PATTERNS.ISO_DATE_TZ.test(datePublished)) {

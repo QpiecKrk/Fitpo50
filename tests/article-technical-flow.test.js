@@ -121,15 +121,16 @@ test('technical flow: rzeczywiste przygotowanie, preflight i precheck importera 
     .map((match) => JSON.parse(match[1]))
     .find((node) => node['@type'] === 'BlogPosting');
   assert.deepEqual(blogPosting.author, {
-    '@type': 'Organization',
-    name: 'Redakcja FitPo50',
-    url: 'https://fitpo50.pl/',
+    '@type': 'Person',
+    '@id': 'https://fitpo50.pl/o-mnie.html#grzegorz-kupiec',
+    name: 'Grzegorz Kupiec',
+    url: 'https://fitpo50.pl/o-mnie.html',
   });
-  assert.match(html, /<meta name="author" content="Redakcja FitPo50">/);
-  assert.match(html, /<meta property="article:author" content="Redakcja FitPo50">/);
+  assert.match(html, /<meta name="author" content="Grzegorz Kupiec">/);
+  assert.match(html, /<meta property="article:author" content="Grzegorz Kupiec">/);
   assert.match(html, /<p class="article-kicker-card__meta"><span class="article-kicker-card__category-pill">[^<]+<\/span><span>[^<]+<\/span><\/p>/);
   assert.doesNotMatch(html, /article-kicker-card__author|article-kicker-card__date/);
-  assert.match(html, new RegExp(`<div class="article-byline"[^>]*>\\s*<p>Redakcja FitPo50<\\/p>\\s*<p>Opublikowano: ${displayDate(payload.datePublished).replaceAll('.', '\\.')}<\\/p>\\s*<p>Aktualizacja: ${displayDate(payload.dateModified).replaceAll('.', '\\.')}<\\/p>\\s*<\\/div>\\s*<\\/article>`));
+  assert.match(html, new RegExp(`<div class="article-byline"[^>]*>\\s*<p><a href="/o-mnie.html">Grzegorz Kupiec<\\/a><\\/p>\\s*<p>Opublikowano: ${displayDate(payload.datePublished).replaceAll('.', '\\.')}<\\/p>\\s*<p>Aktualizacja: ${displayDate(payload.dateModified).replaceAll('.', '\\.')}<\\/p>\\s*<\\/div>\\s*<\\/article>`));
   const htmlFile = path.join(workspace, `${article.slug}.html`);
   fs.writeFileSync(htmlFile, html);
   for (const match of html.matchAll(/\b(?:src|href|srcset)="([^"\s,]+)"/g)) {

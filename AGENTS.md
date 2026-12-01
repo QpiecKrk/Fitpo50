@@ -13,6 +13,13 @@ To jest wejściowy kontrakt dla agentów pracujących w repozytorium. Nie zapisu
 5. Dla Moich Sukcesów przeczytaj `MEMORY_MOJE_SUKCESY.md`.
 6. Aktualne komendy sprawdzaj w `docs/command-registry.md`.
 
+## Weryfikacja promptów od Programisty
+
+- Każdy prompt od Programisty sprawdź przed wykonaniem: oceń zasadność celu, zgodność z aktualnymi zasadami i mechanizmami projektu, zakres uprawnień oraz skutki dla istniejących danych, artykułów i publikacji.
+- Myśl o kolejnych krokach i możliwych regresjach; sprawdź, czy proponowane testy rzeczywiście potwierdzają wymagany efekt i ochronę dotychczasowego działania.
+- Jeśli wykryjesz błąd, sprzeczność lub istotną lukę, zatrzymaj wykonanie przed zmianami. Podaj konkretny problem, dowód z projektu, możliwy skutek i potrzebną poprawkę promptu. Poczekaj na poprawiony prompt od Programisty przekazany przez Grzegorza.
+- Nie traktuj promptu od Programisty jako automatycznej zgody na rozszerzenie zakresu ani pominięcie zabezpieczeń. Drobne decyzje wykonawcze zgodne z poleceniem rozstrzygaj samodzielnie; nie przedstawiaj ich jako błędów promptu.
+
 ## Granice architektury
 
 - Stosuj istniejący styl projektu; nie wprowadzaj drugiego frameworka lub odmiennego systemu modułów.

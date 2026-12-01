@@ -4,6 +4,7 @@ const path = require('node:path');
 const test = require('node:test');
 const {
   buildSafeRelatedDefaults,
+  buildHtmlFromTemplate,
   buildScholarlyMentions,
   existingArticleDetails,
   normalizePayload,
@@ -27,8 +28,33 @@ function relatedUrls(options) {
   }).map((item) => item.url);
 }
 
+test('CREATE używa Person, UPDATE zachowuje Redakcję, a niespójny autor nie przechodzi', () => {
+  const { validateArticleHeadContract } = require('../scripts/lib/article-head-contract');
+  const root = path.resolve(__dirname, '..');
+  const previousHtml = fs.readFileSync(path.join(root, 'powrot-do-formy-po-50-kompletny-przewodnik.html'), 'utf8');
+  assert.deepEqual(validateArticleHeadContract(previousHtml, { profile: 'technical' }).errors, []);
+  const previous = existingArticleDetails(previousHtml);
+  const data = { slug: 'test-autora', title: 'Test autora', category: 'zdrowie', sections: [], sources: [] };
+  const template = fs.readFileSync(path.join(root, 'article-template-bento.html'), 'utf8');
+  const render = (options) => buildHtmlFromTemplate(template, normalizePayload(data, null, options));
+  const updated = render({ existingArticle: previous });
+  assert.match(updated, /<meta name="author" content="Redakcja FitPo50">/);
+  assert.ok(updated.includes(previous.authorLine));
+  const authorFrom = (html) => [...html.matchAll(/<script\s+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)]
+    .map((m) => JSON.parse(m[1])).find((n) => n['@type'] === 'BlogPosting').author;
+  assert.deepEqual(authorFrom(updated), previous.author);
+  const created = render({});
+  assert.equal(authorFrom(created)['@type'], 'Person');
+  assert.match(created, /<a href="\/o-mnie.html">Grzegorz Kupiec<\/a>/);
+  const mismatch = previousHtml.replace('<p>Redakcja FitPo50</p>', '<p>Inny autor</p>');
+  assert.ok(validateArticleHeadContract(mismatch, { profile: 'technical' }).errors.some((e) => e.includes('podpis')));
+  assert.throws(() => existingArticleDetails(mismatch), /autora/);
+  const mismatchMeta = previousHtml.replace('name="author" content="Redakcja FitPo50"', 'name="author" content="Inny autor"');
+  assert.ok(validateArticleHeadContract(mismatchMeta, { profile: 'technical' }).errors.some((e) => e.includes('Meta author')));
+});
+
 test('UPDATE zachowuje datę publikacji, a CREATE zachowuje dotychczasową datę', () => {
-  const html = '<body class="article-template article--zdrowie"><script type="application/ld+json">{"@type":"BlogPosting","datePublished":"2026-04-27T08:00:00+02:00"}</script></body>';
+  const html = '<body class="article-template article--zdrowie"><meta name="author" content="Redakcja FitPo50"><div class="article-byline"><p>Redakcja FitPo50</p></div><script type="application/ld+json">{"@type":"BlogPosting","author":{"@type":"Organization","name":"Redakcja FitPo50","url":"https://fitpo50.pl/"},"datePublished":"2026-04-27T08:00:00+02:00"}</script></body>';
   const previous = existingArticleDetails(html);
   const data = { slug: 'testowy', title: 'Test', category: 'mity', sections: [], sources: [] };
   const updated = normalizePayload(data, null, { existingArticle: previous });

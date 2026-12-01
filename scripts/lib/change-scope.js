@@ -14,6 +14,7 @@ const ADMIN_TESTS = new Set([
 ]);
 // Jawna mapa mechanizmów i ich regresji. Nie wnioskujemy z prefiksu article-*.
 const MODULES = [
+  { files: ['o-mnie.html', '_site/o-mnie.html'], scope: 'articles', tests: ['tests/about-page.test.js'] },
   { files: ['.github/workflows/cwv-nightly.yml'], tests: ['tests/workflow-reliability.test.js'] },
   { files: ['scripts/lib/change-scope.js', 'scripts/run-all-prepush.js'], tests: ['tests/prepush-concurrency.test.js', 'tests/prepush-release-guardrails.test.js', 'tests/release-scope.test.js', 'tests/validation-reuse.test.js'] },
   { files: ['scripts/run-article-guard-diff.js', 'scripts/schema-validator.js', 'scripts/date-modified-guard.js', 'scripts/immutable-asset-guard.js'], tests: ['tests/release-scope.test.js'] },

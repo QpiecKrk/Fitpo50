@@ -34,16 +34,18 @@ const { slugify } = require('./lib/slugify');
 const { normalizeInternalHref } = require('./lib/article-normalization');
 const { normalizeSectionRole, validateSectionSchema } = require('./lib/article-section-contract');
 const { warsawIso } = require('./lib/time');
+const { firstTagAttribute, validateBlogPostingAuthor } = require('./lib/article-head-contract');
 
 const ROOT = process.cwd();
 const TEMPLATE_PATH = path.join(ROOT, 'article-template-bento.html');
 const SITEMAP_PATH = path.join(ROOT, 'sitemap.xml');
 const SITEMAP_LOCK_DIR = path.join(ROOT, '.tmp', 'sitemap.lock');
 const LLMS_PATH = path.join(ROOT, 'llms.txt');
-const DEFAULT_AUTHOR_ORG = {
-  '@type': 'Organization',
-  name: 'Redakcja FitPo50',
-  url: 'https://fitpo50.pl/',
+const DEFAULT_AUTHOR = {
+  '@type': 'Person',
+  '@id': 'https://fitpo50.pl/o-mnie.html#grzegorz-kupiec',
+  name: 'Grzegorz Kupiec',
+  url: 'https://fitpo50.pl/o-mnie.html',
 };
 const DEFAULT_PUBLISHER_ORG = {
   '@type': 'Organization',
@@ -1440,7 +1442,7 @@ function upsertBlogPostingSchema(html, opts) {
 
       node.wordCount = opts.wordCount;
       node.timeRequired = opts.timeRequired;
-      node.author = opts.author || DEFAULT_AUTHOR_ORG;
+      node.author = opts.author || DEFAULT_AUTHOR;
       node.publisher = opts.publisher || DEFAULT_PUBLISHER_ORG;
       const cssSelector = buildSpeakableSelectors(opts.hasKeyTakeaways);
       node.speakable = {
@@ -1714,7 +1716,16 @@ function existingArticleDetails(html) {
   if (!category || found.length !== 1 || !POLICY.PATTERNS.ISO_DATE_TZ.test(String(found[0].datePublished || ''))) {
     throw new Error('Nie można jednoznacznie odczytać pierwotnej daty publikacji i kategorii aktualizowanego artykułu.');
   }
-  return { category, datePublished: found[0].datePublished };
+  const author = found[0].author;
+  const authorLine = String(html).match(/<div\b[^>]*class=["'][^"']*\barticle-byline\b[^"']*["'][^>]*>\s*(<p\b[^>]*>[\s\S]*?<\/p>)/i)?.[1];
+  const metaAuthor = firstTagAttribute(html, 'meta', 'name', 'author', 'content');
+  const articleAuthor = firstTagAttribute(html, 'meta', 'property', 'article:author', 'content');
+  if (validateBlogPostingAuthor(author).length || !authorLine
+    || stripTags(authorLine).trim() !== author.name || metaAuthor !== author.name
+    || (articleAuthor && articleAuthor !== author.name)) {
+    throw new Error('Nie można zachować niespójnego lub brakującego autora aktualizowanego artykułu.');
+  }
+  return { category, datePublished: found[0].datePublished, author, authorLine };
 }
 
 function upsertPoradyListing(html, ctx) {
@@ -2248,6 +2259,8 @@ function normalizePayload(data, cliCategory, options = {}) {
     slug,
     title,
     seoTitleBase,
+    author: options.existingArticle?.author || DEFAULT_AUTHOR,
+    authorLine: options.existingArticle?.authorLine || '<p><a href="/o-mnie.html">Grzegorz Kupiec</a></p>',
     category,
     leadRaw,
     quickAnswer,
@@ -2275,6 +2288,7 @@ function normalizePayload(data, cliCategory, options = {}) {
 }
 
 function buildHtmlFromTemplate(template, payload) {
+  const author = payload.author || DEFAULT_AUTHOR;
   const replacements = {
     SLUG: payload.slug,
     TITLE: payload.title,
@@ -2284,9 +2298,9 @@ function buildHtmlFromTemplate(template, payload) {
     DATE_MODIFIED: payload.dateModified,
     DATE_PUBLISHED_DISPLAY: formatDateForDisplay(payload.datePublished),
     DATE_MODIFIED_DISPLAY: formatDateForDisplay(payload.dateModified),
-    AUTHOR_TYPE: DEFAULT_AUTHOR_ORG['@type'],
-    AUTHOR_NAME: DEFAULT_AUTHOR_ORG.name,
-    AUTHOR_URL: DEFAULT_AUTHOR_ORG.url,
+    AUTHOR_TYPE: author['@type'],
+    AUTHOR_NAME: author.name,
+    AUTHOR_URL: author.url,
     READING_TIME: payload.readingTime,
     TIME_REQUIRED_ISO: payload.timeRequiredIso,
     CATEGORY_LABEL: payload.category.label,
@@ -2332,6 +2346,8 @@ function buildHtmlFromTemplate(template, payload) {
   };
 
   let html = replaceAllPlaceholders(template, replacements);
+  html = html.replace(/(<div\b[^>]*class="article-byline"[^>]*>\s*)<p>[\s\S]*?<\/p>/i,
+    (_match, start) => start + (payload.authorLine || '<p><a href="/o-mnie.html">Grzegorz Kupiec</a></p>'));
 
   const leadReplacement = `<p class="drop-cap">${payload.leadRaw}</p>`;
   html = html.replace(/<p class="drop-cap">[\s\S]*?<\/p>/i, leadReplacement);
@@ -2351,7 +2367,7 @@ function buildHtmlFromTemplate(template, payload) {
   html = upsertBlogPostingSchema(html, {
     wordCount: payload.wordCount,
     timeRequired: payload.timeRequiredIso,
-    author: DEFAULT_AUTHOR_ORG,
+    author,
     publisher: DEFAULT_PUBLISHER_ORG,
     about: payload.about,
     mentions: payload.mentions,
