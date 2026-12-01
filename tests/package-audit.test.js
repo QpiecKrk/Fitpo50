@@ -23,6 +23,50 @@ const FIXTURE = path.join(ROOT, 'tests', 'fixtures', 'package-audit', 'multi-err
 const VALID_PACKAGE_DIR = path.join(ROOT, 'tests', 'fixtures', 'package-audit', 'valid-package');
 const VALID_PACKAGE = path.join(VALID_PACKAGE_DIR, 'package-audit-valid.fitpo50.json');
 
+test('published_asset: stare nazwy, brak kopii, hashe wszystkich wariantów i brak pliku blokuje', () => withTechnicalPackage(({ root, assetsDir, file, args, article }) => {
+  const { prepareArticleMedia, validateManifestStructure } = require('../scripts/lib/article-media');
+  const { buildHtmlFromTemplate, normalizePayload } = require('../scripts/import-article');
+  const { mediaPaths } = require('../scripts/lib/article-staging');
+  fs.mkdirSync(path.join(root, 'assets'));
+  const prompt = article.image_prompts_v4[0];
+  const originalBase = prompt.filename_base;
+  const base = 'legacy-hero';
+  for (const extension of ['jpg', 'webp', 'avif']) {
+    fs.renameSync(path.join(assetsDir, `${originalBase}.${extension}`), path.join(root, 'assets', `${base}.${extension}`));
+  }
+  prompt.published_asset = `assets/${base}.jpg`;
+  fs.writeFileSync(file, JSON.stringify(article));
+  const audit = () => auditPackage(args, { root });
+  const pass = audit();
+  assert.equal(pass.exit_code, 0, JSON.stringify(pass.by_owner));
+  const prepared = prepareArticleMedia(article, { assetsDir, root, profile: 'technical', operation: 'CREATE', mutate: true, ensureVariants: true });
+  assert.equal(prepared.ok, true, prepared.errors.join('\n'));
+  assert.ok(!prepared.created.some((name) => name.startsWith(base)));
+  assert.equal(article.hero_image, base);
+  assert.deepEqual(validateManifestStructure(article, { root, profile: 'technical', operation: 'CREATE' }).errors, []);
+  const html = buildHtmlFromTemplate(fs.readFileSync(path.join(ROOT, 'article-template-bento.html'), 'utf8'), normalizePayload(article, null, { profile: 'technical' }));
+  assert.ok(html.includes(`./assets/${base}.jpg`));
+  assert.ok(!html.includes(`./assets/${originalBase}.jpg`));
+  assert.ok(!mediaPaths(article).some((name) => name.includes(base)));
+  assert.ok(!fs.readdirSync(assetsDir).some((name) => name.startsWith(base) || name.startsWith(originalBase)));
+  const fingerprint = computePreparedPackageFingerprint(file, article, root).fingerprint;
+  assert.ok(computePreparedPackageFingerprint(file, article, root).entries.every((entry) => entry.relative_path === path.basename(entry.relative_path)), 'Zależności published_asset nie trafiają do listy kopiowania ani cleanupu.');
+  const identity = packageIdentity(file, assetsDir, article, { root }).hash;
+  const variant = path.join(root, 'assets', `${base}.webp`);
+  const original = fs.readFileSync(variant);
+  fs.appendFileSync(variant, 'changed');
+  assert.notEqual(packageIdentity(file, assetsDir, article, { root }).hash, identity);
+  assert.notEqual(computePreparedPackageFingerprint(file, article, root).fingerprint, fingerprint);
+  assert.ok(validateManifestStructure(article, { root, profile: 'technical', operation: 'CREATE' }).errors.some((error) => error.includes('unieważniona')));
+  const refreshed = audit();
+  assert.notEqual(refreshed.package_sha256, pass.package_sha256);
+  assert.notEqual(refreshed.reused, true);
+  fs.writeFileSync(variant, original);
+  fs.unlinkSync(variant);
+  assert.equal(audit().exit_code, 20);
+  assert.throws(() => require('../scripts/lib/package-identity').publishedAssetFiles({ published_asset: 'assets/../private.jpg' }, root), /published_asset/);
+}));
+
 function withTechnicalPackage(callback) {
   const root = createManagedTempDir({ prefix: 'fitpo50-technical-audit-test-', type: 'article-package-audit-test', projectRoot: ROOT });
   const assetsDir = path.join(root, 'package');

@@ -4,6 +4,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { publishedAssetFiles } = require('./lib/package-identity');
 
 function parseArgs(argv) {
   const out = {};
@@ -77,7 +78,10 @@ function inspectArticlePackage(article, assetsDir) {
     const base = text(prompt?.filename_base);
     const sourceFile = text(prompt?.source_file);
     const label = base || `image_prompts_v4[${index}]`;
-    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*-v[1-9]\d*$/.test(base)) {
+    let published;
+    try { published = publishedAssetFiles(prompt); }
+    catch (error) { issues.ILLUSTRATOR_FIX_REQUIRED.push(error.message); return; }
+    if (!(published ? /^[a-z0-9]+(?:-[a-z0-9]+)*$/ : /^[a-z0-9]+(?:-[a-z0-9]+)*-v[1-9]\d*$/).test(base)) {
       issues.WRITER_FIX_REQUIRED.push(`${label}: filename_base musi być kebab-case i kończyć się -vN.`);
     }
     if (seenBases.has(base)) issues.WRITER_FIX_REQUIRED.push(`${label}: powtórzony filename_base.`);
@@ -93,7 +97,7 @@ function inspectArticlePackage(article, assetsDir) {
     if (!base) return;
     for (const extension of ['jpg', 'webp', 'avif']) {
       const fileName = `${base}.${extension}`;
-      if (!fs.existsSync(path.join(assetsDir, fileName))) {
+      if (!fs.existsSync(published ? published.files[extension] : path.join(assetsDir, fileName))) {
         issues.ILLUSTRATOR_FIX_REQUIRED.push(`${label}: brak ${fileName} w katalogu paczki.`);
       }
     }

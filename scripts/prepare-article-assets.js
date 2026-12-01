@@ -43,6 +43,10 @@ function main() {
   }
 
   for (const entry of result.manifest.entries) {
+    if (entry.published_asset !== undefined) {
+      console.log(`[REUSED] ${entry.placement}: ${entry.published_asset}; bez kopiowania.`);
+      continue;
+    }
     for (const variant of Object.values(entry.variants)) {
       const source = path.join(assetsDir, variant.file);
       copyExact(source, path.join(ROOT, 'assets', variant.file));

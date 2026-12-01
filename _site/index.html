@@ -1292,16 +1292,16 @@
 
       <section id="najnowszy-artykul" class="card sand latest-article" data-title="najnowszy artykul">
         <picture aria-hidden="true">
-          <source id="latestArticleImageAvifSource" srcset="./assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.avif" type="image/avif">
-          <source srcset="./assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.webp" type="image/webp">
-          <img class="latest-article__bg" id="latestArticleImage" src="./assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.webp" alt="" width="1200" height="654" loading="lazy" decoding="async" aria-hidden="true">
+          <source id="latestArticleImageAvifSource" srcset="./assets/komory-hero-2026.avif" type="image/avif">
+          <source srcset="./assets/komory-hero-2026.webp" type="image/webp">
+          <img class="latest-article__bg" id="latestArticleImage" src="./assets/komory-hero-2026.webp" alt="" width="1200" height="654" loading="lazy" decoding="async" aria-hidden="true">
         </picture>
         <div class="card-body">
           <div class="latest-article__wrap">
             <span class="latest-article__eyebrow">Nowy artykuł</span>
-            <h4 class="latest-article__title" id="latestArticleTitle">Ferrytyna norma po 50: niski, wysoki wynik, kiedy nie brać żelaza</h4>
-            <p class="latest-article__excerpt" id="latestArticleExcerpt">Po 50 ferrytyna bywa częściej wysoka niż niska. Zobacz, jak czytać niski i wysoki wynik, czym różni się od żelaza i kiedy nie brać suplementu na ślepo.</p>
-            <a class="latest-article__cta" id="latestArticleLink" href="ferrytyna-norma-po-50.html">Przeczytaj pełny przewodnik →</a>
+            <h4 class="latest-article__title" id="latestArticleTitle">Komora hiperbaryczna po 50-tce: efekty, wskazania i ryzyko</h4>
+            <p class="latest-article__excerpt" id="latestArticleExcerpt">Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów.</p>
+            <a class="latest-article__cta" id="latestArticleLink" href="kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html">Przeczytaj pełny przewodnik →</a>
           </div>
         </div>
       </section>
@@ -1644,10 +1644,10 @@
 
     async function loadLatestArticle() {
       const fallback = {
-        title: 'Ferrytyna norma po 50: niski, wysoki wynik, kiedy nie brać żelaza',
-        excerpt: 'Po 50 ferrytyna bywa częściej wysoka niż niska. Zobacz, jak czytać niski i wysoki wynik, czym różni się od żelaza i kiedy nie brać suplementu na ślepo.',
-        image: './assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.webp',
-        url: 'ferrytyna-norma-po-50.html'
+        title: 'Komora hiperbaryczna po 50-tce: efekty, wskazania i ryzyko',
+        excerpt: 'Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów.',
+        image: './assets/komory-hero-2026.webp',
+        url: 'kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html'
       };
       latestArticleTitle.textContent = fallback.title;
       latestArticleExcerpt.textContent = fallback.excerpt;
@@ -1678,6 +1678,13 @@
       const fallback = [
         {
           category: 'Zdrowie',
+          title: 'Komora hiperbaryczna po 50-tce: efekty, wskazania i ryzyko',
+          excerpt: 'Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów.',
+          image: './assets/komory-hero-2026.webp',
+          url: 'kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html'
+        },
+        {
+          category: 'Zdrowie',
           title: 'Ferrytyna norma po 50: niski, wysoki wynik, kiedy nie brać żelaza',
           excerpt: 'Po 50 ferrytyna bywa częściej wysoka niż niska. Zobacz, jak czytać niski i wysoki wynik, czym różni się od żelaza i kiedy nie brać suplementu na ślepo.',
           image: './assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.webp',
@@ -1689,13 +1696,6 @@
           excerpt: 'Powrót do formy po 50: kto zaczyna sam, a kto z lekarzem, 6 prostych ćwiczeń, pierwszy tydzień dzień po dniu, marsz, równowaga, sen i plan na 6 tygodni.',
           image: './assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp',
           url: 'powrot-do-formy-po-50-kompletny-przewodnik.html'
-        },
-        {
-          category: 'Ruch',
-          title: 'Jak zacząć na siłowni po 50-tce? Bezpieczny plan na 4 tygodnie',
-          excerpt: 'Pierwszy raz na siłowni po 50? Plan 4 tygodni: co zabrać, rozgrzewka, maszyny, lekki ciężar i kiedy przerwać. Co zrobić jutro na pierwszym treningu.',
-          image: './assets/jak-zaczac-na-silowni-po-50-hero-technika-i-plan-v1.webp',
-          url: 'jak-zaczac-na-silowni-po-50.html'
         }
       ];
       readingRoomGrid.innerHTML = fallback.map(createReadingCard).join('');

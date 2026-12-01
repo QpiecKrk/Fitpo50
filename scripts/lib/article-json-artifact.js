@@ -74,6 +74,7 @@ function sha256File(file) {
 function packageMediaNames(json) {
   const names = new Set();
   for (const entry of Array.isArray(json?.media_manifest?.entries) ? json.media_manifest.entries : []) {
+    if (entry.published_asset !== undefined) continue;
     if (entry?.source_file) names.add(String(entry.source_file));
     Object.values(entry?.variants || {}).forEach((variant) => {
       if (variant?.file) names.add(String(variant.file));
@@ -82,10 +83,19 @@ function packageMediaNames(json) {
   return [...names].sort((a, b) => a.localeCompare(b, 'pl'));
 }
 
-function computePreparedPackageFingerprint(inputPath, jsonValue = null) {
+function computePreparedPackageFingerprint(inputPath, jsonValue = null, root = process.cwd()) {
   const file = path.resolve(inputPath);
   const json = jsonValue || JSON.parse(fs.readFileSync(file, 'utf8'));
   const entries = [{ relative_path: path.basename(file), sha256: sha256File(file) }];
+  const publishedEntries = [];
+  const { publishedAssetFiles } = require('./package-identity');
+  for (const entry of json?.media_manifest?.entries || []) {
+    const published = publishedAssetFiles(entry, root);
+    if (!published) continue;
+    for (const [extension, publishedFile] of Object.entries(published.files)) {
+      publishedEntries.push({ relative_path: `@published/assets/${published.base}.${extension}`, sha256: sha256File(publishedFile) });
+    }
+  }
   for (const name of packageMediaNames(json)) {
     if (!name || name !== path.basename(name)) throw new Error(`Niebezpieczna nazwa pliku w media_manifest: ${name}`);
     const mediaPath = path.join(path.dirname(file), name);
@@ -93,9 +103,9 @@ function computePreparedPackageFingerprint(inputPath, jsonValue = null) {
     entries.push({ relative_path: name, sha256: sha256File(mediaPath) });
   }
   const fingerprint = crypto.createHash('sha256')
-    .update(entries.map((entry) => `${entry.relative_path}\0${entry.sha256}`).join('\n'))
+    .update([...entries, ...publishedEntries].map((entry) => `${entry.relative_path}\0${entry.sha256}`).join('\n'))
     .digest('hex');
-  return { fingerprint, entries };
+  return { fingerprint, entries, published_entries: publishedEntries };
 }
 
 function safeSlug(value) {
@@ -151,7 +161,7 @@ function inspectPreparedArtifact(inputPath, repoRoot = process.cwd()) {
       errors.push('Raport przygotowania wskazuje inny plik wynikowy.');
     }
     try {
-      const packageState = computePreparedPackageFingerprint(file, json);
+      const packageState = computePreparedPackageFingerprint(file, json, repoRoot);
       if (!report.package_sha256) errors.push('Raport nie zawiera skrótu całej paczki CONTENT_READY; przygotuj JSON ponownie.');
       else if (report.package_sha256 !== packageState.fingerprint) errors.push('SHA-256 całej paczki nie zgadza się z raportem; JSON albo obraz został zmieniony po akceptacji.');
     } catch (error) {

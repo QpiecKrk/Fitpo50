@@ -192,6 +192,7 @@ function createStagingWorkspace(sourceRoot, slug) {
 function mediaPaths(article) {
   const paths = [];
   for (const entry of article?.media_manifest?.entries || []) {
+    if (entry.published_asset !== undefined) continue;
     for (const variant of Object.values(entry.variants || {})) {
       if (!variant?.file || variant.file !== path.basename(variant.file)) continue;
       paths.push(path.join('assets', variant.file), path.join('_site', 'assets', variant.file));

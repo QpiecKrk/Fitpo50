@@ -4,6 +4,7 @@ const path = require('path');
 const { spawnSync } = require('child_process');
 const { CONTRACT } = require('./article-visual-review');
 const { articleOperationInHead } = require('./article-publication-state');
+const { publishedAssetFiles } = require('./package-identity');
 
 const SOURCE_EXTENSIONS = ['png', 'jpg', 'jpeg', 'webp', 'avif'];
 const REQUIRED_VARIANTS = [...CONTRACT.required_variants];
@@ -400,6 +401,15 @@ function validateManifestStructure(article, options = {}) {
   });
   if (!/^\d{4}-\d{2}-\d{2}T/.test(String(manifest.generated_at || ''))) errors.push('media_manifest: brak poprawnego generated_at.');
   entries.forEach((entry) => {
+    if (entry?.published_asset !== undefined) {
+      try {
+        const published = publishedAssetFiles(entry, options.root || process.cwd());
+        if (entry.filename_base !== published.base) errors.push('published_asset: manifest ma inną nazwę niż opublikowany plik.');
+        for (const [extension, file] of Object.entries(published.files)) {
+          if (sha256(file) !== entry.variants?.[extension]?.sha256) errors.push(`published_asset: zmieniony wariant ${published.base}.${extension}; walidacja unieważniona.`);
+        }
+      } catch (error) { errors.push(error.message); }
+    }
     for (const field of technical ? ['filename_base', 'source_file', 'alt', 'caption'] : ['filename_base', 'topic', 'technique', 'composition', 'purpose', 'source_file', 'alt', 'caption']) {
       if (!String(entry?.[field] || '').trim()) errors.push(`media_manifest ${entry?.placement || 'UNKNOWN'}: brak ${field}.`);
     }
@@ -490,16 +500,20 @@ function prepareArticleMedia(article, options = {}) {
   for (const placement of expected) {
     const prompt = byPlacement.get(placement);
     if (!prompt) continue;
-    const base = String(prompt.filename_base || '').trim();
+    let published;
+    try { published = publishedAssetFiles(prompt, options.root || process.cwd()); }
+    catch (error) { errors.push(error.message); continue; }
+    const base = published?.base || String(prompt.filename_base || '').trim();
+    const imageDirectory = published ? path.dirname(published.files.jpg) : assetsDir;
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(base)) {
       errors.push(`${placement}: filename_base musi być dokładną nazwą kebab-case bez rozszerzenia.`);
       continue;
     }
     if (!technical) validateDescriptiveFields(prompt, placementContext(article, placement), placement, errors, articleSourceUrls, { deferVisualReview: requiresVariantReview });
-    const sourceName = selectSourceFile(prompt, assetsDir, errors);
+    const sourceName = published ? `${base}.jpg` : selectSourceFile(prompt, assetsDir, errors);
     if (!sourceName) continue;
-    if (mutate) prompt.source_file = sourceName;
-    const sourcePath = path.join(assetsDir, sourceName);
+    if (mutate && !published) prompt.source_file = sourceName;
+    const sourcePath = path.join(imageDirectory, sourceName);
     let source;
     try {
       source = imageInspector(sourcePath);
@@ -516,6 +530,7 @@ function prepareArticleMedia(article, options = {}) {
     const entry = {
       placement,
       filename_base: base,
+      ...(published ? { published_asset: published.published_asset } : {}),
       topic: String(prompt.topic || '').trim(),
       technique: String(prompt.technique || '').trim(),
       composition: String(prompt.composition || '').trim(),
@@ -536,9 +551,9 @@ function prepareArticleMedia(article, options = {}) {
     validateDimensions(entry, placement, entry.aspect_ratio_declared, errors, warnings);
     for (const extension of REQUIRED_VARIANTS) {
       const variantFile = `${base}.${extension}`;
-      const variantPath = path.join(assetsDir, variantFile);
+      const variantPath = path.join(imageDirectory, variantFile);
       try {
-        if (ensureVariants) {
+        if (ensureVariants && !published) {
           if (createVariant(sourcePath, variantPath, extension)) created.push(variantFile);
         }
         if (!fs.existsSync(variantPath)) {

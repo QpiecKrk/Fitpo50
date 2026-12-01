@@ -1,13 +1,79 @@
 <!DOCTYPE html>
-<html lang="pl"><head><script type="application/ld+json">{
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover">
+<!-- Google tag (gtag.js) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+  // Delay analytics load to keep critical rendering path clean on mobile.
+  window.addEventListener("load", () => {
+    const loadAnalytics = () => {
+      const script = document.createElement("script");
+      script.async = true;
+      script.src = "https://www.googletagmanager.com/gtag/js?id=G-S21SKTVM7K";
+      script.onload = () => {
+        gtag("config", "G-S21SKTVM7K");
+        gtag("config", "AW-18108612630");
+      };
+      document.head.appendChild(script);
+    };
+
+    if ("requestIdleCallback" in window) {
+      window.requestIdleCallback(loadAnalytics, { timeout: 3500 });
+    } else {
+      window.setTimeout(loadAnalytics, 2000);
+    }
+  }, { once: true });
+</script>
+<script>
+  (function () {
+    try {
+      var isPhone = (window.matchMedia && (window.matchMedia('(max-width: 820px)').matches || window.matchMedia('(hover: none) and (pointer: coarse)').matches));
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var h = new Date().getHours();
+      var isNight = (h >= 19 || h < 7);
+      if (isPhone && (prefersDark || isNight)) document.documentElement.classList.add('night-shell');
+    } catch (_) {}
+  })();
+</script>
+<title>Komora hiperbaryczna: efekty, wskazania i ryzyko | FitPo50</title>
+<meta name="description" content="Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów.">
+<meta name="robots" content="index,follow">
+<meta name="author" content="Redakcja FitPo50">
+<meta property="og:title" content="Komora hiperbaryczna: efekty, wskazania i ryzyko">
+<meta property="og:description" content="Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://fitpo50.pl/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html">
+<meta property="og:image" content="https://fitpo50.pl/assets/komory-hero-2026.jpg">
+<meta property="og:locale" content="pl_PL">
+<meta property="article:published_time" content="2026-04-27T08:00:00+02:00">
+<meta property="article:modified_time" content="2026-12-01T09:30:00+01:00">
+<meta property="article:author" content="Redakcja FitPo50">
+<meta property="article:section" content="Zdrowie">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Komora hiperbaryczna: efekty, wskazania i ryzyko">
+<meta name="twitter:description" content="Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów.">
+<meta name="twitter:image" content="https://fitpo50.pl/assets/komory-hero-2026.jpg">
+<link rel="canonical" href="https://fitpo50.pl/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html">
+
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Komora hiperbaryczna po 50-tce: efekty, wskazania i ryzyko",
   "description": "Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów.",
+  "inLanguage": "pl-PL",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fitpo50.pl/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html"
+  },
   "url": "https://fitpo50.pl/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html",
   "image": "https://fitpo50.pl/assets/komory-hero-2026.jpg",
   "datePublished": "2026-04-27T08:00:00+02:00",
-  "dateModified": "2026-10-17T12:40:35+02:00",
+  "dateModified": "2026-12-01T09:30:00+01:00",
   "author": {
     "@type": "Organization",
     "name": "Redakcja FitPo50",
@@ -22,44 +88,103 @@
       "url": "https://fitpo50.pl/assets/logo.jpg"
     }
   },
-  "timeRequired": "PT12M",
-  "wordCount": 964,
+  "timeRequired": "PT21M",
+  "wordCount": 1906,
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": [
       ".article-header__title",
       "#quick-answer",
       "#quick-answer p",
-      ".article-content p",
+      ".drop-cap",
       ".key-takeaways h2",
       ".key-takeaways li"
     ]
   },
-  "about": {
-    "@type": "Thing",
-    "name": "Kriokomora czy komora hiperbaryczna po 50-tce: fakty i ryzyko"
-  },
-  "faq_research": [
+  "mentions": [
     {
-      "question": "Czy krioterapia całościowa ma potwierdzoną skuteczność przeciwbólową?",
-      "source_label": "Bleakley CM i wsp., Whole-body cryotherapy: empirical evidence, Open Access J Sports Med, 2014",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/24648780/"
+      "@type": "ScholarlyArticle",
+      "name": "Costello JT i wsp. Whole-body cryotherapy (extreme cold air exposure) for preventing and treating muscle soreness after exercise in adults. Cochrane Database Syst Rev. 2015; PMID 26383887.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26383887/",
+      "datePublished": "2015-09-18",
+      "author": {
+        "@type": "Organization",
+        "name": "Autorzy badania"
+      }
     },
     {
-      "question": "Kiedy komora hiperbaryczna jest wskazana medycznie?",
-      "source_label": "Undersea and Hyperbaric Medical Society, Indications for HBOT, 2024",
-      "source_url": "https://www.uhms.org/resources/hbo-indications.html"
+      "@type": "ScholarlyArticle",
+      "name": "Sadri RA, Cooper JS. Hyperbaric Complications. StatPearls. PMID 29083713. (NBK459191).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29083713/",
+      "datePublished": "2025",
+      "author": {
+        "@type": "Organization",
+        "name": "Autorzy badania"
+      }
     },
     {
-      "question": "Jakie są ryzyka terapii HBOT?",
-      "source_label": "Eubank S. et al., Adverse Events Associated with Hyperbaric Oxygen Therapy, StatPearls, 2024",
-      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK459191/"
+      "@type": "ScholarlyArticle",
+      "name": "Gawdi R, Yrastorza J, Cooper JS. Hyperbaric Oxygen Therapy Contraindications. StatPearls. PMID 32491593. (NBK557661).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32491593/",
+      "datePublished": "2025",
+      "author": {
+        "@type": "Organization",
+        "name": "Autorzy badania"
+      }
     },
     {
-      "question": "Co mówią wytyczne kliniczne o tlenoterapii hiperbarycznej?",
-      "source_label": "NHS, Hyperbaric Oxygen Treatment Clinical Guidelines, 2024",
-      "source_url": "https://www.nhs.uk/conditions/hyperbaric-oxygen-treatment/"
+      "@type": "ScholarlyArticle",
+      "name": "Baude J, Cooper JS. Hyperbaric Contraindicated Chemotherapeutic Agents. StatPearls. PMID 32809708. Data publikacji w PubMed: 14.08.2023.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32809708/",
+      "datePublished": "2023-08-14",
+      "author": {
+        "@type": "Organization",
+        "name": "Autorzy badania"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "name": "Mathieu D, Marroni A, Kot J. Tenth European Consensus Conference on Hyperbaric Medicine: recommendations for accepted and non-accepted clinical indications and practice of hyperbaric oxygen treatment. Diving Hyperb Med. 2017;47(1):24-32. PMID 28357821, PMC6147240.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6147240/",
+      "datePublished": "2017-03-31",
+      "author": {
+        "@type": "Organization",
+        "name": "Autorzy badania"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "name": "Kot J i wsp. A European code of good practice for hyperbaric oxygen therapy — Review 2022. Diving Hyperb Med. 2023;53(4 Suppl):1-17. PMID 38092370, PMC10911829. Publikacja 20.12.2023.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911829/",
+      "datePublished": "2023-12-20",
+      "author": {
+        "@type": "Organization",
+        "name": "Autorzy badania"
+      }
     }
+  ],
+  "citation": [
+    "https://pubmed.ncbi.nlm.nih.gov/26383887/",
+    "https://pubmed.ncbi.nlm.nih.gov/29083713/",
+    "https://pubmed.ncbi.nlm.nih.gov/32491593/",
+    "https://pubmed.ncbi.nlm.nih.gov/32809708/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6147240/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10911829/",
+    "https://pubmed.ncbi.nlm.nih.gov/30241130/",
+    "https://uhms.org/resources/featured-resources/hbo-indications.html",
+    "https://pubmed.ncbi.nlm.nih.gov/31084683/",
+    "https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2025.1567402/full",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10537204/",
+    "https://pubmed.ncbi.nlm.nih.gov/28616361/",
+    "https://pubmed.ncbi.nlm.nih.gov/31051054/",
+    "https://pubmed.ncbi.nlm.nih.gov/42826427/",
+    "https://www.fda.gov/medical-devices/letters-health-care-providers/follow-instructions-safe-use-hyperbaric-oxygen-therapy-devices-letter-health-care-providers",
+    "https://bip.aotm.gov.pl/taryfikacja-swiadczen/5897-062019-obwieszczenie-terapia-hiperbaryczna",
+    "https://www.gov.pl/web/spzoz-mswia-opole/przeciwwskazania2",
+    "https://doi.org/10.2478/phr-2024-0009",
+    "https://normobaria.org.pl/o-normobarii/",
+    "https://pubmed.ncbi.nlm.nih.gov/23045915/",
+    "https://pubmed.ncbi.nlm.nih.gov/26152103/"
   ],
   "encoding": {
     "@type": "MediaObject",
@@ -68,15 +193,23 @@
     "contentUrl": "https://fitpo50.pl/assets/pdf/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.pdf",
     "encodingFormat": "application/pdf",
     "inLanguage": "pl-PL"
-  },
-  "citation": [
-    "https://www.fda.gov/consumers/consumer-updates/cold-facts-help-avoid-injury-water-circulating-hotcold-therapy-devices",
-    "https://pubmed.ncbi.nlm.nih.gov/26383887/",
-    "https://uhms.org/resources/featured-resources/hbo-indications.html",
-    "https://www.fda.gov/medical-devices/letters-health-care-providers/follow-instructions-safe-use-hyperbaric-oxygen-therapy-devices-letter-health-care-providers",
-    "https://www.ncbi.nlm.nih.gov/books/NBK459191/"
-  ]
-}</script><script type="application/ld+json">{
+  }
+}
+</script>
+
+<link href="https://api.fontshare.com/v2/css?f[]=zodiak@400,500,600,700&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300..700&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<link rel="preload" as="image" href="./assets/komory-hero-2026.webp" fetchpriority="high">
+<link rel="stylesheet" href="./base.css">
+<link rel="stylesheet" href="./style.css?v=1.5">
+<link rel="stylesheet" href="./article.css?v=1.5">
+<link rel="icon" href="./favicon.png" type="image/png"><link rel="apple-touch-icon" href="./favicon.png">
+<link rel="stylesheet" href="./assets/footer.css?v=2">
+<script type="application/ld+json" id="faqpage-schema-auto">
+{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
@@ -85,7 +218,7 @@
       "name": "Czy krioterapia pomaga na bóle kręgosłupa?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nie ma dobrych dowodów, że krioterapia całego ciała leczy przyczynę bólu kręgosłupa. Może zmienić odczuwanie bólu na krótko, ale nie zastępuje rozpoznania, ruchu ani leczenia dobranego do objawów."
+        "text": "Nie ma dobrych dowodów, że krioterapia całego ciała leczy ból kręgosłupa. Przy osłabieniu kończyny, drętwieniu albo zaburzeniach zwieraczy najpierw potrzebna jest diagnostyka, a nie komora."
       }
     },
     {
@@ -93,7 +226,7 @@
       "name": "Czy po sesji w komorze hiperbarycznej mogę prowadzić auto?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stosuj zalecenia ośrodka wynikające z Twojego wskazania i protokołu. Jeśli po sesji masz zawroty głowy, zaburzenia widzenia, ból ucha lub złe samopoczucie, nie prowadź i zgłoś objawy personelowi."
+        "text": "Po HBOT przez kilka tygodni serii wzrok może się pogorszyć. Przy niewyraźnym widzeniu nie prowadź samochodu. Okularów nie zmieniaj wcześniej niż około 8 tygodni po zakończeniu zabiegów. Jeśli po sesji masz zawroty głowy, ból ucha albo czujesz się źle, nie prowadź i powiedz o tym personelowi."
       }
     },
     {
@@ -101,7 +234,7 @@
       "name": "Czy kriokomora pomaga schudnąć?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nie ma wiarygodnych dowodów, że krioterapia całego ciała powoduje istotną i trwałą utratę tkanki tłuszczowej. Nie zastępuje bilansu energii, aktywności ani leczenia otyłości."
+        "text": "Nie ma dobrych dowodów, że sesje w kriokomorze powodują trwałą utratę tłuszczu albo leczą nadwagę. Krótka ekspozycja na zimno nie zastępuje diety i systematycznego ruchu."
       }
     },
     {
@@ -109,13 +242,58 @@
       "name": "Czy komora hiperbaryczna jest bezpieczna dla serca?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "To zależy od stanu serca, płuc, leków, wskazania i protokołu. Niewydolność serca oraz inne choroby trzeba zgłosić lekarzowi kwalifikującemu; bezpieczeństwa nie da się ocenić na podstawie samego wieku."
+        "text": "HBOT wymaga indywidualnej kwalifikacji, zwłaszcza przy chorobach serca i naczyń. Samo hasło „bezpieczna dla serca” nie zastępuje oceny lekarskiej przed serią zabiegów."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy komora hiperbaryczna jest na NFZ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Medyczna tlenoterapia hiperbaryczna jest w Polsce świadczeniem gwarantowanym i bywa dostępna w ośrodkach z umową z NFZ, po skierowaniu oraz kwalifikacji w ośrodku. Komercyjny pakiet wellness tego nie zastępuje."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy komora normobaryczna a hiperbaryczna to to samo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nie. Komora normobaryczna, według promującego ją stowarzyszenia, działa przy ok. 1500 hPa i wzbogaconym powietrzu; medyczna HBOT wymaga niemal 100% tlenu przy co najmniej 2 ATA. Nie ma badań klinicznych, które przenosiłyby dowody z HBOT na komorę normobaryczną."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy kriokomora może zaszkodzić?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak, dlatego przed sesją potrzebny jest przesiew. Zimno obciąża serce i naczynia, a możliwe są też urazy zimnem. Przy ciśnieniu 160/100 mmHg albo wyższym, chorobach serca, ciąży i nietolerancji zimna zabieg może być niewskazany; decyzję podejmuje lekarz."
       }
     }
   ]
-}</script><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover"/><!-- Google tag (gtag.js) --><script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); // Delay analytics load to keep critical rendering path clean on mobile. window.addEventListener("load", () => { const loadAnalytics = () => { const script = document.createElement("script"); script.async = true; script.src = "https://www.googletagmanager.com/gtag/js?id=G-S21SKTVM7K"; script.onload = () => { gtag("config", "G-S21SKTVM7K"); gtag("config", "AW-18108612630"); }; document.head.appendChild(script); }; if ("requestIdleCallback" in window) { window.requestIdleCallback(loadAnalytics, { timeout: 3500 }); } else { window.setTimeout(loadAnalytics, 2000); } }, { once: true });
-</script><script> (function () { try { var isPhone = (window.matchMedia && (window.matchMedia('(max-width: 820px)').matches || window.matchMedia('(hover: none) and (pointer: coarse)').matches)); var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches; var h = new Date().getHours(); var isNight = (h >= 19 || h < 7); if (isPhone && (prefersDark || isNight)) document.documentElement.classList.add('night-shell'); } catch (_) {} })();
-</script><title>Komora hiperbaryczna: efekty, wskazania i ryzyko | FitPo50</title><meta name="description" content="Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów."/><meta name="robots" content="index,follow"/><meta name="author" content="Redakcja FitPo50"/><meta property="og:title" content="Komora hiperbaryczna: efekty, wskazania i ryzyko"/><meta property="og:description" content="Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów."/><meta property="og:type" content="article"/><meta property="og:url" content="https://fitpo50.pl/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html"/><meta property="og:image" content="https://fitpo50.pl/assets/komory-hero-2026.jpg"/><meta property="og:locale" content="pl_PL"/><meta property="article:published_time" content="2026-04-27T08:00:00+02:00"/><meta property="article:modified_time" content="2026-10-17T12:40:35+02:00"/><meta property="article:author" content="Redakcja FitPo50"/><meta property="article:section" content="Zdrowie"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Komora hiperbaryczna: efekty, wskazania i ryzyko"/><meta name="twitter:description" content="Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów."/><meta name="twitter:image" content="https://fitpo50.pl/assets/komory-hero-2026.jpg"/><link rel="canonical" href="https://fitpo50.pl/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html"/><link href="https://api.fontshare.com/v2/css?f[]=zodiak@400,500,600,700&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/><link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300.700&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'"/><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'"/><link rel="preload" as="image" href="./assets/komory-hero-2026.webp" fetchpriority="high"/><link rel="stylesheet" href="./base.css"/><link rel="stylesheet" href="./style.css?v=1.5"/><link rel="stylesheet" href="./article.css?v=1.5"/><link rel="icon" href="./favicon.png" type="image/png"/><link rel="apple-touch-icon" href="./favicon.png"/><link rel="stylesheet" href="./assets/footer.css?v=2"/><script type="application/ld+json">{
+}
+</script>
+
+<script type="application/ld+json" id="speakable-schema-auto">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".article-header__title",
+      "#quick-answer",
+      "#quick-answer p",
+      ".drop-cap",
+      ".key-takeaways h2",
+      ".key-takeaways li"
+    ]
+  }
+}
+</script>
+
+
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
@@ -134,48 +312,380 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Kriokomora i komora hiperbaryczna: efekty i zagrożenia?",
+      "name": "Komora hiperbaryczna: efekty, wskazania i ryzyko",
       "item": "https://fitpo50.pl/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html"
     }
   ]
-}</script></head><body class="article-template article--zdrowie"><div class="shell"><header class="topbar"><a href="index.html" class="brand" aria-label="FitPo50 — strona główna"><img class="brand__logo" src="./assets/logo-fitpo50.png" alt="Logo FitPo50" onerror="this.style.display='none'" width="256" height="249"/><span class="brand__text"><span class="brand__name">FitPo50</span><span class="brand__tagline">WRÓĆ DO FORMY<br/>PO 50-TCE</span></span></a><nav class="menu" aria-label="Menu główne"><a href="index.html">Home</a><a href="porady.html" class="is-active">Porady</a><a href="mity.html">Mity</a><a href="rusz-sie.html">Ruch</a><a href="jedzenie.html">Jedzenie</a><a href="zdrowie.html">Zdrowie</a><a href="ciekawe.html">Ciekawe</a><a href="o-mnie.html">O mnie</a></nav><label class="searchbar" aria-label="Szukaj artykułów"><span aria-hidden="true">🔎</span><input type="search" placeholder="Szukaj artykułów.."/></label></header><main class="article-page" id="main-article"><div class="container article-main-bento"><section class="article-intro-grid reveal" aria-label="Wstęp artykułu"><div class="article-kicker-card article-kicker-card--zdrowie"><p class="article-kicker-card__meta"><span class="article-kicker-card__category-pill">Zdrowie</span><span>12 min czytania</span></p><h1 class="article-header__title">Komora hiperbaryczna po 50-tce: efekty, wskazania i ryzyko</h1></div><div class="article-hero reveal"><picture>
-<source type="image/avif" srcset="./assets/komory-hero-2026.avif"/>
-<source type="image/webp" srcset="./assets/komory-hero-2026.webp"/>
-<img src="./assets/komory-hero-2026.jpg" alt="Kriokomora i medyczna komora hiperbaryczna pod nadzorem personelu" width="1672" height="941" loading="eager" decoding="async"/>
-</picture><div class="hero-motto"><em>"Technologia ma wspierać biologię, a nie ją zastępować. Biohacking po 50-tce wymaga przede wszystkim precyzji i wiedzy."</em></div></div></section><div class="article-primary-actions" aria-label="Akcje artykułu">
+}
+</script>
+
+</head>
+<body class="article-template article--zdrowie">
+<div class="shell">
+<header class="topbar">
+  <a href="index.html" class="brand" aria-label="FitPo50 — strona główna">
+    <img class="brand__logo" src="./assets/logo-fitpo50.png" alt="Logo FitPo50" onerror="this.style.display='none'">
+    <span class="brand__text">
+      <span class="brand__name">FitPo50</span>
+      <span class="brand__tagline">WRÓĆ DO FORMY<br>PO 50-TCE</span>
+    </span>
+  </a>
+  <nav class="menu" aria-label="Menu główne">
+      <a href="index.html">Home</a>
+      <a href="porady.html" class="is-active">Porady</a>
+      <a href="mity.html">Mity</a>
+      <a href="rusz-sie.html">Ruch</a>
+      <a href="jedzenie.html">Jedzenie</a>
+      <a href="zdrowie.html">Zdrowie</a>
+      <a href="ciekawe.html">Ciekawe</a>
+      <a href="o-mnie.html">O mnie</a>
+  </nav>
+  <label class="searchbar" aria-label="Szukaj artykułów">
+    <span aria-hidden="true">🔎</span>
+    <input type="search" placeholder="Szukaj artykułów...">
+  </label>
+</header>
+
+<main class="article-page" id="main-article">
+  <div class="container article-main-bento">
+    <section class="article-intro-grid reveal" aria-label="Wstęp artykułu">
+      <div class="article-kicker-card article-kicker-card--zdrowie">
+        <p class="article-kicker-card__meta"><span class="article-kicker-card__category-pill">Zdrowie</span><span>21 min czytania</span></p>
+        <h1 class="article-header__title">Komora hiperbaryczna po 50-tce: efekty, wskazania i ryzyko</h1>
+      </div>
+
+      <div class="article-hero reveal">
+      <picture>
+        <source srcset="./assets/komory-hero-2026.avif" type="image/avif">
+        <source srcset="./assets/komory-hero-2026.webp" type="image/webp">
+        <img src="./assets/komory-hero-2026.jpg" alt="Kriokomora i medyczna komora hiperbaryczna pod nadzorem personelu" loading="eager" width="1672" height="941">
+      </picture>
+      <div class="hero-motto"><p>Ta sama nazwa „komora” nie oznacza tej samej procedury ani tych samych dowodów.</p></div>
+      </div>
+    </section>
+
+    <div class="article-primary-actions" aria-label="Akcje artykułu">
       <!-- PDF_DOWNLOAD_BUTTON_START -->
-      <a class="pdf-hero-download" href="./assets/pdf/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.pdf" download aria-label="Pobierz artykuł w PDF (447 KB)">
+      <a class="pdf-hero-download" href="./assets/pdf/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.pdf" download aria-label="Pobierz artykuł w PDF (590 KB)">
         <span class="pdf-hero-download__eyebrow">Chcesz przeczytać na spokojnie? Pobierz PDF</span>
         <span class="pdf-hero-download__title">Pobierz artykuł (PDF)</span>
-        <span class="pdf-hero-download__meta">Rozmiar pliku: 447 KB</span>
+        <span class="pdf-hero-download__meta">Rozmiar pliku: 590 KB</span>
         <span class="pdf-hero-download__badge" aria-hidden="true">PDF</span>
       </a>
       <!-- PDF_DOWNLOAD_BUTTON_END -->
 
-<button class="pdf-hero-download pdf-hero-download--share" type="button" id="share-article-top" aria-label="Udostępnij artykuł"><span class="pdf-hero-download__eyebrow">Wyślij przyjacielowi albo opublikuj u siebie</span><span class="pdf-hero-download__title">Udostępnij artykuł</span><span class="pdf-hero-download__meta">Facebook, LinkedIn, WhatsApp, mail lub kopiowanie linku</span><span class="pdf-hero-download__badge pdf-hero-download__badge--share" aria-hidden="true">SHARE</span></button>
-</div><article class="article-content"><section class="quick-answer reveal" id="quick-answer" aria-label="Szybka odpowiedź"><h2>Szybka odpowiedź</h2><p>Jeśli rozważasz zabieg, pamiętaj: kriokomora i HBOT nie są zamiennikami. Dla krioterapii całego ciała dowody na regenerację po wysiłku pozostają niepewne. Medyczna tlenoterapia hiperbaryczna ma konkretne wskazania, ale nie jest zabiegiem odmładzającym. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację, możliwe szkody i sposób oceny wyniku.</p></section><section class="key-takeaways reveal" data-ai-summary="auto" aria-label="Kluczowe wnioski"><h2>Kluczowe wnioski</h2><p>Najpierw rozdziel wskazania medyczne HBOT od komercyjnych obietnic regeneracji i odmładzania.</p><ul><li>Krioterapia całego ciała wystawia organizm na zimne powietrze; HBOT łączy podwyższone ciśnienie z oddychaniem tlenem.</li><li>Cochrane uznał dowody na zapobieganie i leczenie bólu mięśni po wysiłku przez WBC za niewystarczające i bardzo niskiej jakości.</li><li>HBOT ma listę uznanych wskazań medycznych; „energia”, „anti-aging” i ogólna regeneracja nie są rozpoznaniami.</li><li>Ryzyka są różne: zimno może uszkadzać skórę i tkanki, a HBOT może powodować uraz ciśnieniowy i stwarza ryzyko pożaru.</li><li>Nazwa urządzenia nie wystarcza. Liczą się wskazanie, parametry, kwalifikacja, nadzór i procedury awaryjne.</li></ul></section><h2>Czym różni się kriokomora od HBOT?</h2><p class="drop-cap">Krioterapia całego ciała polega na krótkiej ekspozycji skóry i ciała na bardzo zimne, suche powietrze. W medycznej HBOT pacjent oddycha tlenem w komorze, w której ciśnienie przekracza atmosferyczne. Inny bodziec, inny sprzęt i inne wskazania oznaczają, że wyniku jednej procedury nie wolno przypisywać drugiej.</p><figure class="article-figure reveal"><picture>
-<source type="image/avif" srcset="./assets/komory-roznice.avif"/>
-<source type="image/webp" srcset="./assets/komory-roznice.webp"/>
-<img src="./assets/komory-roznice.jpg" alt="Lekarz porównuje modele kriokomory i twardej komory hiperbarycznej" width="1672" height="941" loading="lazy" decoding="async"/>
-</picture><figcaption>Modele pomagają zobaczyć podstawową różnicę: kriokomora wykorzystuje zimne powietrze, a HBOT tlen pod zwiększonym ciśnieniem.</figcaption></figure><p>Hasło „komora” nie mówi jeszcze, czy oferowana usługa odpowiada protokołowi badanemu w danym wskazaniu. Przed decyzją trzeba znać rodzaj urządzenia, ciśnienie, gaz oddechowy, czas sesji i kwalifikacje personelu. Wstępną rozmowę o stanie zdrowia pomaga przygotować <a href="badania-po-50.html">przewodnik badań po 50-tce</a>.</p><h2>Czy kriokomora rzeczywiście przyspiesza regenerację?</h2><p>Przegląd Cochrane dotyczący bólu mięśni po wysiłku ocenił dostępne badania jako małe i obciążone ryzykiem błędu, a pewność dowodów jako bardzo niską. Nie wystarcza to do obietnicy szybszej regeneracji, leczenia przewlekłego bólu, poprawy snu, spalania tłuszczu ani „cofania wieku biologicznego”.</p><figure class="article-figure reveal"><picture>
-<source type="image/avif" srcset="./assets/kriokomora-nadzor.avif"/>
-<source type="image/webp" srcset="./assets/kriokomora-nadzor.webp"/>
-<img src="./assets/kriokomora-nadzor.jpg" alt="Dojrzały mężczyzna korzysta z kriokomory pod stałym nadzorem operatora" width="1672" height="941" loading="lazy" decoding="async"/>
-</picture><figcaption>Krótką ekspozycję na zimno należy traktować jako procedurę z ryzykiem, a nie jako potwierdzone leczenie wielu dolegliwości.</figcaption></figure><p>FDA podkreśla, że korzyści lecznicze krioterapii całego ciała pozostają niepotwierdzone, a zimno może powodować obrażenia. Subiektywne poczucie pobudzenia po sesji nie dowodzi trwałej poprawy zdrowia. Przy powrocie do wysiłku bardziej przewidywalną podstawą jest <a href="powrot-do-formy-po-50-kompletny-przewodnik.html">stopniowo dopasowany plan ruchu</a>.</p><aside class="highlight-box highlight-box--accent"><h3>Nie myl odczuć z wynikiem klinicznym</h3><p>Chwilowa zmiana samopoczucia może być realna, ale nie potwierdza leczenia choroby ani przyspieszenia regeneracji tkanek.</p></aside><h2>Kiedy HBOT jest leczeniem, a kiedy ofertą wellness?</h2><p>HBOT jest procedurą medyczną, gdy służy leczeniu konkretnego rozpoznania według odpowiedniego protokołu. UHMS wymienia między innymi chorobę dekompresyjną, zatrucie tlenkiem węgla, wybrane trudno gojące się rany, późne uszkodzenia popromienne i niektóre ciężkie zakażenia. Lista nie oznacza, że każdy przypadek kwalifikuje się automatycznie.</p><figure class="article-figure reveal"><picture>
-<source type="image/avif" srcset="./assets/komora-hiperbaryczna-sekcja3.avif"/>
-<source type="image/webp" srcset="./assets/komora-hiperbaryczna-sekcja3.webp"/>
-<img src="./assets/komora-hiperbaryczna-sekcja3.jpg" alt="Pacjent pozostaje pod obserwacją personelu podczas terapii w komorze hiperbarycznej" width="1080" height="589" loading="lazy" decoding="async"/>
-</picture><figcaption>W medycznej HBOT parametry sesji i liczba zabiegów wynikają z rozpoznania oraz protokołu, a nie z uniwersalnego pakietu wellness.</figcaption></figure><p>Ogólne hasła „dotlenienie”, „mgła mózgowa”, regeneracja po treningu czy odmładzanie nie zastępują wskazania. Także „miękka komora” przy niższym ciśnieniu nie może automatycznie przejąć dowodów z badań konkretnej medycznej HBOT. Jeśli problemem jest zmęczenie lub sen, najpierw trzeba szukać przyczyny; punktem wyjścia może być <a href="sen-po-50.html">poradnik o śnie po 50-tce</a>.</p><h2>Jak ocenić obietnice kliniki?</h2><p>Poproś o nazwę rozpoznania, dokładny protokół oraz badanie, które dotyczy podobnych pacjentów i tego samego wyniku. Następnie zapytaj, kto kwalifikuje, jak rejestrowane są działania niepożądane i po czym poznacie brak efektu. Odpowiedź „warto spróbować” nie uzasadnia z góry wielosesyjnego pakietu.</p><figure class="article-figure reveal"><picture>
-<source type="image/avif" srcset="./assets/kriokomora-dowody.avif"/>
-<source type="image/webp" srcset="./assets/kriokomora-dowody.webp"/>
-<img src="./assets/kriokomora-dowody.jpg" alt="Lekarka i fizjoterapeuta porównują wyniki kilku badań nad krioterapią" width="1672" height="941" loading="lazy" decoding="async"/>
-</picture><figcaption>Wiarygodna ocena sprawdza jakość badań, grupę pacjentów, protokół i mierzony wynik, zamiast opierać się na pojedynczej historii sukcesu.</figcaption></figure><div class="article-table-wrap"><table class="article-table"><caption>Pytania przed zakupem pakietu zabiegów</caption><thead><tr><th scope="col">Pytanie</th><th scope="col">Po co je zadać?</th></tr></thead><tbody>
-<tr><th scope="row">Jakie jest rozpoznanie?</th><td>Oddziela leczenie konkretnej choroby od ogólnej obietnicy wellness.</td></tr>
-<tr><th scope="row">Jaki dokładnie protokół?</th><td>Pozwala porównać urządzenie, ciśnienie, tlen, temperaturę i czas z badaniem.</td></tr>
-<tr><th scope="row">Jaki mierzalny wynik?</th><td>Chroni przed oceną opartą wyłącznie na chwilowym samopoczuciu.</td></tr>
-<tr><th scope="row">Co w razie powikłania?</th><td>Sprawdza nadzór, szkolenie personelu i procedury awaryjne.</td></tr>
-</tbody></table></div><h2>Kto powinien szczególnie uważać?</h2><p>W HBOT nieleczona odma opłucnowa jest klasycznym przeciwwskazaniem bezwzględnym. Problemy z uszami lub zatokami, choroby płuc, niewydolność serca, gorączka i część leków wymagają oceny zespołu prowadzącego. Przed kriokomorą szczególnej ostrożności wymagają zaburzenia czucia, krążenia oraz choroby wywoływane przez zimno.</p><figure class="article-figure reveal"><picture>
-<source type="image/avif" srcset="./assets/komory-kwalifikacja.avif"/>
-<source type="image/webp" srcset="./assets/komory-kwalifikacja.webp"/>
-<img src="./assets/komory-kwalifikacja.jpg" alt="Lekarka bada ucho dojrzałej pacjentki przed kwalifikacją do procedury ciśnieniowej" width="1672" height="941" loading="lazy" decoding="async"/>
-</picture><figcaption>Ocena uszu, chorób płuc i serca, ciśnienia oraz przyjmowanych leków pomaga dobrać procedurę lub z niej zrezygnować.</figcaption></figure><p>FDA w 2025 roku przypomniała placówkom HBOT o ryzyku pożaru, właściwym szkoleniu personelu, ciągłym nadzorze pacjenta i przestrzeganiu instrukcji urządzenia. W obu procedurach przerwij sesję i natychmiast zgłoś ból w klatce piersiowej, duszność, silne zawroty głowy, zaburzenia widzenia, narastający ból ucha albo niepokojące zmiany skóry. Przy bólu kręgosłupa z osłabieniem kończyny lub zaburzeniami zwieraczy potrzebna jest diagnostyka, nie komora; objawy omawia <a href="dyskopatia-po-50.html">artykuł o dyskopatii</a>.</p><blockquote class="article-quote"><p>Najważniejsze pytanie nie brzmi „która komora jest lepsza?”, lecz „jakie rozpoznanie i jaki dowód uzasadniają tę procedurę u mnie?”.</p></blockquote><section class="faq-list reveal" aria-label="Najczęściej zadawane pytania"><h2>Najczęściej zadawane pytania</h2><p>Odpowiedzi rozdzielają niepewne dane o krioterapii całego ciała od medycznych wskazań i ryzyk HBOT.</p><article class="faq-item" id="faq-1"><h3>Czy krioterapia pomaga na bóle kręgosłupa?</h3><p>Nie ma dobrych dowodów, że krioterapia całego ciała leczy przyczynę bólu kręgosłupa. Może zmienić odczuwanie bólu na krótko, ale nie zastępuje rozpoznania, ruchu ani leczenia dobranego do objawów.</p></article><article class="faq-item" id="faq-2"><h3>Czy po sesji w komorze hiperbarycznej mogę prowadzić auto?</h3><p>Stosuj zalecenia ośrodka wynikające z Twojego wskazania i protokołu. Jeśli po sesji masz zawroty głowy, zaburzenia widzenia, ból ucha lub złe samopoczucie, nie prowadź i zgłoś objawy personelowi.</p></article><article class="faq-item" id="faq-3"><h3>Czy kriokomora pomaga schudnąć?</h3><p>Nie ma wiarygodnych dowodów, że krioterapia całego ciała powoduje istotną i trwałą utratę tkanki tłuszczowej. Nie zastępuje bilansu energii, aktywności ani leczenia otyłości.</p></article><article class="faq-item" id="faq-4"><h3>Czy komora hiperbaryczna jest bezpieczna dla serca?</h3><p>To zależy od stanu serca, płuc, leków, wskazania i protokołu. Niewydolność serca oraz inne choroby trzeba zgłosić lekarzowi kwalifikującemu; bezpieczeństwa nie da się ocenić na podstawie samego wieku.</p></article></section><section class="share-article-section reveal" aria-labelledby="share-article-title"><h3 id="share-article-title">Udostępnij artykuł</h3><p class="share-article-section__lead">Wyślij ten materiał przyjacielowi albo opublikuj u siebie. Jednym kliknięciem podasz aktualny link i tytuł artykułu.</p><div class="share-article-section__actions" role="group" aria-label="Opcje udostępniania"><a class="share-pill share-pill--facebook" href="#" data-share-network="facebook" rel="noopener noreferrer" target="_blank">Facebook</a><a class="share-pill share-pill--linkedin" href="#" data-share-network="linkedin" rel="noopener noreferrer" target="_blank">LinkedIn</a><a class="share-pill share-pill--whatsapp" href="#" data-share-network="whatsapp" rel="noopener noreferrer" target="_blank">WhatsApp</a><a class="share-pill share-pill--mail" href="#" data-share-network="mail">Mail</a><button class="share-pill share-pill--copy" type="button" data-share-network="copy">Kopiuj link</button></div><p class="share-article-section__status" id="share-status" role="status" aria-live="polite"></p></section><h2 id="zrodla">Źródła</h2><p>Źródła obejmują regulatora wyrobów medycznych, przegląd Cochrane, towarzystwo medycyny hiperbarycznej i podręcznik kliniczny.</p><ol class="sources-list"><li><a href="https://www.fda.gov/consumers/consumer-updates/cold-facts-help-avoid-injury-water-circulating-hotcold-therapy-devices">FDA — ryzyko terapii zimnem i niepotwierdzone korzyści WBC</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/26383887/">Cochrane — WBC a ból mięśni po wysiłku</a></li><li><a href="https://uhms.org/resources/featured-resources/hbo-indications.html">UHMS — uznane wskazania do tlenoterapii hiperbarycznej</a></li><li><a href="https://www.fda.gov/medical-devices/letters-health-care-providers/follow-instructions-safe-use-hyperbaric-oxygen-therapy-devices-letter-health-care-providers">FDA 2025 — bezpieczne używanie urządzeń HBOT</a></li><li><a href="https://www.ncbi.nlm.nih.gov/books/NBK459191/">NCBI Bookshelf — działania niepożądane i przeciwwskazania HBOT</a></li></ol><div class="medical-disclaimer"><p><strong>Uwaga:</strong> Artykuł ma charakter informacyjny i edukacyjny. Nie zastępuje konsultacji lekarskiej, diagnozy ani leczenia.</p></div><div class="article-byline" aria-label="Informacje o artykule"><p>Redakcja FitPo50</p><p>Opublikowano: 27.04.2026</p><p>Aktualizacja: 17.10.2026</p></div></article></div></main><section class="reading-room porady-preview section-padding" id="porady-preview"><div class="reading-room__head reveal"><h3><span class="title-with-icon"><svg class="title-icon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H18v16H6.5A2.5 2.5 0 0 0 4 21Z"></path><path d="M7 7h8M7 11h8M7 15h5"></path></svg> Czytelnia </span></h3><p>Duża garść wiedzy podana prosto, konkretnie i po ludzku.</p></div><div class="articles-grid-preview"><a href="rentgen-tomografia-ct-rezonans-mri-roznice-badania.html" class="article-promo-card reveal"><div class="article-promo-card__media"><picture><source srcset="./assets/rtg-mri-ct-badania-obrazowe-porownanie-hero.avif" type="image/avif"/><source srcset="./assets/rtg-mri-ct-badania-obrazowe-porownanie-hero.webp" type="image/webp"/><img src="./assets/rtg-mri-ct-badania-obrazowe-porownanie-hero.jpg" alt="Rentgen, tomografia CT i rezonans MRI — czym się różnią?" class="article-promo-img article-promo-card__img" loading="lazy" width="1080" height="603"/></picture></div><div class="article-promo-card__content"><span class="article-promo-card__meta article-promo-card__meta--ciekawe">Ciekawe • 12 min</span><h4 class="article-promo-card__title">Rentgen, tomografia CT i rezonans MRI — czym się różnią?</h4><p class="article-promo-card__desc">RTG, CT i MRI to trzy różne badania obrazowe. Sprawdź różnice, dawki promieniowania i to, kiedy lekarz wybiera każde z nich po 50-tce.</p><span class="btn btn--outline article-promo-card__cta">Czytaj artykuł -></span></div></a><a href="trening-silowy-eliksir-mlodosci-po-50.html" class="article-promo-card reveal"><div class="article-promo-card__media"><picture><source srcset="./assets/trening-silowy-hormony-50-hero.avif" type="image/avif"/><source srcset="./assets/trening-silowy-hormony-50-hero.webp" type="image/webp"/><img src="./assets/trening-silowy-hormony-50-hero.jpg" alt="Trening siłowy jako eliksir młodości po 50-tce – praktyczny" class="article-promo-img article-promo-card__img" loading="lazy" width="1080" height="603"/></picture></div><div class="article-promo-card__content"><span class="article-promo-card__meta article-promo-card__meta--ruch">Ruch • 10 min</span><h4 class="article-promo-card__title">Trening siłowy jako eliksir młodości po 50-tce – praktyczny</h4><p class="article-promo-card__desc">Jak trening siłowy po 50-tce wspiera hormony, mięśnie i metabolizm. Konkretne wnioski z badań i bezpieczny plan startu krok po kroku.</p><span class="btn btn--outline article-promo-card__cta">Czytaj artykuł -></span></div></a><a href="peptydy-co-to-jest-rodzaje-bezpieczenstwo-po-50.html" class="article-promo-card reveal"><div class="article-promo-card__media"><picture><source srcset="./assets/peptydy-lancuch-aminokwasow-molekularny-hero.avif" type="image/avif"/><source srcset="./assets/peptydy-lancuch-aminokwasow-molekularny-hero.webp" type="image/webp"/><img src="./assets/peptydy-lancuch-aminokwasow-molekularny-hero.jpg" alt="Peptydy po 50-tce. Rewolucja w medycynie czy ryzykowna moda?" class="article-promo-img article-promo-card__img" loading="lazy" width="1080" height="603"/></picture></div><div class="article-promo-card__content"><span class="article-promo-card__meta article-promo-card__meta--zdrowie">Zdrowie • 11 min</span><h4 class="article-promo-card__title">Peptydy po 50-tce. Rewolucja w medycynie czy ryzykowna moda?</h4><p class="article-promo-card__desc">Peptydy po 50-tce: co działa, co jest bezpieczne i czego lepiej unikać. Krótki przewodnik oparty na badaniach.</p><span class="btn btn--outline article-promo-card__cta">Czytaj artykuł -></span></div></a></div></section></div><nav class="bottom-nav" aria-label="Nawigacja dolna"><a href="index.html" class="bottom-nav__item"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-8 9 8"></path><path d="M5 10v10h14V10"></path></svg><span>Dom</span></a><a href="porady.html" class="bottom-nav__item"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5V4.5A2.5 2.5 0 0 1 6.5 2z"></path></svg><span>Porady</span></a><a href="index.html#baza-wiedzy" class="bottom-nav__item"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.35-4.35"></path></svg><span>Baza wiedzy</span></a><a href="https://www.instagram.com/fitpo50" target="_blank" rel="noopener noreferrer" class="bottom-nav__item"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5h.01"></path></svg><span>Instagram</span></a></nav><footer class="site-footer-bento" aria-label="Stopka FitPo50"><div class="site-footer-bento__grid"><section class="site-footer-bento__card" aria-label="O serwisie FitPo50"><div class="site-footer-bento__brand"><img class="site-footer-bento__logo" src="./assets/logo-fitpo50.png" alt="Logo FitPo50" loading="lazy" width="112" height="112" onerror="this.src='./assets/logo.jpg'"/><div><h2 class="site-footer-bento__title">FitPo50.pl</h2><p class="site-footer-bento__lead">Praktyczny serwis o ruchu, jedzeniu i zdrowiu po 50-tce - prosto, konkretnie i bez marketingowej ściemy.</p></div></div></section><section class="site-footer-bento__card" aria-label="Linki serwisu"><h3 class="site-footer-bento__links-title">Nawigacja</h3><ul class="site-footer-bento__links"><li><a href="index.html">Home</a></li><li><a href="porady.html">Porady</a></li><li><a href="rusz-sie.html">Ruch</a></li><li><a href="jedzenie.html">Jedzenie</a></li><li><a href="zdrowie.html">Zdrowie</a></li><li><a href="ciekawe.html">Ciekawe</a></li><li><a href="o-mnie.html">O mnie</a></li></ul></section></div><div class="site-footer-bento__bottom"><p class="site-footer-bento__copy">© 2026 FitPo50 | <a href="polityka-prywatnosci.html">Polityka Prywatności i Cookies</a></p><p class="site-footer-bento__note">Ważna informacja: nie jestem lekarzem. Treści na stronie mają charakter edukacyjny i informacyjny, nie zastępują konsultacji medycznej ani indywidualnych zaleceń specjalisty.</p></div></footer><script src="./dist/cmp.js?v=1.1" defer=""></script><script src="./dist/app.js?v=1.2" defer=""></script></body></html>
+<button class="pdf-hero-download pdf-hero-download--share" type="button" id="share-article-top" aria-label="Udostępnij artykuł">
+        <span class="pdf-hero-download__eyebrow">Wyślij przyjacielowi albo opublikuj u siebie</span>
+        <span class="pdf-hero-download__title">Udostępnij artykuł</span>
+        <span class="pdf-hero-download__meta">Facebook, LinkedIn, WhatsApp, mail lub kopiowanie linku</span>
+        <span class="pdf-hero-download__badge pdf-hero-download__badge--share" aria-hidden="true">SHARE</span>
+      </button>
+    </div>
+
+    <article class="article-content">
+      <p class="drop-cap">Po pięćdziesiątce coraz częściej słyszysz o „komorze” na regenerację, ból albo „dotlenienie”. Pod tą samą nazwą kryją się jednak zupełnie inne procedury, inne ciśnienie i inny poziom dowodów. Zanim kupisz pakiet zabiegów, warto oddzielić medyczną tlenoterapię hiperbaryczną od kriokomory i od oferty wellness.</p>
+
+<section class="quick-answer reveal" id="quick-answer" aria-label="Szybka odpowiedź">
+  <h2>Szybka odpowiedź</h2>
+  <p>Jeśli rozważasz zabieg po pięćdziesiątce, najpierw rozdziel kriokomorę od medycznej tlenoterapii hiperbarycznej: to nie są zamienniki. Medyczna HBOT ma konkretne wskazania i znane skutki uboczne, a dowody na regenerację po kriokomorze pozostają niepewne. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację i to, kiedy przerwać sesję.</p>
+</section>
+
+<section class="key-takeaways reveal" data-ai-summary="auto" aria-label="Kluczowe wnioski">
+  <h2>Kluczowe wnioski</h2>
+  <ul><li>Kriokomora i medyczna HBOT to różne procedury; wyniku jednej nie przenosi się na drugą, a miękka, domowa ani normobaryczna komora nie jest medyczną tlenoterapią hiperbaryczną.</li>
+<li>HBOT ma listę wskazań towarzystw medycznych; hasła o energii i odmładzaniu nie są rozpoznaniami, a przed serią trzeba znać typowe skutki uboczne, zwłaszcza ze strony ucha i wzroku.</li>
+<li>Przed kriokomorą liczy się przesiew: niekontrolowane nadciśnienie, choroby serca, ciąża i nietolerancja zimna; panel ekspertów z 2025 r. wpisał wiek powyżej 80 lat jako ostrożność, nie jako przepis ani wynik badań.</li>
+<li>Nazwa urządzenia nie wystarcza: liczą się wskazanie, parametry, kwalifikacja, stały nadzór i moment, w którym należy przerwać sesję.</li></ul>
+</section>
+
+<h2>Czym różni się kriokomora od HBOT?</h2>
+
+<p>Krioterapia całego ciała polega na krótkiej ekspozycji skóry i ciała na bardzo zimne, suche powietrze. W medycznej HBOT pacjent oddycha tlenem w komorze, w której ciśnienie przekracza atmosferyczne. Inny bodziec, inny sprzęt i inne wskazania oznaczają, że wyniku jednej procedury nie wolno przypisywać drugiej.</p>
+
+<p>Hasło „komora” nie mówi jeszcze, czy oferowana usługa odpowiada protokołowi badanemu w danym wskazaniu. Przed decyzją trzeba znać rodzaj urządzenia, ciśnienie, gaz oddechowy, czas sesji i kwalifikacje personelu. Wstępną rozmowę o stanie zdrowia pomaga przygotować przewodnik badań po 50-tce.</p>
+
+<figure class="inline-figure"><picture><source srcset="./assets/komory-roznice.avif" type="image/avif"><source srcset="./assets/komory-roznice.webp" type="image/webp"><img src="./assets/komory-roznice.jpg" alt="Lekarz porównuje modele kriokomory i twardej komory hiperbarycznej" loading="lazy" width="1672" height="941"></picture><figcaption>Modele pomagają zobaczyć podstawową różnicę: kriokomora wykorzystuje zimne powietrze, a HBOT tlen pod zwiększonym ciśnieniem.</figcaption></figure>
+
+<h2>Czy kriokomora rzeczywiście przyspiesza regenerację?</h2>
+
+<p>Przegląd Cochrane dotyczący bólu mięśni po wysiłku ocenił dostępne badania jako małe i obciążone ryzykiem błędu, a pewność dowodów jako bardzo niską. Nie wystarcza to do obietnicy szybszej regeneracji, leczenia przewlekłego bólu, poprawy snu, spalania tłuszczu ani „cofania wieku biologicznego”.</p>
+
+<p>Krótką ekspozycję na zimno należy traktować jako procedurę z ryzykiem, a nie jako potwierdzone leczenie wielu dolegliwości. Korzyści lecznicze krioterapii całego ciała pozostają niepewne, a zimno może powodować obrażenia. Subiektywne poczucie pobudzenia po sesji nie dowodzi trwałej poprawy zdrowia. Przy powrocie do wysiłku bardziej przewidywalną podstawą jest stopniowo dopasowany plan ruchu.</p>
+
+<p><strong>Nie myl odczuć z wynikiem klinicznym.</strong> Chwilowa zmiana samopoczucia może być realna, ale nie potwierdza leczenia choroby ani przyspieszenia regeneracji tkanek.</p>
+
+<figure class="inline-figure"><picture><source srcset="./assets/kriokomora-nadzor.avif" type="image/avif"><source srcset="./assets/kriokomora-nadzor.webp" type="image/webp"><img src="./assets/kriokomora-nadzor.jpg" alt="Dojrzały mężczyzna korzysta z kriokomory pod stałym nadzorem operatora" loading="lazy" width="1672" height="941"></picture><figcaption>Krótką ekspozycję na zimno należy traktować jako procedurę z ryzykiem, a nie jako potwierdzone leczenie wielu dolegliwości.</figcaption></figure>
+
+<h2>Kiedy HBOT jest leczeniem, a kiedy ofertą wellness?</h2>
+
+<p>HBOT jest procedurą medyczną, gdy służy leczeniu konkretnego rozpoznania według odpowiedniego protokołu. Towarzystwa medyczne, w tym europejski ECHM i amerykańskie UHMS, uznają tlenoterapię hiperbaryczną w wybranych chorobach, między innymi w chorobie dekompresyjnej, zatruciu tlenkiem węgla, wybranych trudno gojących się ranach, późnych uszkodzeniach popromiennych, niektórych ciężkich zakażeniach oraz w nagłym niedosłuchu odbiorczym. Lista nie oznacza, że każdy przypadek kwalifikuje się automatycznie.</p>
+
+<p>W medycznej HBOT parametry sesji i liczba zabiegów wynikają z rozpoznania oraz protokołu, a nie z uniwersalnego pakietu wellness. Ogólne hasła „dotlenienie”, „mgła mózgowa”, regeneracja po treningu czy odmładzanie nie zastępują wskazania. <a href="szumy-uszne-po-50-przyczyny.html">Szumy uszne</a> to nie to samo co nagły niedosłuch odbiorczy: europejski konsensus ECHM nie zaleca HBOT właśnie w leczeniu szumów. Jeśli problemem jest zmęczenie lub sen, najpierw trzeba szukać przyczyny; punktem wyjścia może być poradnik o śnie po 50-tce.</p>
+
+<p>Medyczna tlenoterapia hiperbaryczna jest w Polsce świadczeniem gwarantowanym i bywa dostępna w ośrodkach z umową z NFZ, po skierowaniu oraz kwalifikacji w ośrodku; komercyjny pakiet wellness tego nie zastępuje.</p>
+
+<p>Także „miękka komora” przy niższym ciśnieniu nie może automatycznie przejąć dowodów z badań konkretnej medycznej HBOT. Różnicę parametrów i zastosowań opisuje kolejna część tekstu.</p>
+
+<figure class="inline-figure"><picture><source srcset="./assets/komora-hiperbaryczna-sekcja3.avif" type="image/avif"><source srcset="./assets/komora-hiperbaryczna-sekcja3.webp" type="image/webp"><img src="./assets/komora-hiperbaryczna-sekcja3.jpg" alt="Pacjent pozostaje pod obserwacją personelu podczas terapii w komorze hiperbarycznej" loading="lazy" width="1080" height="589"></picture><figcaption>W medycznej HBOT parametry sesji i liczba zabiegów wynikają z rozpoznania oraz protokołu, a nie z uniwersalnego pakietu wellness.</figcaption></figure>
+
+<h2>Czym różni się komora miękka, namiot i komora normobaryczna od medycznej HBOT?</h2>
+
+<p>Komora miękka, namiot hiperbaryczny i komora domowa to nie to samo co medyczna tlenoterapia hiperbaryczna w twardej komorze leczniczej. Według UHMS HBOT oznacza oddychanie niemal stuprocentowym tlenem w komorze przy ciśnieniu co najmniej 1,4 ATA, a wszystkie uznane wskazania tego towarzystwa wymagają minimum 2,0 ATA. Europejski kodeks ECHM opisuje HBOT jako ciśnienie parcjalne tlenu wyższe niż 1,5 ATA przez co najmniej 60 minut. Łagodna ekspozycja powietrzem poniżej tych progów nie spełnia definicji leczniczej HBOT.</p>
+
+<p>Niskociśnieniowe komory tkaninowe, pracujące poniżej 1,4 ATA, mają według UHMS dopuszczenie FDA wyłącznie na ostrą chorobę wysokościową i są projektowane do sprężania powietrzem; dodawanie tlenu z koncentratora jest niedozwolone i zwiększa ryzyko pożaru. UHMS nie popiera terapii hiperbarycznej w domu. Taka komora nie zastępuje leczenia uznanych wskazań medycznych.</p>
+
+<p>Komora normobaryczna to polska nazwa komory rekreacyjnej. Według promującego ją stowarzyszenia działa przy ok. 1500 hPa, czyli około półtora raza więcej niż ciśnienie atmosferyczne, z powietrzem wzbogaconym do 35–40% tlenu i z dodatkiem 1–3% dwutlenku węgla. To nie jest medyczna HBOT, która wymaga prawie 100% tlenu przy co najmniej 2 ATA. Nie ma badań klinicznych, które przenosiłyby na nią dowody z medycznej tlenoterapii hiperbarycznej.</p>
+
+<figure class="inline-figure"><picture><source srcset="./assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-miekka-a-twarda-komora-v1.avif" type="image/avif"><source srcset="./assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-miekka-a-twarda-komora-v1.webp" type="image/webp"><img src="./assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-miekka-a-twarda-komora-v1.jpg" alt="W ośrodku kobieta po pięćdziesiątce stoi obok otwartej twardej komory hiperbarycznej, a technik pokazuje manometr nad złożonym miękkim namiotem." loading="lazy" width="1080" height="608"></picture><figcaption>Sama nazwa „komora” nic nie przesądza: twarda komora lecznicza i miękki namiot różnią się ciśnieniem i gazem, dlatego dowodów z medycznej HBOT nie przenosi się automatycznie.</figcaption></figure>
+
+<h2 data-section-role="utility">Jak ocenić obietnice kliniki?</h2>
+
+<p>Poproś o nazwę rozpoznania, dokładny protokół oraz badanie, które dotyczy podobnych pacjentów i tego samego wyniku. Następnie zapytaj, kto kwalifikuje, jak rejestrowane są <a href="szczepionki-covid-skutki-uboczne-mity-i-fakty.html">działania niepożądane</a> i po czym poznacie brak efektu. Odpowiedź „warto spróbować” nie uzasadnia z góry wielosesyjnego pakietu.</p>
+
+<p><div class="article-table-wrap"><div class="article-table-wrap" role="region" aria-label="Pytania przed zakupem pakietu zabiegów" tabindex="0"><table class="article-table"><caption>Pytania przed zakupem pakietu zabiegów</caption><thead><tr><th scope="col">Pytanie</th><th scope="col">Po co je zadać?</th></tr></thead><tbody><tr><th scope="row">Jakie jest rozpoznanie?</th><td>Oddziela leczenie konkretnej choroby od ogólnej obietnicy wellness.</td></tr><tr><th scope="row">Jaki dokładnie protokół?</th><td>Pozwala porównać urządzenie, ciśnienie, tlen, temperaturę i czas z badaniem.</td></tr><tr><th scope="row">Jaki mierzalny wynik?</th><td>Chroni przed oceną opartą wyłącznie na chwilowym samopoczuciu.</td></tr><tr><th scope="row">Co w razie powikłania?</th><td>Sprawdza nadzór, szkolenie personelu i procedury awaryjne.</td></tr></tbody></table></div></div></p>
+
+<figure class="inline-figure"><picture><source srcset="./assets/kriokomora-dowody.avif" type="image/avif"><source srcset="./assets/kriokomora-dowody.webp" type="image/webp"><img src="./assets/kriokomora-dowody.jpg" alt="Lekarka i fizjoterapeuta porównują wyniki kilku badań nad krioterapią" loading="lazy" width="1672" height="941"></picture><figcaption>Wiarygodna ocena sprawdza jakość badań, grupę pacjentów, protokół i mierzony wynik, zamiast opierać się na pojedynczej historii sukcesu.</figcaption></figure>
+
+<h2>Jakie są przeciwwskazania i skutki uboczne komory hiperbarycznej?</h2>
+
+<p>W praktyce klinicznej nieleczona odma opłucnowa pozostaje klasycznym przeciwwskazaniem bezwzględnym, bo zmiana ciśnienia może doprowadzić do odmy prężnej; taką ocenę potwierdzają podręczniki kliniczne i ośrodki lecznicze. Europejski kodeks dobrej praktyki z 2022 r. podkreśla jednocześnie, że decyzję zawsze podejmuje się po indywidualnym bilansie korzyści i ryzyka, bo w sytuacji ratującej życie korzyść może przeważyć.</p>
+
+<p>Przeciwwskazaniami względnymi, które lekarz ocenia przy kwalifikacji, są między innymi ostre infekcje ucha, zatok i górnych dróg oddechowych, choroby płuc takie jak POChP, padaczka, gorączka, klaustrofobia oraz część leków, w tym doksorubicyna, bleomycyna, cisplatyna i disulfiram. Bleomycyny nie traktuje się już automatycznie jako zakazu: po ocenie płuc wielu pacjentów można leczyć. Rozrusznik albo defibrylator nie musi wykluczać HBOT; ośrodek sprawdza, czy dany model jest dopuszczony do pracy pod ciśnieniem. Jeśli niedawno miałeś operację oka z pęcherzykiem gazu, powiedz o tym lekarzowi przed kwalifikacją.</p>
+
+<p>Najczęstszym skutkiem ubocznym jest uraz ciśnieniowy ucha. W ośrodku w Weronie, w grupie 5962 pacjentów z lat 2003–2010, uraz ucha był w większości łagodny, a z tego powodu leczenie przerwało ok. 1,5% pacjentów. Większość przypadków dotyczyła kobiet po 50. roku życia, a ryzyko zwiększały stany zapalne nosa i zatok, zwłaszcza katar. Katar, przeziębienie i zatkane uszy trzeba zgłosić przed sesją. Drgawki z toksyczności tlenowej są rzadkie; zwykle mijają po przejściu na powietrze i nie oznaczają padaczki.</p>
+
+<p>Przejściowa krótkowzroczność jest częsta i zwykle mija po zakończeniu serii. W przeglądzie z 2026 r. zmiana o co najmniej 0,5 dioptrii pojawiała się już u 53% osób po 20 sesjach w komorze wieloosobowej z maską; przy dłuższych seriach i innych typach komór bywała częstsza. Przez kilka tygodni serii wzrok może się pogorszyć. Okularów nie zmieniaj wcześniej niż około 8 tygodni po zakończeniu zabiegów, a przy niewyraźnym widzeniu nie prowadź samochodu.</p>
+
+<p>U osób z cukrzycą, zwłaszcza typu 1, podczas HBOT może spaść poziom cukru. Przed sesją zjedz posiłek i zmierz glukozę; ośrodki ustalają własne minimalne progi. Leków i dawek nie zmieniaj samodzielnie. FDA w 2025 r. przypomniała placówkom o ryzyku pożaru, szkoleniu personelu, ciągłym nadzorze pacjenta i przestrzeganiu instrukcji urządzenia.</p>
+
+<p>Przerwij sesję i natychmiast zgłoś personelowi ból w klatce piersiowej, duszność, silne zawroty głowy, zaburzenia widzenia, narastający ból ucha, objawy niedocukrzenia albo niepokojące zmiany skóry. Przy dekompresji nie wstrzymuj oddechu. Przy bólu kręgosłupa z osłabieniem kończyny lub zaburzeniami zwieraczy potrzebna jest diagnostyka, nie komora; te objawy omawia artykuł o dyskopatii.</p>
+
+<figure class="inline-figure"><picture><source srcset="./assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-kwalifikacja-hbot-v1.avif" type="image/avif"><source srcset="./assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-kwalifikacja-hbot-v1.webp" type="image/webp"><img src="./assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-kwalifikacja-hbot-v1.jpg" alt="W gabinecie ośrodka lekarka rozmawia z kobietą po pięćdziesiątce przed sesją HBOT; na biurku leżą złożone okulary, w ręku lekarki jest otoskop." loading="lazy" width="1080" height="608"></picture><figcaption>Przed komorą hiperbaryczną liczy się kwalifikacja: uszy, leki i choroby współistniejące trzeba zgłosić lekarzowi, a przy niewyraźnym widzeniu po serii nie prowadzi się samochodu.</figcaption></figure>
+
+<figure class="inline-figure"><picture><source srcset="./assets/komory-kwalifikacja.avif" type="image/avif"><source srcset="./assets/komory-kwalifikacja.webp" type="image/webp"><img src="./assets/komory-kwalifikacja.jpg" alt="Lekarka bada ucho dojrzałej pacjentki przed kwalifikacją do procedury ciśnieniowej" loading="lazy" width="1672" height="941"></picture><figcaption>Ocena uszu, chorób płuc i serca, ciśnienia oraz przyjmowanych leków pomaga dobrać procedurę lub z niej zrezygnować.</figcaption></figure>
+
+<h2>Jakie są przeciwwskazania i skutki uboczne kriokomory?</h2>
+
+<p>Przed wejściem do kriokomory potrzebny jest przesiew, bo zimno obciąża serce, naczynia i skórę. Panel ekspertów z 2025 r. wśród przeciwwskazań czasowych wymienia między innymi ostre infekcje, ciśnienie 160/100 mmHg albo wyższe, gorączkę, ciążę, klaustrofobię, nietolerancję zimna i nadmierną potliwość skóry. Do przeciwwskazań trwałych zalicza niekontrolowane nadciśnienie, chorobę niedokrwienną serca, niewyrównaną niewydolność serca, rozrusznik i defibrylator oraz istotną chorobę tętnic obwodowych. Przy objawie Raynauda albo gdy palce bieleją na zimnie, powiedz o tym lekarzowi przed zabiegiem, nawet jeśli sam panel nie utrzymał nazwy „Raynaud” na finalnej liście.</p>
+
+<p>Ten sam panel wpisał wiek powyżej 80 lat jako przeciwwskazanie trwałe, ponieważ z wiekiem słabnie odczuwanie zimna. To ostrożność panelu ekspertów z 2025 r., a nie przepis ani wniosek z badań klinicznych; decyzję i tak podejmuje lekarz po badaniu.</p>
+
+<p>Opisane w piśmiennictwie działania niepożądane bywają zwykle łagodne i przemijające, na przykład ból głowy, zawroty, dreszcze, pokrzywka albo krótki wzrost ciśnienia. Możliwe są też urazy zimnem, w tym odmrożenia. Poważniejsze zdarzenia są rzadkie i częściej pojawiają się przy obciążeniach zdrowotnych albo gdy parametry wykraczają poza zalecenia. Kriokomora z zimnym powietrzem to nie to samo co kabina „do szyi” z oparami azotu; w miejscu zabiegu ma być stała obserwacja, a do komory nie wchodzi się ze spoconą ani mokrą skórą. Pokrewne ostrożności przy zimnie omawia też tekst o morsowaniu po 50-tce.</p>
+
+<p>Najważniejsze pytanie nie brzmi „która komora jest lepsza?”, lecz „jakie rozpoznanie i jaki dowód uzasadniają tę procedurę u mnie?”.</p>
+
+<figure class="inline-figure"><picture><source srcset="./assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-cisnienie-w-cieple-v1.avif" type="image/avif"><source srcset="./assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-cisnienie-w-cieple-v1.webp" type="image/webp"><img src="./assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-cisnienie-w-cieple-v1.jpg" alt="W ośrodku, przed wejściem do kriokomory, personel mierzy ciśnienie dojrzałemu mężczyźnie i zostaje przy nim" loading="lazy" width="1080" height="608"></picture><figcaption>Zimno obciąża serce i naczynia, dlatego przed kriokomorą personel sprawdza ciśnienie i nie zostawia pacjenta bez nadzoru.</figcaption></figure>
+
+<section class="faq-list reveal" aria-label="Najczęściej zadawane pytania">
+
+  <h2>Najczęściej zadawane pytania</h2>
+
+<article class="faq-item" id="faq-1">
+  <h3>Czy krioterapia pomaga na bóle kręgosłupa?</h3>
+  <p>Nie ma dobrych dowodów, że krioterapia całego ciała leczy ból kręgosłupa. Przy osłabieniu kończyny, drętwieniu albo zaburzeniach zwieraczy najpierw potrzebna jest diagnostyka, a nie komora.</p>
+</article>
+
+<article class="faq-item" id="faq-2">
+  <h3>Czy po sesji w komorze hiperbarycznej mogę prowadzić auto?</h3>
+  <p>Po HBOT przez kilka tygodni serii wzrok może się pogorszyć. Przy niewyraźnym widzeniu nie prowadź samochodu. Okularów nie zmieniaj wcześniej niż około 8 tygodni po zakończeniu zabiegów. Jeśli po sesji masz zawroty głowy, ból ucha albo czujesz się źle, nie prowadź i powiedz o tym personelowi.</p>
+</article>
+
+<article class="faq-item" id="faq-3">
+  <h3>Czy kriokomora pomaga schudnąć?</h3>
+  <p>Nie ma dobrych dowodów, że sesje w kriokomorze powodują trwałą utratę tłuszczu albo leczą nadwagę. Krótka ekspozycja na zimno nie zastępuje diety i systematycznego ruchu.</p>
+</article>
+
+<article class="faq-item" id="faq-4">
+  <h3>Czy komora hiperbaryczna jest bezpieczna dla serca?</h3>
+  <p>HBOT wymaga indywidualnej kwalifikacji, zwłaszcza przy chorobach serca i naczyń. Samo hasło „bezpieczna dla serca” nie zastępuje oceny lekarskiej przed serią zabiegów.</p>
+</article>
+
+<article class="faq-item" id="faq-5">
+  <h3>Czy komora hiperbaryczna jest na NFZ?</h3>
+  <p>Medyczna tlenoterapia hiperbaryczna jest w Polsce świadczeniem gwarantowanym i bywa dostępna w ośrodkach z umową z NFZ, po skierowaniu oraz kwalifikacji w ośrodku. Komercyjny pakiet wellness tego nie zastępuje.</p>
+</article>
+
+<article class="faq-item" id="faq-6">
+  <h3>Czy komora normobaryczna a hiperbaryczna to to samo?</h3>
+  <p>Nie. Komora normobaryczna, według promującego ją stowarzyszenia, działa przy ok. 1500 hPa i wzbogaconym powietrzu; medyczna HBOT wymaga niemal 100% tlenu przy co najmniej 2 ATA. Nie ma badań klinicznych, które przenosiłyby dowody z HBOT na komorę normobaryczną.</p>
+</article>
+
+<article class="faq-item" id="faq-7">
+  <h3>Czy kriokomora może zaszkodzić?</h3>
+  <p>Tak, dlatego przed sesją potrzebny jest przesiew. Zimno obciąża serce i naczynia, a możliwe są też urazy zimnem. Przy ciśnieniu 160/100 mmHg albo wyższym, chorobach serca, ciąży i nietolerancji zimna zabieg może być niewskazany; decyzję podejmuje lekarz.</p>
+</article>
+
+</section>
+
+
+
+      <section class="share-article-section reveal" aria-labelledby="share-article-title">
+        <h3 id="share-article-title">Udostępnij artykuł</h3>
+        <p class="share-article-section__lead">Wyślij ten materiał przyjacielowi albo opublikuj u siebie. Jednym kliknięciem podasz aktualny link i tytuł artykułu.</p>
+        <div class="share-article-section__actions" role="group" aria-label="Opcje udostępniania">
+          <a class="share-pill share-pill--facebook" href="#" data-share-network="facebook" rel="noopener noreferrer" target="_blank">Facebook</a>
+          <a class="share-pill share-pill--linkedin" href="#" data-share-network="linkedin" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+          <a class="share-pill share-pill--whatsapp" href="#" data-share-network="whatsapp" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+          <a class="share-pill share-pill--mail" href="#" data-share-network="mail">Mail</a>
+          <button class="share-pill share-pill--copy" type="button" data-share-network="copy">Kopiuj link</button>
+        </div>
+        <p class="share-article-section__status" id="share-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <h2 id="zrodla">Źródła</h2>
+      <ol class="sources-list">
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/26383887/" target="_blank" rel="noopener noreferrer">Costello JT i wsp. Whole-body cryotherapy (extreme cold air exposure) for preventing and treating muscle soreness after exercise in adults. Cochrane Database Syst Rev. 2015; PMID 26383887.</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/29083713/" target="_blank" rel="noopener noreferrer">Sadri RA, Cooper JS. Hyperbaric Complications. StatPearls. PMID 29083713. (NBK459191).</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/32491593/" target="_blank" rel="noopener noreferrer">Gawdi R, Yrastorza J, Cooper JS. Hyperbaric Oxygen Therapy Contraindications. StatPearls. PMID 32491593. (NBK557661).</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/32809708/" target="_blank" rel="noopener noreferrer">Baude J, Cooper JS. Hyperbaric Contraindicated Chemotherapeutic Agents. StatPearls. PMID 32809708. Data publikacji w PubMed: 14.08.2023.</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6147240/" target="_blank" rel="noopener noreferrer">Mathieu D, Marroni A, Kot J. Tenth European Consensus Conference on Hyperbaric Medicine: recommendations for accepted and non-accepted clinical indications and practice of hyperbaric oxygen treatment. Diving Hyperb Med. 2017;47(1):24-32. PMID 28357821, PMC6147240.</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10911829/" target="_blank" rel="noopener noreferrer">Kot J i wsp. A European code of good practice for hyperbaric oxygen therapy — Review 2022. Diving Hyperb Med. 2023;53(4 Suppl):1-17. PMID 38092370, PMC10911829. Publikacja 20.12.2023.</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/30241130/" target="_blank" rel="noopener noreferrer">Bird N, UHMS. Position Statement: Low-Pressure Fabric Hyperbaric Chambers. Rewizja 10.07.2018. PMID 30241130.</a></li>
+        <li><a href="https://uhms.org/resources/featured-resources/hbo-indications.html" target="_blank" rel="noopener noreferrer">Undersea and Hyperbaric Medical Society. HBO Indications, 15. wydanie podręcznika (2023). Strona UHMS, URL featured-resources (sprawdzony 30.11.2026).</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/31084683/" target="_blank" rel="noopener noreferrer">Burman F. Low-pressure fabric hyperbaric chambers. S Afr Med J. 2019;109(4). PMID 31084683. Stanowisko SAUHMA, spójne z definicją UHMS.</a></li>
+        <li><a href="https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2025.1567402/full" target="_blank" rel="noopener noreferrer">Capodaglio P i wsp. Contraindications to Whole-Body Cryostimulation (WBC). A position paper from the WBC Working Group of the International Institute of Refrigeration and the multidisciplinary expert panel. Front Rehabil Sci. 2025;6:1567402. PMID 40303546, PMC12037594. Publikacja 15.04.2025. Część autorów wspólna z przeglądem Legrand 2023 — to nie są dwa w pełni niezależne źródła.</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10537204/" target="_blank" rel="noopener noreferrer">Legrand FD i wsp. Przegląd zakresowy (scoping review), nie przegląd systematyczny. Evaluating safety risks of whole-body cryotherapy/cryostimulation (WBC): a scoping review from an international consortium. Eur J Med Res. 2023;28:387. PMID 37770960, PMC10537204. Korekta z 12.03.2024 dotyczy tylko afiliacji; praca nie jest wycofana. Czterech autorów wspólnych z Capodaglio 2025.</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/28616361/" target="_blank" rel="noopener noreferrer">Heyboer M III, Sharma D, Santiago W, McCulloch N. Hyperbaric Oxygen Therapy: Side Effects Defined and Quantified. Adv Wound Care. 2017;6(6):210-224. PMID 28616361. Przegląd narracyjny (w PubMed: review, nie systematic review).</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/31051054/" target="_blank" rel="noopener noreferrer">Nasole E, Zanon V, Marcolin P, Bosco G. Middle ear barotrauma during hyperbaric oxygen therapy; a review of occurrences in 5,962 patients. Undersea Hyperb Med. 2019;46(2):101-106. PMID 31051054. Ośrodek w Weronie, lata 2003–2010.</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/42826427/" target="_blank" rel="noopener noreferrer">Evanger K, Vaagbø G, Haugen OH, Müller B. Myopic Shift in Patients During Hyperbaric Oxygen Treatment: A Systematic Review. Undersea Hyperb Med. 2026 (trzeci kwartał). PMID 42826427.</a></li>
+        <li><a href="https://www.fda.gov/medical-devices/letters-health-care-providers/follow-instructions-safe-use-hyperbaric-oxygen-therapy-devices-letter-health-care-providers" target="_blank" rel="noopener noreferrer">U.S. Food and Drug Administration. Follow Instructions for Safe Use of Hyperbaric Oxygen Therapy Devices — Letter to Health Care Providers. 25.08.2025 (Content current as of 08/25/2025).</a></li>
+        <li><a href="https://bip.aotm.gov.pl/taryfikacja-swiadczen/5897-062019-obwieszczenie-terapia-hiperbaryczna" target="_blank" rel="noopener noreferrer">Obwieszczenie Prezesa AOTMiT z dnia 30 stycznia 2019 r. w sprawie taryfy dla świadczeń gwarantowanych z zakresu ambulatoryjnej opieki specjalistycznej oraz leczenia szpitalnego — oksygenacja hiperbaryczna.</a></li>
+        <li><a href="https://www.gov.pl/web/spzoz-mswia-opole/przeciwwskazania2" target="_blank" rel="noopener noreferrer">SP ZOZ MSWiA w Opolu, Ośrodek Terapii Hiperbarycznej. Przeciwwskazania oraz informacje dla lekarzy kierujących do HBO (gov.pl). Strony sprawdzone 30.11.2026. Praktyka jednego ośrodka z umową z NFZ, nie pełny krajowy katalog kodów.</a></li>
+        <li><a href="https://doi.org/10.2478/phr-2024-0009" target="_blank" rel="noopener noreferrer">Henrykowska G, Wójtowicz M, Czuj A, Zieliński J, Siermontowski P. Normobaria – Physiological Conditions and Possibilities of Applications. Polish Hyperbaric Research. 2024. DOI 10.2478/phr-2024-0009. Artykuł przeglądowy (opis wpływu warunków, nie badanie kliniczne). Crossref: 01.05.2024; brak korekt i wycofań.</a></li>
+        <li><a href="https://normobaria.org.pl/o-normobarii/" target="_blank" rel="noopener noreferrer">Stowarzyszenie Normobaryczne, strona „O normobarii” (normobaria.org.pl/o-normobarii/). Źródło stronnicze i promocyjne, nie dokument urzędowy; promuje komory normobaryczne. Parametry podane według stowarzyszenia, otwarte 30.11.2026.</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/23045915/" target="_blank" rel="noopener noreferrer">Torp KD i wsp. Safe administration of hyperbaric oxygen after bleomycin: a case series of 15 patients. Undersea Hyperb Med. 2012. PMID 23045915. Seria z Duke; bleomycyna nie jest automatycznym zakazem.</a></li>
+        <li><a href="https://pubmed.ncbi.nlm.nih.gov/26152103/" target="_blank" rel="noopener noreferrer">Stevens SL, Narr AJ, Claus PL, Millman MP, Steinkraus LW, Shields RC, Buchta WG, Haddon R, Wang Z, Murad MH. The incidence of hypoglycemia during HBO2 therapy: A retrospective review. Undersea Hyperb Med. 2015;42(3):191-6. PMID 26152103. Praca retrospektywna; typ 1 jako niezależny czynnik ryzyka.</a></li>
+      </ol>
+
+      <div class="medical-disclaimer">
+        <p><strong>Uwaga:</strong> Artykuł ma charakter informacyjny i edukacyjny. Nie zastępuje konsultacji lekarskiej, diagnozy ani leczenia.</p>
+      </div>
+      <div class="article-byline" aria-label="Informacje o artykule">
+        <p>Redakcja FitPo50</p>
+        <p>Opublikowano: 27.04.2026</p>
+        <p>Aktualizacja: 01.12.2026</p>
+      </div>
+    </article>
+  </div>
+</main>
+
+<section class="reading-room porady-preview section-padding" id="porady-preview">
+  <div class="reading-room__head reveal">
+    <h3>
+      <span class="title-with-icon">
+        <svg class="title-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H18v16H6.5A2.5 2.5 0 0 0 4 21Z"></path>
+          <path d="M7 7h8M7 11h8M7 15h5"></path>
+        </svg>
+        Czytelnia
+      </span>
+    </h3>
+    <p>Duża garść wiedzy podana prosto, konkretnie i po ludzku.</p>
+  </div>
+  <div class="articles-grid-preview">
+      <a href="szumy-uszne-po-50-przyczyny.html" class="article-promo-card reveal">
+        <div class="article-promo-card__media">
+          <picture>
+            <source srcset="./assets/szumy-uszne-po-50-przyczyny-hero-kuchnia-wieczor-v1.avif" type="image/avif">
+            <source srcset="./assets/szumy-uszne-po-50-przyczyny-hero-kuchnia-wieczor-v1.webp" type="image/webp">
+            <img src="./assets/szumy-uszne-po-50-przyczyny-hero-kuchnia-wieczor-v1.jpg" alt="Szumy uszne po 50: przyczyny i kiedy iść do lekarza" class="article-promo-img article-promo-card__img" loading="lazy" width="1080" height="603">
+          </picture>
+        </div>
+        <div class="article-promo-card__content">
+          <span class="article-promo-card__meta article-promo-card__meta--zdrowie">Zdrowie • 12 min</span>
+          <h4 class="article-promo-card__title">Szumy uszne po 50: przyczyny i kiedy iść do lekarza</h4>
+          <p class="article-promo-card__desc">Skąd biorą się szumy uszne po 50-tce: słuch, ciśnienie, leki, stres. Kiedy to sygnał alarmowy i jak w Polsce dojść do laryngologa i badania słuchu.</p>
+          <span class="btn btn--outline article-promo-card__cta">Czytaj artykuł -></span>
+        </div>
+      </a>
+
+      <a href="szczepionki-covid-skutki-uboczne-mity-i-fakty.html" class="article-promo-card reveal">
+        <div class="article-promo-card__media">
+          <picture>
+            <source srcset="./assets/covid-vaccine-safety-consultation-2026.avif" type="image/avif">
+            <source srcset="./assets/covid-vaccine-safety-consultation-2026.webp" type="image/webp">
+            <img src="./assets/covid-vaccine-safety-consultation-2026.jpg" alt="Szczepionki COVID: działania niepożądane i fakty" class="article-promo-img article-promo-card__img" loading="lazy" width="1080" height="603">
+          </picture>
+        </div>
+        <div class="article-promo-card__content">
+          <span class="article-promo-card__meta article-promo-card__meta--mity">Mity • 10 min</span>
+          <h4 class="article-promo-card__title">Szczepionki COVID: działania niepożądane i fakty</h4>
+          <p class="article-promo-card__desc">Szczepionki COVID mają znane działania niepożądane zależne od preparatu. Sprawdź zapalenie serca, TTS, typowe objawy i właściwą interpretację VAERS.</p>
+          <span class="btn btn--outline article-promo-card__cta">Czytaj artykuł -></span>
+        </div>
+      </a>
+
+      <a href="ferrytyna-norma-po-50.html" class="article-promo-card reveal">
+        <div class="article-promo-card__media">
+          <picture>
+            <source srcset="./assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.avif" type="image/avif">
+            <source srcset="./assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.webp" type="image/webp">
+            <img src="./assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.jpg" alt="Ferrytyna norma po 50: niski i wysoki wynik" class="article-promo-img article-promo-card__img" loading="lazy" width="1080" height="603">
+          </picture>
+        </div>
+        <div class="article-promo-card__content">
+          <span class="article-promo-card__meta article-promo-card__meta--zdrowie">Zdrowie • 11 min</span>
+          <h4 class="article-promo-card__title">Ferrytyna norma po 50: niski i wysoki wynik</h4>
+          <p class="article-promo-card__desc">Po 50 ferrytyna bywa częściej wysoka niż niska. Zobacz, jak czytać niski i wysoki wynik, czym różni się od żelaza i kiedy nie brać suplementu na ślepo.</p>
+          <span class="btn btn--outline article-promo-card__cta">Czytaj artykuł -></span>
+        </div>
+      </a>
+  </div>
+</section>
+</div>
+
+<nav class="bottom-nav" aria-label="Nawigacja dolna">
+  <a href="index.html" class="bottom-nav__item ">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-8 9 8"></path><path d="M5 10v10h14V10"></path></svg>
+    <span>Dom</span>
+  </a>
+  <a href="porady.html" class="bottom-nav__item ">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5V4.5A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+    <span>Porady</span>
+  </a>
+  <a href="index.html#baza-wiedzy" class="bottom-nav__item">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.35-4.35"></path></svg>
+    <span>Baza wiedzy</span>
+  </a>
+  <a href="https://www.instagram.com/fitpo50" target="_blank" rel="noopener noreferrer" class="bottom-nav__item">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5h.01"></path></svg>
+    <span>Instagram</span>
+  </a>
+</nav>
+
+<footer class="site-footer-bento" aria-label="Stopka FitPo50">
+  <div class="site-footer-bento__grid">
+    <section class="site-footer-bento__card" aria-label="O serwisie FitPo50">
+      <div class="site-footer-bento__brand">
+        <img class="site-footer-bento__logo" src="./assets/logo-fitpo50.png" alt="Logo FitPo50" loading="lazy" width="112" height="112" onerror="this.src='./assets/logo.jpg'">
+        <div>
+          <h2 class="site-footer-bento__title">FitPo50.pl</h2>
+          <p class="site-footer-bento__lead">Praktyczny serwis o ruchu, jedzeniu i zdrowiu po 50-tce - prosto, konkretnie i bez marketingowej ściemy.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-footer-bento__card" aria-label="Linki serwisu">
+      <h3 class="site-footer-bento__links-title">Nawigacja</h3>
+      <ul class="site-footer-bento__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="porady.html">Porady</a></li>
+        <li><a href="rusz-sie.html">Ruch</a></li>
+        <li><a href="jedzenie.html">Jedzenie</a></li>
+        <li><a href="zdrowie.html">Zdrowie</a></li>
+        <li><a href="ciekawe.html">Ciekawe</a></li>
+        <li><a href="o-mnie.html">O mnie</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="site-footer-bento__bottom">
+    <p class="site-footer-bento__copy">© 2026 FitPo50 | <a href="polityka-prywatnosci.html">Polityka Prywatności i Cookies</a></p>
+    <p class="site-footer-bento__note">Ważna informacja: nie jestem lekarzem. Treści na stronie mają charakter edukacyjny i informacyjny, nie zastępują konsultacji medycznej ani indywidualnych zaleceń specjalisty.</p>
+  </div>
+</footer>
+
+<script src="./dist/cmp.js?v=1.1" defer></script>
+<script src="./dist/app.js?v=1.2" defer></script>
+</body>
+</html>

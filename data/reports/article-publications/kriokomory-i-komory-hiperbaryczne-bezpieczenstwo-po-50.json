@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "transaction_id": "article-kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-1796130884967-46593",
+  "validation_profile": "technical",
+  "generated_at": "2026-12-01T14:15:10+01:00",
+  "status": "PUBLISHED",
+  "operation": "UPDATE",
+  "slug": "kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50",
+  "source_package_sha256": "bc8ed898095df832593ce97cecb7f0a1517a6a184046a7f29d30fedf7c5bf89c",
+  "url": "https://fitpo50.pl/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html",
+  "manifest_file": "data/reports/article-publications/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.json",
+  "validation_receipt": "0551c30f2b592bba657443a9cf7dcc4411363a56b6897091921bf3676a8fc580",
+  "gates": [
+    "CONTENT_READY",
+    "ARTICLE_PREFLIGHT",
+    "MEDIA_MANIFEST",
+    "ARTICLE_CONTRACT",
+    "SCHEMA_VALIDATION",
+    "MIRROR_SYNC",
+    "PREDEPLOY_STAGING",
+    "TECHNICAL_PREVIEW_DESKTOP_MOBILE_PDF",
+    "POST_PROMOTION_VALIDATION",
+    "POST_PUBLICATION_BASELINE_AND_GSC_QUEUE"
+  ],
+  "files": [
+    {
+      "path": "kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html",
+      "action": "UPDATE",
+      "before_sha256": "921a1f2fb016528fc1fa3b0c9aa58494e385eb283568e66048b6a82fee67717d",
+      "after_sha256": "bc1d7408358fd090e0775110f89babf9c6f2b4cce6a873a79ad5ba38a1da2af3",
+      "bytes": 54085
+    },
+    {
+      "path": "index.html",
+      "action": "UPDATE",
+      "before_sha256": "f43007845a01fa7e46d3cbfca163e0c7b4a2c87720b24911947c98bddfd9b412",
+      "after_sha256": "0c002da2709b66222c4b46bdb6bf79894a8055b922dd831be8cf1c7165399c12",
+      "bytes": 71305
+    },
+    {
+      "path": "porady.html",
+      "action": "UPDATE",
+      "before_sha256": "87b780eb68f7f1f575c5f986bc4bd735b9afefac3803dd5dbd6c5568cd7d5cb7",
+      "after_sha256": "4dae31ac3cdaad69f2aad8bc4856cffea4ab814bc1d91f680cf3b2a259461896",
+      "bytes": 173470
+    },
+    {
+      "path": "sitemap.xml",
+      "action": "UPDATE",
+      "before_sha256": "14c3610d49b92b7ab6d7f25772aadc26500d180e41baf994322a54d82603560c",
+      "after_sha256": "2b119af61bbe7ade29595b1dc93f5a7b379014b78ffc2db3179a2badbc4bda1c",
+      "bytes": 21888
+    },
+    {
+      "path": "llms.txt",
+      "action": "UPDATE",
+      "before_sha256": "2bfda07db4d92b962ed4ac0713c51bc0dd2afd0e5eedcdc55b6cbc7560a57e27",
+      "after_sha256": "c25406c39816b69c2d1a5cb24406c4d17eae7971f8537c78e036a3d91936a2ae",
+      "bytes": 42734
+    },
+    {
+      "path": "llms-full.txt",
+      "action": "UPDATE",
+      "before_sha256": "daa8835e4961def31a3c4807b8b3d1f4d2e2bc36b5385fcfea130331246a0228",
+      "after_sha256": "0b86176563e884fdf65cf2eddae0a611e292be5741308e801a431552e0e3eb1e",
+      "bytes": 1099038
+    },
+    {
+      "path": "assets/data/search-index.json",
+      "action": "UPDATE",
+      "before_sha256": "b1fdb1a23aa19ac99336da45dfbcccc40d13c5e11117391bc64597881e1b8929",
+      "after_sha256": "b28bf02bc6d8a4f85a102479f73fc475ed63c9f35eb7ffd538276a655986f4b9",
+      "bytes": 1148373
+    },
+    {
+      "path": "assets/pdf/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.pdf",
+      "action": "UPDATE",
+      "before_sha256": "ac39d9c0dde133354fe6efef9e1a7dd2a75e81a309cba77e0da53dc363228e0d",
+      "after_sha256": "732717ef7a61efc5eabc53242518ce3538749951a357008e85230014af37f798",
+      "bytes": 603724
+    },
+    {
+      "path": "data/crosslink-suggestions/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.json",
+      "action": "UPDATE",
+      "before_sha256": "b58024f363fdfd55e262c21c4324109d0e137c7ed2dccf5b23b80ec8b5a03a18",
+      "after_sha256": "cf18c32cf911f2a0e92726e1973301eb8413ba30db83a8f9dc39e042be2048ad",
+      "bytes": 1339
+    },
+    {
+      "path": "data/reports/article-preview/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.json",
+      "action": "UPDATE",
+      "before_sha256": "85c286ec1659e07cd3c7bb1dced69059a2c373c672941a7c28b6d80ce13dd389",
+      "after_sha256": "334f5b3f5e9edc61d0af6445f459ad73138fea87bf0ce9d8ebe9452015a09fee",
+      "bytes": 26433
+    },
+    {
+      "path": "data/reports/article-preview/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.md",
+      "action": "UPDATE",
+      "before_sha256": "fcaed148362d151fb50bdb4ece118c5a46ce7475bec7bfdfa14b3084c31d3f40",
+      "after_sha256": "62dec818096533430def5592ea3c70fa707f24d274517ab67884ea88a60c2465",
+      "bytes": 376
+    },
+    {
+      "path": "data/reports/published-articles-log.json",
+      "action": "UPDATE",
+      "before_sha256": "941432c4797be23f3e48b2a559674706f7b934cdef4ff104375e2f8393b13cf0",
+      "after_sha256": "2a4cfc825307d6675799c4b9ffc0df1f1a46272c5461b793542264ac13210013",
+      "bytes": 107280
+    },
+    {
+      "path": "data/reports/gsc-after-publication-queue.json",
+      "action": "UPDATE",
+      "before_sha256": "215de8df03d7923e07366f5a5012b43fa3b351790697ed867bae6bb5d5ee9283",
+      "after_sha256": "9962311524404d6234bbdb78b0aeb95fbe4232206ed924635c0e474de22dc517",
+      "bytes": 12786
+    },
+    {
+      "path": "data/reports/gsc-after-publication-queue.txt",
+      "action": "UPDATE",
+      "before_sha256": "82a071254cc843fcefd2be648ff465df066cefe636c38b0e3a2a3e87137f330e",
+      "after_sha256": "e43207bdcfd9ade7c4006e8a5c22371b9e63d4588c1f5c9dd95887c3a3fcc283",
+      "bytes": 6280
+    },
+    {
+      "path": "_site/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html",
+      "action": "UPDATE",
+      "before_sha256": "921a1f2fb016528fc1fa3b0c9aa58494e385eb283568e66048b6a82fee67717d",
+      "after_sha256": "bc1d7408358fd090e0775110f89babf9c6f2b4cce6a873a79ad5ba38a1da2af3",
+      "bytes": 54085
+    },
+    {
+      "path": "_site/index.html",
+      "action": "UPDATE",
+      "before_sha256": "f43007845a01fa7e46d3cbfca163e0c7b4a2c87720b24911947c98bddfd9b412",
+      "after_sha256": "0c002da2709b66222c4b46bdb6bf79894a8055b922dd831be8cf1c7165399c12",
+      "bytes": 71305
+    },
+    {
+      "path": "_site/porady.html",
+      "action": "UPDATE",
+      "before_sha256": "87b780eb68f7f1f575c5f986bc4bd735b9afefac3803dd5dbd6c5568cd7d5cb7",
+      "after_sha256": "4dae31ac3cdaad69f2aad8bc4856cffea4ab814bc1d91f680cf3b2a259461896",
+      "bytes": 173470
+    },
+    {
+      "path": "_site/sitemap.xml",
+      "action": "UPDATE",
+      "before_sha256": "14c3610d49b92b7ab6d7f25772aadc26500d180e41baf994322a54d82603560c",
+      "after_sha256": "2b119af61bbe7ade29595b1dc93f5a7b379014b78ffc2db3179a2badbc4bda1c",
+      "bytes": 21888
+    },
+    {
+      "path": "_site/llms.txt",
+      "action": "UPDATE",
+      "before_sha256": "2bfda07db4d92b962ed4ac0713c51bc0dd2afd0e5eedcdc55b6cbc7560a57e27",
+      "after_sha256": "c25406c39816b69c2d1a5cb24406c4d17eae7971f8537c78e036a3d91936a2ae",
+      "bytes": 42734
+    },
+    {
+      "path": "_site/llms-full.txt",
+      "action": "UPDATE",
+      "before_sha256": "daa8835e4961def31a3c4807b8b3d1f4d2e2bc36b5385fcfea130331246a0228",
+      "after_sha256": "0b86176563e884fdf65cf2eddae0a611e292be5741308e801a431552e0e3eb1e",
+      "bytes": 1099038
+    },
+    {
+      "path": "_site/assets/data/search-index.json",
+      "action": "UPDATE",
+      "before_sha256": "b1fdb1a23aa19ac99336da45dfbcccc40d13c5e11117391bc64597881e1b8929",
+      "after_sha256": "b28bf02bc6d8a4f85a102479f73fc475ed63c9f35eb7ffd538276a655986f4b9",
+      "bytes": 1148373
+    },
+    {
+      "path": "_site/assets/pdf/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.pdf",
+      "action": "UPDATE",
+      "before_sha256": "ac39d9c0dde133354fe6efef9e1a7dd2a75e81a309cba77e0da53dc363228e0d",
+      "after_sha256": "732717ef7a61efc5eabc53242518ce3538749951a357008e85230014af37f798",
+      "bytes": 603724
+    },
+    {
+      "path": "_site/data/crosslink-suggestions/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.json",
+      "action": "UPDATE",
+      "before_sha256": "b58024f363fdfd55e262c21c4324109d0e137c7ed2dccf5b23b80ec8b5a03a18",
+      "after_sha256": "cf18c32cf911f2a0e92726e1973301eb8413ba30db83a8f9dc39e042be2048ad",
+      "bytes": 1339
+    },
+    {
+      "path": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-miekka-a-twarda-komora-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "89bc8ba0dd233bc0f14b2e607e1731d056261c6a8f4944258a89867c5528ae28",
+      "bytes": 76615
+    },
+    {
+      "path": "_site/assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-miekka-a-twarda-komora-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "89bc8ba0dd233bc0f14b2e607e1731d056261c6a8f4944258a89867c5528ae28",
+      "bytes": 76615
+    },
+    {
+      "path": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-miekka-a-twarda-komora-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "15c0de67272b638f568c6e0eaf9d8e4fc6786650fc27d75b770eeb37f08d58d4",
+      "bytes": 90726
+    },
+    {
+      "path": "_site/assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-miekka-a-twarda-komora-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "15c0de67272b638f568c6e0eaf9d8e4fc6786650fc27d75b770eeb37f08d58d4",
+      "bytes": 90726
+    },
+    {
+      "path": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-miekka-a-twarda-komora-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "23f2c268332e4779a929f3228fc568c9bf6eb32ca3417d8da1197c7c065ae889",
+      "bytes": 169619
+    },
+    {
+      "path": "_site/assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-miekka-a-twarda-komora-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "23f2c268332e4779a929f3228fc568c9bf6eb32ca3417d8da1197c7c065ae889",
+      "bytes": 169619
+    },
+    {
+      "path": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-kwalifikacja-hbot-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "d798a88716878a0876ffff6726eec6942def519f2b384330df1071003939d257",
+      "bytes": 60090
+    },
+    {
+      "path": "_site/assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-kwalifikacja-hbot-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "d798a88716878a0876ffff6726eec6942def519f2b384330df1071003939d257",
+      "bytes": 60090
+    },
+    {
+      "path": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-kwalifikacja-hbot-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "400af8f4dae8caa62d330d271de4197caca3404d98d9bc4e28812e4405260c4c",
+      "bytes": 65474
+    },
+    {
+      "path": "_site/assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-kwalifikacja-hbot-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "400af8f4dae8caa62d330d271de4197caca3404d98d9bc4e28812e4405260c4c",
+      "bytes": 65474
+    },
+    {
+      "path": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-kwalifikacja-hbot-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5096fc059fc943ad452ee63c97c29b3eabf5f39988c28c8d0fc88a66ca3cf1fc",
+      "bytes": 140616
+    },
+    {
+      "path": "_site/assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-kwalifikacja-hbot-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5096fc059fc943ad452ee63c97c29b3eabf5f39988c28c8d0fc88a66ca3cf1fc",
+      "bytes": 140616
+    },
+    {
+      "path": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-cisnienie-w-cieple-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ca3086c4c04333ee65ad92d9d45a16b0e3472c63123171f4d5feb598133ebd68",
+      "bytes": 76947
+    },
+    {
+      "path": "_site/assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-cisnienie-w-cieple-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ca3086c4c04333ee65ad92d9d45a16b0e3472c63123171f4d5feb598133ebd68",
+      "bytes": 76947
+    },
+    {
+      "path": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-cisnienie-w-cieple-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "8e0725061fdcb4af0e5291172b66997a79778dde8b5593fac1148038fa3c83b9",
+      "bytes": 85414
+    },
+    {
+      "path": "_site/assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-cisnienie-w-cieple-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "8e0725061fdcb4af0e5291172b66997a79778dde8b5593fac1148038fa3c83b9",
+      "bytes": 85414
+    },
+    {
+      "path": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-cisnienie-w-cieple-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f4ee850ebeb8cc5081056c9021d0efbaea983b5987a5b7a150cada47727cf632",
+      "bytes": 174316
+    },
+    {
+      "path": "_site/assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-cisnienie-w-cieple-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f4ee850ebeb8cc5081056c9021d0efbaea983b5987a5b7a150cada47727cf632",
+      "bytes": 174316
+    }
+  ],
+  "files_count": 41
+}

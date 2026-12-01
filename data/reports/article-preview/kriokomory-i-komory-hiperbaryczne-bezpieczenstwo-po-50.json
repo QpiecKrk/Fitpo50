@@ -1,16 +1,16 @@
 {
   "version": 3,
   "status": "PREVIEW_READY",
-  "generated_at": "2026-10-17T10:41:15.768Z",
-  "reviewed_at": "2026-10-17T10:46:41.937Z",
+  "generated_at": "2026-12-01T14:15:05+01:00",
+  "reviewed_at": null,
   "slug": "kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50",
-  "html_sha256": "26ef2560db35f82b4085c86e071031c0c05042ead29966269441fd0a78809865",
-  "site_html_sha256": "26ef2560db35f82b4085c86e071031c0c05042ead29966269441fd0a78809865",
-  "pdf_sha256": "ac39d9c0dde133354fe6efef9e1a7dd2a75e81a309cba77e0da53dc363228e0d",
-  "site_pdf_sha256": "ac39d9c0dde133354fe6efef9e1a7dd2a75e81a309cba77e0da53dc363228e0d",
+  "html_sha256": "bc1d7408358fd090e0775110f89babf9c6f2b4cce6a873a79ad5ba38a1da2af3",
+  "site_html_sha256": "bc1d7408358fd090e0775110f89babf9c6f2b4cce6a873a79ad5ba38a1da2af3",
+  "pdf_sha256": "732717ef7a61efc5eabc53242518ce3538749951a357008e85230014af37f798",
+  "site_pdf_sha256": "732717ef7a61efc5eabc53242518ce3538749951a357008e85230014af37f798",
   "technical_review": {
     "status": "TECHNICAL_PASS",
-    "completed_at": "2026-10-17T10:41:15.768Z",
+    "completed_at": "2026-12-01T14:15:05+01:00",
     "errors": []
   },
   "html": {
@@ -19,23 +19,23 @@
   "artifacts": {
     "html_source": {
       "file": "kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html",
-      "sha256": "26ef2560db35f82b4085c86e071031c0c05042ead29966269441fd0a78809865",
-      "bytes": 32833
+      "sha256": "bc1d7408358fd090e0775110f89babf9c6f2b4cce6a873a79ad5ba38a1da2af3",
+      "bytes": 54085
     },
     "html_site": {
       "file": "_site/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html",
-      "sha256": "26ef2560db35f82b4085c86e071031c0c05042ead29966269441fd0a78809865",
-      "bytes": 32833
+      "sha256": "bc1d7408358fd090e0775110f89babf9c6f2b4cce6a873a79ad5ba38a1da2af3",
+      "bytes": 54085
     },
     "pdf_source": {
       "file": "assets/pdf/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.pdf",
-      "sha256": "ac39d9c0dde133354fe6efef9e1a7dd2a75e81a309cba77e0da53dc363228e0d",
-      "bytes": 457638
+      "sha256": "732717ef7a61efc5eabc53242518ce3538749951a357008e85230014af37f798",
+      "bytes": 603724
     },
     "pdf_site": {
       "file": "_site/assets/pdf/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.pdf",
-      "sha256": "ac39d9c0dde133354fe6efef9e1a7dd2a75e81a309cba77e0da53dc363228e0d",
-      "bytes": 457638
+      "sha256": "732717ef7a61efc5eabc53242518ce3538749951a357008e85230014af37f798",
+      "bytes": 603724
     }
   },
   "views": {
@@ -46,7 +46,7 @@
         "height": 1000
       },
       "screenshot_file": ".tmp/article-preview/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50/desktop.png",
-      "screenshot_sha256": "d6df6a25ef6daaddb609c3de031e1010c7c1240617d207589427952c0b241b81",
+      "screenshot_sha256": "096b0d1b20437d519429c0e94fb68a5db8e62723495c8cf725b49af508f7f451",
       "errors": []
     },
     "mobile": {
@@ -56,7 +56,7 @@
         "height": 844
       },
       "screenshot_file": ".tmp/article-preview/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50/mobile.png",
-      "screenshot_sha256": "77fe91302978c91542ef50a68494d7c6f282b47693aa73dbe71b43059e67e9ac",
+      "screenshot_sha256": "baee8d19e511c9bde6b4039d2f0631df2a792f8aba7ecde02ccb991c0ac46518",
       "errors": []
     }
   },
@@ -65,7 +65,7 @@
       "placement": "hero",
       "role": "hero",
       "heading": "",
-      "context": "ZDROWIE 12 min czytania Aktualizacja: 17.10.2026 Komora hiperbaryczna po 50-tce: efekty, wskazania i ryzyko \"Technologia ma wspierać biologię, a nie ją zastępować. Biohacking po 50-tce wymaga przede wszystkim precyzji i wiedzy.\"",
+      "context": "ZDROWIE 21 min czytania Komora hiperbaryczna po 50-tce: efekty, wskazania i ryzyko Ta sama nazwa „komora” nie oznacza tej samej procedury ani tych samych dowodów.",
       "alt": "Kriokomora i medyczna komora hiperbaryczna pod nadzorem personelu",
       "caption": "",
       "technical_status": "PASS",
@@ -90,13 +90,13 @@
         }
       },
       "errors": [],
-      "inventory_sha256": "1a6de79c00f1e1119234b9c696de272216f852ff0b9747eea0db0ab660c30034"
+      "inventory_sha256": "b24881e92f7911cc5a66c652f559baa94e6a54e73a2aea45da3218f49ca1fafa"
     },
     {
       "placement": "content:2:czym-rozni-sie-kriokomora-od-hbot",
       "role": "content",
       "heading": "Czym różni się kriokomora od HBOT?",
-      "context": "Szybka odpowiedź Jeśli rozważasz zabieg, pamiętaj: kriokomora i HBOT nie są zamiennikami. Dla krioterapii całego ciała dowody na regenerację po wysiłku pozostają niepewne. Medyczna tlenoterapia hiperbaryczna ma konkretne wskazania, ale nie jest zabiegiem odmładzającym. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację, możliwe szkody i sposób oceny wyniku. Kluczowe wnioski Najpierw rozdziel wskazania medyczne HBOT od komercyjnych obietnic regeneracji i odmładzania. Krioterapia całego ciała wystawia organizm na zimne powietrze; HBOT łączy podwyższone ciśnienie z oddychaniem tlenem. Cochrane uznał dowody na zapobieganie i leczenie bólu mięśni po wysiłku przez WBC za niewystarczające i bardzo niskiej jakości. HBOT ma listę uznanych wskazań medycznych; „energia”, „anti-aging”",
+      "context": "Po pięćdziesiątce coraz częściej słyszysz o „komorze” na regenerację, ból albo „dotlenienie”. Pod tą samą nazwą kryją się jednak zupełnie inne procedury, inne ciśnienie i inny poziom dowodów. Zanim kupisz pakiet zabiegów, warto oddzielić medyczną tlenoterapię hiperbaryczną od kriokomory i od oferty wellness. Szybka odpowiedź Jeśli rozważasz zabieg po pięćdziesiątce, najpierw rozdziel kriokomorę od medycznej tlenoterapii hiperbarycznej: to nie są zamienniki. Medyczna HBOT ma konkretne wskazania i znane skutki uboczne, a dowody na regenerację po kriokomorze pozostają niepewne. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację i to, kiedy przerwać sesję. Kluczowe wnioski Kriokomora i medyczna HBOT to różne procedury; wyniku jednej nie przenosi się na drugą, a miękka, domowa ",
       "alt": "Lekarz porównuje modele kriokomory i twardej komory hiperbarycznej",
       "caption": "Modele pomagają zobaczyć podstawową różnicę: kriokomora wykorzystuje zimne powietrze, a HBOT tlen pod zwiększonym ciśnieniem.",
       "technical_status": "PASS",
@@ -121,13 +121,13 @@
         }
       },
       "errors": [],
-      "inventory_sha256": "b599a4ef3664b50c93561e315f1a0761387e4d9ad1e27f97f9de0107e73dc0dc"
+      "inventory_sha256": "06c43dfd7e9aaf37f12cbc4c2dc6b904cd9f8221d78d485f29fee56f68b69264"
     },
     {
       "placement": "content:3:czy-kriokomora-rzeczywiscie-przyspiesza-regenera",
       "role": "content",
       "heading": "Czy kriokomora rzeczywiście przyspiesza regenerację?",
-      "context": "Szybka odpowiedź Jeśli rozważasz zabieg, pamiętaj: kriokomora i HBOT nie są zamiennikami. Dla krioterapii całego ciała dowody na regenerację po wysiłku pozostają niepewne. Medyczna tlenoterapia hiperbaryczna ma konkretne wskazania, ale nie jest zabiegiem odmładzającym. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację, możliwe szkody i sposób oceny wyniku. Kluczowe wnioski Najpierw rozdziel wskazania medyczne HBOT od komercyjnych obietnic regeneracji i odmładzania. Krioterapia całego ciała wystawia organizm na zimne powietrze; HBOT łączy podwyższone ciśnienie z oddychaniem tlenem. Cochrane uznał dowody na zapobieganie i leczenie bólu mięśni po wysiłku przez WBC za niewystarczające i bardzo niskiej jakości. HBOT ma listę uznanych wskazań medycznych; „energia”, „anti-aging”",
+      "context": "Po pięćdziesiątce coraz częściej słyszysz o „komorze” na regenerację, ból albo „dotlenienie”. Pod tą samą nazwą kryją się jednak zupełnie inne procedury, inne ciśnienie i inny poziom dowodów. Zanim kupisz pakiet zabiegów, warto oddzielić medyczną tlenoterapię hiperbaryczną od kriokomory i od oferty wellness. Szybka odpowiedź Jeśli rozważasz zabieg po pięćdziesiątce, najpierw rozdziel kriokomorę od medycznej tlenoterapii hiperbarycznej: to nie są zamienniki. Medyczna HBOT ma konkretne wskazania i znane skutki uboczne, a dowody na regenerację po kriokomorze pozostają niepewne. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację i to, kiedy przerwać sesję. Kluczowe wnioski Kriokomora i medyczna HBOT to różne procedury; wyniku jednej nie przenosi się na drugą, a miękka, domowa ",
       "alt": "Dojrzały mężczyzna korzysta z kriokomory pod stałym nadzorem operatora",
       "caption": "Krótką ekspozycję na zimno należy traktować jako procedurę z ryzykiem, a nie jako potwierdzone leczenie wielu dolegliwości.",
       "technical_status": "PASS",
@@ -152,13 +152,13 @@
         }
       },
       "errors": [],
-      "inventory_sha256": "34986fd40cec32a3c99e115559b2fb096c4306fcc0a9d2d94f7fb201bfc38260"
+      "inventory_sha256": "40460ce507ecdd9879bcadf2d3c5518681e0152c9aac0438a2c31091c69388d3"
     },
     {
       "placement": "content:4:kiedy-hbot-jest-leczeniem-a-kiedy-oferta-wellnes",
       "role": "content",
       "heading": "Kiedy HBOT jest leczeniem, a kiedy ofertą wellness?",
-      "context": "Szybka odpowiedź Jeśli rozważasz zabieg, pamiętaj: kriokomora i HBOT nie są zamiennikami. Dla krioterapii całego ciała dowody na regenerację po wysiłku pozostają niepewne. Medyczna tlenoterapia hiperbaryczna ma konkretne wskazania, ale nie jest zabiegiem odmładzającym. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację, możliwe szkody i sposób oceny wyniku. Kluczowe wnioski Najpierw rozdziel wskazania medyczne HBOT od komercyjnych obietnic regeneracji i odmładzania. Krioterapia całego ciała wystawia organizm na zimne powietrze; HBOT łączy podwyższone ciśnienie z oddychaniem tlenem. Cochrane uznał dowody na zapobieganie i leczenie bólu mięśni po wysiłku przez WBC za niewystarczające i bardzo niskiej jakości. HBOT ma listę uznanych wskazań medycznych; „energia”, „anti-aging”",
+      "context": "Po pięćdziesiątce coraz częściej słyszysz o „komorze” na regenerację, ból albo „dotlenienie”. Pod tą samą nazwą kryją się jednak zupełnie inne procedury, inne ciśnienie i inny poziom dowodów. Zanim kupisz pakiet zabiegów, warto oddzielić medyczną tlenoterapię hiperbaryczną od kriokomory i od oferty wellness. Szybka odpowiedź Jeśli rozważasz zabieg po pięćdziesiątce, najpierw rozdziel kriokomorę od medycznej tlenoterapii hiperbarycznej: to nie są zamienniki. Medyczna HBOT ma konkretne wskazania i znane skutki uboczne, a dowody na regenerację po kriokomorze pozostają niepewne. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację i to, kiedy przerwać sesję. Kluczowe wnioski Kriokomora i medyczna HBOT to różne procedury; wyniku jednej nie przenosi się na drugą, a miękka, domowa ",
       "alt": "Pacjent pozostaje pod obserwacją personelu podczas terapii w komorze hiperbarycznej",
       "caption": "W medycznej HBOT parametry sesji i liczba zabiegów wynikają z rozpoznania oraz protokołu, a nie z uniwersalnego pakietu wellness.",
       "technical_status": "PASS",
@@ -183,13 +183,44 @@
         }
       },
       "errors": [],
-      "inventory_sha256": "e6d42ac193a296555bed94464c426cc6c793be863c6ab1540374f97151289220"
+      "inventory_sha256": "28df79875e6f05967cb25c8c7b6f99c9f9d306f04658fa973f3bec634af61983"
     },
     {
-      "placement": "content:5:jak-ocenic-obietnice-kliniki",
+      "placement": "content:5:czym-rozni-sie-komora-miekka-namiot-i-komora-nor",
+      "role": "content",
+      "heading": "Czym różni się komora miękka, namiot i komora normobaryczna od medycznej HBOT?",
+      "context": "Po pięćdziesiątce coraz częściej słyszysz o „komorze” na regenerację, ból albo „dotlenienie”. Pod tą samą nazwą kryją się jednak zupełnie inne procedury, inne ciśnienie i inny poziom dowodów. Zanim kupisz pakiet zabiegów, warto oddzielić medyczną tlenoterapię hiperbaryczną od kriokomory i od oferty wellness. Szybka odpowiedź Jeśli rozważasz zabieg po pięćdziesiątce, najpierw rozdziel kriokomorę od medycznej tlenoterapii hiperbarycznej: to nie są zamienniki. Medyczna HBOT ma konkretne wskazania i znane skutki uboczne, a dowody na regenerację po kriokomorze pozostają niepewne. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację i to, kiedy przerwać sesję. Kluczowe wnioski Kriokomora i medyczna HBOT to różne procedury; wyniku jednej nie przenosi się na drugą, a miękka, domowa ",
+      "alt": "W ośrodku kobieta po pięćdziesiątce stoi obok otwartej twardej komory hiperbarycznej, a technik pokazuje manometr nad złożonym miękkim namiotem.",
+      "caption": "Sama nazwa „komora” nic nie przesądza: twarda komora lecznicza i miękki namiot różnią się ciśnieniem i gazem, dlatego dowodów z medycznej HBOT nie przenosi się automatycznie.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-miekka-a-twarda-komora-v1.avif",
+          "sha256": "89bc8ba0dd233bc0f14b2e607e1731d056261c6a8f4944258a89867c5528ae28",
+          "bytes": 76615,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-miekka-a-twarda-komora-v1.webp",
+          "sha256": "15c0de67272b638f568c6e0eaf9d8e4fc6786650fc27d75b770eeb37f08d58d4",
+          "bytes": 90726,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-miekka-a-twarda-komora-v1.jpg",
+          "sha256": "23f2c268332e4779a929f3228fc568c9bf6eb32ca3417d8da1197c7c065ae889",
+          "bytes": 169619,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "34e1a4776bb1878512a6c711ce75d8a3236e51152d846095e25728f98856321d"
+    },
+    {
+      "placement": "content:6:jak-ocenic-obietnice-kliniki",
       "role": "content",
       "heading": "Jak ocenić obietnice kliniki?",
-      "context": "Szybka odpowiedź Jeśli rozważasz zabieg, pamiętaj: kriokomora i HBOT nie są zamiennikami. Dla krioterapii całego ciała dowody na regenerację po wysiłku pozostają niepewne. Medyczna tlenoterapia hiperbaryczna ma konkretne wskazania, ale nie jest zabiegiem odmładzającym. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację, możliwe szkody i sposób oceny wyniku. Kluczowe wnioski Najpierw rozdziel wskazania medyczne HBOT od komercyjnych obietnic regeneracji i odmładzania. Krioterapia całego ciała wystawia organizm na zimne powietrze; HBOT łączy podwyższone ciśnienie z oddychaniem tlenem. Cochrane uznał dowody na zapobieganie i leczenie bólu mięśni po wysiłku przez WBC za niewystarczające i bardzo niskiej jakości. HBOT ma listę uznanych wskazań medycznych; „energia”, „anti-aging”",
+      "context": "Po pięćdziesiątce coraz częściej słyszysz o „komorze” na regenerację, ból albo „dotlenienie”. Pod tą samą nazwą kryją się jednak zupełnie inne procedury, inne ciśnienie i inny poziom dowodów. Zanim kupisz pakiet zabiegów, warto oddzielić medyczną tlenoterapię hiperbaryczną od kriokomory i od oferty wellness. Szybka odpowiedź Jeśli rozważasz zabieg po pięćdziesiątce, najpierw rozdziel kriokomorę od medycznej tlenoterapii hiperbarycznej: to nie są zamienniki. Medyczna HBOT ma konkretne wskazania i znane skutki uboczne, a dowody na regenerację po kriokomorze pozostają niepewne. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację i to, kiedy przerwać sesję. Kluczowe wnioski Kriokomora i medyczna HBOT to różne procedury; wyniku jednej nie przenosi się na drugą, a miękka, domowa ",
       "alt": "Lekarka i fizjoterapeuta porównują wyniki kilku badań nad krioterapią",
       "caption": "Wiarygodna ocena sprawdza jakość badań, grupę pacjentów, protokół i mierzony wynik, zamiast opierać się na pojedynczej historii sukcesu.",
       "technical_status": "PASS",
@@ -214,13 +245,44 @@
         }
       },
       "errors": [],
-      "inventory_sha256": "622957e2e438041e74e97073f58717767ebdbd520be30a5dad127993f4f5e121"
+      "inventory_sha256": "51155b6a0604a90b80233252b5207abe65bb5f373aec5a3993abd15e9f0eca93"
     },
     {
-      "placement": "content:6:kto-powinien-szczegolnie-uwazac",
+      "placement": "content:7:jakie-sa-przeciwwskazania-i-skutki-uboczne-komor",
       "role": "content",
-      "heading": "Kto powinien szczególnie uważać?",
-      "context": "Szybka odpowiedź Jeśli rozważasz zabieg, pamiętaj: kriokomora i HBOT nie są zamiennikami. Dla krioterapii całego ciała dowody na regenerację po wysiłku pozostają niepewne. Medyczna tlenoterapia hiperbaryczna ma konkretne wskazania, ale nie jest zabiegiem odmładzającym. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację, możliwe szkody i sposób oceny wyniku. Kluczowe wnioski Najpierw rozdziel wskazania medyczne HBOT od komercyjnych obietnic regeneracji i odmładzania. Krioterapia całego ciała wystawia organizm na zimne powietrze; HBOT łączy podwyższone ciśnienie z oddychaniem tlenem. Cochrane uznał dowody na zapobieganie i leczenie bólu mięśni po wysiłku przez WBC za niewystarczające i bardzo niskiej jakości. HBOT ma listę uznanych wskazań medycznych; „energia”, „anti-aging”",
+      "heading": "Jakie są przeciwwskazania i skutki uboczne komory hiperbarycznej?",
+      "context": "Po pięćdziesiątce coraz częściej słyszysz o „komorze” na regenerację, ból albo „dotlenienie”. Pod tą samą nazwą kryją się jednak zupełnie inne procedury, inne ciśnienie i inny poziom dowodów. Zanim kupisz pakiet zabiegów, warto oddzielić medyczną tlenoterapię hiperbaryczną od kriokomory i od oferty wellness. Szybka odpowiedź Jeśli rozważasz zabieg po pięćdziesiątce, najpierw rozdziel kriokomorę od medycznej tlenoterapii hiperbarycznej: to nie są zamienniki. Medyczna HBOT ma konkretne wskazania i znane skutki uboczne, a dowody na regenerację po kriokomorze pozostają niepewne. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację i to, kiedy przerwać sesję. Kluczowe wnioski Kriokomora i medyczna HBOT to różne procedury; wyniku jednej nie przenosi się na drugą, a miękka, domowa ",
+      "alt": "W gabinecie ośrodka lekarka rozmawia z kobietą po pięćdziesiątce przed sesją HBOT; na biurku leżą złożone okulary, w ręku lekarki jest otoskop.",
+      "caption": "Przed komorą hiperbaryczną liczy się kwalifikacja: uszy, leki i choroby współistniejące trzeba zgłosić lekarzowi, a przy niewyraźnym widzeniu po serii nie prowadzi się samochodu.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-kwalifikacja-hbot-v1.avif",
+          "sha256": "d798a88716878a0876ffff6726eec6942def519f2b384330df1071003939d257",
+          "bytes": 60090,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-kwalifikacja-hbot-v1.webp",
+          "sha256": "400af8f4dae8caa62d330d271de4197caca3404d98d9bc4e28812e4405260c4c",
+          "bytes": 65474,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-kwalifikacja-hbot-v1.jpg",
+          "sha256": "5096fc059fc943ad452ee63c97c29b3eabf5f39988c28c8d0fc88a66ca3cf1fc",
+          "bytes": 140616,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "420f25828ea4921eb40c0d4bac68e3853520262d5256a5a759c001f1291f98fd"
+    },
+    {
+      "placement": "content:8:jakie-sa-przeciwwskazania-i-skutki-uboczne-komor",
+      "role": "content",
+      "heading": "Jakie są przeciwwskazania i skutki uboczne komory hiperbarycznej?",
+      "context": "Po pięćdziesiątce coraz częściej słyszysz o „komorze” na regenerację, ból albo „dotlenienie”. Pod tą samą nazwą kryją się jednak zupełnie inne procedury, inne ciśnienie i inny poziom dowodów. Zanim kupisz pakiet zabiegów, warto oddzielić medyczną tlenoterapię hiperbaryczną od kriokomory i od oferty wellness. Szybka odpowiedź Jeśli rozważasz zabieg po pięćdziesiątce, najpierw rozdziel kriokomorę od medycznej tlenoterapii hiperbarycznej: to nie są zamienniki. Medyczna HBOT ma konkretne wskazania i znane skutki uboczne, a dowody na regenerację po kriokomorze pozostają niepewne. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację i to, kiedy przerwać sesję. Kluczowe wnioski Kriokomora i medyczna HBOT to różne procedury; wyniku jednej nie przenosi się na drugą, a miękka, domowa ",
       "alt": "Lekarka bada ucho dojrzałej pacjentki przed kwalifikacją do procedury ciśnieniowej",
       "caption": "Ocena uszu, chorób płuc i serca, ciśnienia oraz przyjmowanych leków pomaga dobrać procedurę lub z niej zrezygnować.",
       "technical_status": "PASS",
@@ -245,25 +307,56 @@
         }
       },
       "errors": [],
-      "inventory_sha256": "02ae9934c2176b7927009402024b3a38fcbbafe1417f1ecd685d34c013ca7f99"
+      "inventory_sha256": "033318d7b8f9c0d698654fd4d1d1e62f024b9b8d028e92de0117cf395c851df9"
+    },
+    {
+      "placement": "content:9:jakie-sa-przeciwwskazania-i-skutki-uboczne-kriok",
+      "role": "content",
+      "heading": "Jakie są przeciwwskazania i skutki uboczne kriokomory?",
+      "context": "Po pięćdziesiątce coraz częściej słyszysz o „komorze” na regenerację, ból albo „dotlenienie”. Pod tą samą nazwą kryją się jednak zupełnie inne procedury, inne ciśnienie i inny poziom dowodów. Zanim kupisz pakiet zabiegów, warto oddzielić medyczną tlenoterapię hiperbaryczną od kriokomory i od oferty wellness. Szybka odpowiedź Jeśli rozważasz zabieg po pięćdziesiątce, najpierw rozdziel kriokomorę od medycznej tlenoterapii hiperbarycznej: to nie są zamienniki. Medyczna HBOT ma konkretne wskazania i znane skutki uboczne, a dowody na regenerację po kriokomorze pozostają niepewne. Przed zakupem pakietu zapytaj o rozpoznanie, protokół, kwalifikację i to, kiedy przerwać sesję. Kluczowe wnioski Kriokomora i medyczna HBOT to różne procedury; wyniku jednej nie przenosi się na drugą, a miękka, domowa ",
+      "alt": "W ośrodku, przed wejściem do kriokomory, personel mierzy ciśnienie dojrzałemu mężczyźnie i zostaje przy nim",
+      "caption": "Zimno obciąża serce i naczynia, dlatego przed kriokomorą personel sprawdza ciśnienie i nie zostawia pacjenta bez nadzoru.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-cisnienie-w-cieple-v1.avif",
+          "sha256": "ca3086c4c04333ee65ad92d9d45a16b0e3472c63123171f4d5feb598133ebd68",
+          "bytes": 76947,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-cisnienie-w-cieple-v1.webp",
+          "sha256": "8e0725061fdcb4af0e5291172b66997a79778dde8b5593fac1148038fa3c83b9",
+          "bytes": 85414,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-cisnienie-w-cieple-v1.jpg",
+          "sha256": "f4ee850ebeb8cc5081056c9021d0efbaea983b5987a5b7a150cada47727cf632",
+          "bytes": 174316,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "7a0bf5a111d04c7e29b887d7feada5a949508c275a205b73b3a4307135917b29"
     }
   ],
   "pdf": {
-    "pages": 5,
+    "pages": 9,
     "text_coverage": 1,
-    "rendered_pages": 5,
+    "rendered_pages": 9,
     "page_reviews": [
       {
         "page": 1,
         "file": ".tmp/article-preview/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50/pdf-pages/page-1.png",
-        "sha256": "59470dbd68ea53b24ffa206df9a130e4779d8860fb3e238d43e2b7315f2741a3",
-        "bytes": 625849,
+        "sha256": "06bd680ead0ce55d56d651ec9926b6575b072d720e00f3f3cd692b2388a76f90",
+        "bytes": 660967,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
-          "x": 62,
+          "x": 60,
           "y": 59,
-          "width": 1054,
+          "width": 1064,
           "height": 1591
         },
         "technical_status": "PASS",
@@ -272,15 +365,15 @@
       {
         "page": 2,
         "file": ".tmp/article-preview/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50/pdf-pages/page-2.png",
-        "sha256": "556c73e4604a71a3d51528f45154e1fcfdc0498983b05a4eae1c3ffafb81b829",
-        "bytes": 753566,
+        "sha256": "07369c231066f51ca1222d43c89a0d487220f7d8db3be4127b64597ce6f6d5a6",
+        "bytes": 758913,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
           "x": 62,
-          "y": 56,
-          "width": 1051,
-          "height": 1594
+          "y": 57,
+          "width": 1050,
+          "height": 1593
         },
         "technical_status": "PASS",
         "errors": []
@@ -288,15 +381,15 @@
       {
         "page": 3,
         "file": ".tmp/article-preview/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50/pdf-pages/page-3.png",
-        "sha256": "4cd21461b6766bc745caeeb78d5170c0feab590cb3180f18ec6aea326b890ace",
-        "bytes": 791655,
+        "sha256": "b013d5b441bf8d72e300a48e5923d5d2c2cb505038200acf7ab2b53d72225d8f",
+        "bytes": 633974,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
-          "x": 56,
-          "y": 58,
-          "width": 1078,
-          "height": 1592
+          "x": 61,
+          "y": 57,
+          "width": 1062,
+          "height": 1593
         },
         "technical_status": "PASS",
         "errors": []
@@ -304,15 +397,15 @@
       {
         "page": 4,
         "file": ".tmp/article-preview/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50/pdf-pages/page-4.png",
-        "sha256": "88fc120cc8f903f4b96eada6523fa773a49a115d272d5188d7defb6371c2d167",
-        "bytes": 524752,
+        "sha256": "58104b8300fe44f1604084cc53c4dcb0adba1d8294ce8d48b77cdb9e0eed941d",
+        "bytes": 776829,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
           "x": 56,
-          "y": 56,
+          "y": 57,
           "width": 1078,
-          "height": 1594
+          "height": 1593
         },
         "technical_status": "PASS",
         "errors": []
@@ -320,15 +413,79 @@
       {
         "page": 5,
         "file": ".tmp/article-preview/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50/pdf-pages/page-5.png",
-        "sha256": "94743a2dc9222c1458e0ef88ac17b7b454961a39bbd4f574ac20b4ee4734b56f",
-        "bytes": 217483,
+        "sha256": "872c455382ae30e0fd83b39eb29104462000b1a3fda8924a4f6c1f6faefb318b",
+        "bytes": 600818,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
-          "x": 61,
-          "y": 58,
-          "width": 1045,
-          "height": 1592
+          "x": 59,
+          "y": 57,
+          "width": 1067,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 6,
+        "file": ".tmp/article-preview/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50/pdf-pages/page-6.png",
+        "sha256": "736b887838e312cc1da15f225acb4449838f38f1582bc4ca195b33468060b225",
+        "bytes": 858170,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 59,
+          "y": 56,
+          "width": 1067,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 7,
+        "file": ".tmp/article-preview/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50/pdf-pages/page-7.png",
+        "sha256": "53828cd44ab9b15de490cd2d7bdd9fb00c8f0022afa1a8ed568975b9c825102d",
+        "bytes": 285806,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 57,
+          "width": 1054,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 8,
+        "file": ".tmp/article-preview/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50/pdf-pages/page-8.png",
+        "sha256": "21be58b112e116ff8900d04e718c2bdc9ca1d565454de7b72624e2249d40c691",
+        "bytes": 566992,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 49,
+          "y": 51,
+          "width": 1077,
+          "height": 1599
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 9,
+        "file": ".tmp/article-preview/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50/pdf-pages/page-9.png",
+        "sha256": "3e8a6881a235f554c3c42cfe2c9d0c0e05a5b12346ba2180987457d2a40bd2d7",
+        "bytes": 21246,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 57,
+          "width": 596,
+          "height": 1593
         },
         "technical_status": "PASS",
         "errors": []
@@ -336,151 +493,18 @@
     ]
   },
   "visual_review": {
-    "status": "VISUAL_REVIEW_VERIFIED",
-    "reviewed_by": "Codex",
-    "reviewed_at": "2026-10-17T10:46:41.937Z",
-    "review_method": "Ręczne obejrzenie pełnych renderów desktop 1440 px i mobile 390 px, wszystkich wariantów obrazów oraz każdej strony PDF; sprawdzenie zgodności treści, anatomii, sprzętu, tekstu i układu.",
-    "views": {
-      "desktop": {
-        "status": "VERIFIED",
-        "artifact_sha256": "d6df6a25ef6daaddb609c3de031e1010c7c1240617d207589427952c0b241b81",
-        "note": "Pełny render desktop obejrzany: układ jest spójny, bez ucięć, nakładania elementów ani poziomego przepełnienia."
-      },
-      "mobile": {
-        "status": "VERIFIED",
-        "artifact_sha256": "77fe91302978c91542ef50a68494d7c6f282b47693aa73dbe71b43059e67e9ac",
-        "note": "Pełny render mobile obejrzany: tekst, tabele, obrazy i nawigacja mieszczą się w widoku bez ucięć i nakładania."
-      }
-    },
-    "images": [
-      {
-        "placement": "hero",
-        "inventory_sha256": "1a6de79c00f1e1119234b9c696de272216f852ff0b9747eea0db0ab660c30034",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnym kadrze i w kontekście sekcji; temat, proporcje, anatomia oraz sprzęt są wiarygodne i zgodne z artykułem.",
-        "reviewed_by": "Codex",
-        "reviewed_at": "2026-10-17T10:46:41.937Z",
-        "review_method": "Ręczne obejrzenie pełnych renderów desktop 1440 px i mobile 390 px, wszystkich wariantów obrazów oraz każdej strony PDF; sprawdzenie zgodności treści, anatomii, sprzętu, tekstu i układu."
-      },
-      {
-        "placement": "content:2:czym-rozni-sie-kriokomora-od-hbot",
-        "inventory_sha256": "b599a4ef3664b50c93561e315f1a0761387e4d9ad1e27f97f9de0107e73dc0dc",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnym kadrze i w kontekście sekcji; temat, proporcje, anatomia oraz sprzęt są wiarygodne i zgodne z artykułem.",
-        "reviewed_by": "Codex",
-        "reviewed_at": "2026-10-17T10:46:41.937Z",
-        "review_method": "Ręczne obejrzenie pełnych renderów desktop 1440 px i mobile 390 px, wszystkich wariantów obrazów oraz każdej strony PDF; sprawdzenie zgodności treści, anatomii, sprzętu, tekstu i układu."
-      },
-      {
-        "placement": "content:3:czy-kriokomora-rzeczywiscie-przyspiesza-regenera",
-        "inventory_sha256": "34986fd40cec32a3c99e115559b2fb096c4306fcc0a9d2d94f7fb201bfc38260",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnym kadrze i w kontekście sekcji; temat, proporcje, anatomia oraz sprzęt są wiarygodne i zgodne z artykułem.",
-        "reviewed_by": "Codex",
-        "reviewed_at": "2026-10-17T10:46:41.937Z",
-        "review_method": "Ręczne obejrzenie pełnych renderów desktop 1440 px i mobile 390 px, wszystkich wariantów obrazów oraz każdej strony PDF; sprawdzenie zgodności treści, anatomii, sprzętu, tekstu i układu."
-      },
-      {
-        "placement": "content:4:kiedy-hbot-jest-leczeniem-a-kiedy-oferta-wellnes",
-        "inventory_sha256": "e6d42ac193a296555bed94464c426cc6c793be863c6ab1540374f97151289220",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnym kadrze i w kontekście sekcji; temat, proporcje, anatomia oraz sprzęt są wiarygodne i zgodne z artykułem.",
-        "reviewed_by": "Codex",
-        "reviewed_at": "2026-10-17T10:46:41.937Z",
-        "review_method": "Ręczne obejrzenie pełnych renderów desktop 1440 px i mobile 390 px, wszystkich wariantów obrazów oraz każdej strony PDF; sprawdzenie zgodności treści, anatomii, sprzętu, tekstu i układu."
-      },
-      {
-        "placement": "content:5:jak-ocenic-obietnice-kliniki",
-        "inventory_sha256": "622957e2e438041e74e97073f58717767ebdbd520be30a5dad127993f4f5e121",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnym kadrze i w kontekście sekcji; temat, proporcje, anatomia oraz sprzęt są wiarygodne i zgodne z artykułem.",
-        "reviewed_by": "Codex",
-        "reviewed_at": "2026-10-17T10:46:41.937Z",
-        "review_method": "Ręczne obejrzenie pełnych renderów desktop 1440 px i mobile 390 px, wszystkich wariantów obrazów oraz każdej strony PDF; sprawdzenie zgodności treści, anatomii, sprzętu, tekstu i układu."
-      },
-      {
-        "placement": "content:6:kto-powinien-szczegolnie-uwazac",
-        "inventory_sha256": "02ae9934c2176b7927009402024b3a38fcbbafe1417f1ecd685d34c013ca7f99",
-        "status": "VERIFIED",
-        "matches_topic": true,
-        "no_misleading_text_or_logo": true,
-        "anatomy_and_equipment_plausible": true,
-        "embedded_text": {
-          "kind": "NONE"
-        },
-        "note": "Obraz obejrzany w pełnym kadrze i w kontekście sekcji; temat, proporcje, anatomia oraz sprzęt są wiarygodne i zgodne z artykułem.",
-        "reviewed_by": "Codex",
-        "reviewed_at": "2026-10-17T10:46:41.937Z",
-        "review_method": "Ręczne obejrzenie pełnych renderów desktop 1440 px i mobile 390 px, wszystkich wariantów obrazów oraz każdej strony PDF; sprawdzenie zgodności treści, anatomii, sprzętu, tekstu i układu."
-      }
-    ],
-    "pdf_pages": [
-      {
-        "page": 1,
-        "status": "VERIFIED",
-        "artifact_sha256": "59470dbd68ea53b24ffa206df9a130e4779d8860fb3e238d43e2b7315f2741a3",
-        "note": "Strona PDF 1 obejrzana w całości: treść i obrazy są czytelne, bez ucięć, pustych bloków ani błędów składu."
-      },
-      {
-        "page": 2,
-        "status": "VERIFIED",
-        "artifact_sha256": "556c73e4604a71a3d51528f45154e1fcfdc0498983b05a4eae1c3ffafb81b829",
-        "note": "Strona PDF 2 obejrzana w całości: treść i obrazy są czytelne, bez ucięć, pustych bloków ani błędów składu."
-      },
-      {
-        "page": 3,
-        "status": "VERIFIED",
-        "artifact_sha256": "4cd21461b6766bc745caeeb78d5170c0feab590cb3180f18ec6aea326b890ace",
-        "note": "Strona PDF 3 obejrzana w całości: treść i obrazy są czytelne, bez ucięć, pustych bloków ani błędów składu."
-      },
-      {
-        "page": 4,
-        "status": "VERIFIED",
-        "artifact_sha256": "88fc120cc8f903f4b96eada6523fa773a49a115d272d5188d7defb6371c2d167",
-        "note": "Strona PDF 4 obejrzana w całości: treść i obrazy są czytelne, bez ucięć, pustych bloków ani błędów składu."
-      },
-      {
-        "page": 5,
-        "status": "VERIFIED",
-        "artifact_sha256": "94743a2dc9222c1458e0ef88ac17b7b454961a39bbd4f574ac20b4ee4734b56f",
-        "note": "Strona PDF 5 obejrzana w całości: treść i obrazy są czytelne, bez ucięć, pustych bloków ani błędów składu."
-      }
-    ],
+    "status": "NOT_REQUIRED",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_method": null,
+    "views": {},
+    "images": [],
+    "pdf_pages": [],
     "errors": []
   },
   "timing": {
-    "technical_ms": 5282,
-    "review_wait_ms": 326169
+    "technical_ms": 11715,
+    "review_wait_ms": null
   },
   "errors": []
 }

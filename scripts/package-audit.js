@@ -9,7 +9,7 @@ const { spawnSync } = require('node:child_process');
 const { inspectArticlePackage, requiredPlacements } = require('./article-package-intake');
 const { validateArticleEvidence } = require('./lib/article-evidence');
 const { inspectImage } = require('./lib/article-media');
-const { packageIdentity } = require('./lib/package-identity');
+const { packageIdentity, publishedAssetFiles } = require('./lib/package-identity');
 const { warsawIso } = require('./lib/time');
 const { isSupportedCategory } = require('./lib/categories');
 const { SECTION_ROLES } = require('./lib/article-section-contract');
@@ -36,7 +36,7 @@ const ARRAY_FIELD_CONTRACTS = Object.freeze({
   evidence_claims: new Set(['claim', 'location', 'claim_type', 'source_urls']),
   answer_blocks: new Set(['question', 'answer_html']),
   faq_research: new Set(['question', 'source_type', 'source_label', 'source_url', 'research_note', 'checked_at', 'url_status', 'http_status']),
-  image_prompts_v4: new Set(['section_ref', 'filename_base', 'source_file', 'topic', 'technique', 'composition', 'purpose', 'season_and_time', 'mood', 'aspect_ratio', 'prompt_en', 'overlay_text_pl', 'evidence_source_urls', 'requires_exact_data_render', 'negative_prompt', 'alt_pl', 'caption_pl', 'visual_review', 'overlay_claims']),
+  image_prompts_v4: new Set(['published_asset', 'section_ref', 'filename_base', 'source_file', 'topic', 'technique', 'composition', 'purpose', 'season_and_time', 'mood', 'aspect_ratio', 'prompt_en', 'overlay_text_pl', 'evidence_source_urls', 'requires_exact_data_render', 'negative_prompt', 'alt_pl', 'caption_pl', 'visual_review', 'overlay_claims']),
 });
 const NESTED_TEXT_FIELDS = Object.freeze({
   sections: ['title'],
@@ -174,7 +174,7 @@ function imageIssues(article, assetsDir, dependencies = {}) {
   });
   (Array.isArray(article?.image_prompts_v4) ? article.image_prompts_v4 : []).forEach((prompt, index) => {
     const base = String(prompt?.filename_base || '').trim();
-    if (articleSlug && base && base !== articleSlug && !base.startsWith(`${articleSlug}-`)) {
+    if (prompt.published_asset === undefined && articleSlug && base && base !== articleSlug && !base.startsWith(`${articleSlug}-`)) {
       const suggestedBase = `${articleSlug}-${base}`;
       out.push(issue(OWNERS.CODEX, 'IMAGE_CONTRACT', 'IMAGE_FILENAME_OUTSIDE_SLUG', `${base}: filename_base nie należy do sluga ${articleSlug}.`, {
         path: `/image_prompts_v4/${index}/filename_base`,
@@ -206,11 +206,15 @@ function imageDimensionIssues(article, assetsDir, dependencies = {}) {
   const inspect = dependencies.inspectImage || ((file) => inspectImage(file, { technicalOnly: dependencies.technicalOnly === true }));
   for (let index = 0; index < (article.image_prompts_v4 || []).length; index += 1) {
     const prompt = article.image_prompts_v4[index] || {};
-    const base = String(prompt.filename_base || '');
-    if (dependencies.technicalOnly && !IMAGE_BASE_RX.test(base)) continue;
+    let published;
+    try { published = publishedAssetFiles(prompt, dependencies.root || ROOT); }
+    catch (_error) { continue; } // Brak/niebezpieczna ścieżka jest osobnym błędem plików.
+    const base = published?.base || String(prompt.filename_base || '');
+    const directory = published ? path.dirname(published.files.jpg) : assetsDir;
+    if (dependencies.technicalOnly && !published && !IMAGE_BASE_RX.test(base)) continue;
     const metadata = [];
     for (const extension of ['jpg', 'webp', 'avif']) {
-      const file = path.join(assetsDir, `${base}.${extension}`);
+      const file = path.join(directory, `${base}.${extension}`);
       if (!base || !fs.existsSync(file) || (dependencies.technicalOnly && !fs.statSync(file).isFile())) continue;
       try { metadata.push({ extension, ...inspect(file) }); }
       catch (error) {
@@ -343,23 +347,29 @@ function technicalIssues(article, assetsDir, args, dependencies = {}) {
     const index = article.image_prompts_v4.indexOf(prompt);
     const pointer = `/image_prompts_v4/${index}`;
     const base = prompt.filename_base;
+    let published;
+    try { published = publishedAssetFiles(prompt, dependencies.root || ROOT); }
+    catch (error) {
+      add(`${pointer}/published_asset`, 'PUBLISHED_ASSET_INVALID', error.message);
+      return;
+    }
     const placement = prompt.section_ref;
     const section = typeof placement === 'string' ? placement.match(/^sekcja-([1-9]\d*)(?:-obraz-([1-9]\d*))?$/) : null;
     if (placement !== 'hero' && (!section || (section[2] && Number(section[2]) < 2) || (validSections && Number(section[1]) > article.sections.length))) add(`${pointer}/section_ref`, 'IMAGE_PLACEMENT_INVALID', 'Nieprawidłowe odwołanie do sekcji.');
     if (placements.has(placement)) add(`${pointer}/section_ref`, 'IMAGE_PLACEMENT_DUPLICATE', 'Powtórzone miejsce obrazu.');
     placements.add(placement);
-    if (typeof base !== 'string' || !IMAGE_BASE_RX.test(base)) {
+    if (typeof base !== 'string' || !(published ? /^[a-z0-9]+(?:-[a-z0-9]+)*$/ : IMAGE_BASE_RX).test(base)) {
       add(`${pointer}/filename_base`, 'IMAGE_FILENAME_INVALID', 'Nazwa musi być kebab-case, bez ścieżki, zakończona -vN.');
       blocked.push({ check: `${pointer}:files`, status: 'BLOCKED_DEPENDENCY', dependency: `${pointer}/filename_base` });
       return;
     }
-    if (slugValid && !base.startsWith(`${article.slug}-`)) add(`${pointer}/filename_base`, 'IMAGE_FILENAME_OUTSIDE_SLUG', `Nazwa musi zaczynać się od ${article.slug}-.`);
+    if (!published && slugValid && !base.startsWith(`${article.slug}-`)) add(`${pointer}/filename_base`, 'IMAGE_FILENAME_OUTSIDE_SLUG', `Nazwa musi zaczynać się od ${article.slug}-.`);
     if (bases.has(base)) add(`${pointer}/filename_base`, 'IMAGE_FILENAME_DUPLICATE', 'Powtórzona nazwa obrazu.');
     bases.add(base);
     if (prompt.source_file !== `${base}.jpg`) add(`${pointer}/source_file`, 'IMAGE_SOURCE_INVALID', `source_file musi wskazywać ${base}.jpg.`);
     for (const extension of ['jpg', 'webp', 'avif']) {
       const name = `${base}.${extension}`;
-      const file = path.join(assetsDir, name);
+      const file = published ? published.files[extension] : path.join(assetsDir, name);
       if (!fs.existsSync(file) || !fs.statSync(file).isFile()) add(`${pointer}/${extension}`, 'IMAGE_FILE_MISSING', `Brak pliku ${name}.`, OWNERS.ILLUSTRATOR);
     }
   });
@@ -442,7 +452,7 @@ function auditPackage(args, dependencies = {}) {
   if (profile === 'technical') {
     if (Object.keys(dependencies).every((key) => key === 'root')) {
       try {
-        const identity = packageIdentity(file, assetsDir, article);
+        const identity = packageIdentity(file, assetsDir, article, { root: dependencies.root || ROOT });
         const reportFile = path.join(path.resolve(args['report-dir'] || process.env.FITPO50_PACKAGE_AUDIT_DIR || path.join(ROOT, 'data/reports/local/package-audit')), `${identity.hash}.technical.json`);
         const previous = JSON.parse(fs.readFileSync(reportFile, 'utf8'));
         if (previous.profile === 'technical' && previous.exit_code === 0 && previous.validation_identity === technicalAuditIdentity(article, identity.hash, args, dependencies)) {
@@ -463,7 +473,7 @@ function auditPackage(args, dependencies = {}) {
 function finishReport(file, assetsDir, article, issues, blocked, args, dependencies = {}) {
   const technical = args.profile === 'technical';
   let identity = { hash: 'unparseable', entries: [{ path: path.basename(file), sha256: null }] };
-  try { if (article !== undefined && article !== null) identity = packageIdentity(file, assetsDir, article); }
+  try { if (article !== undefined && article !== null) identity = packageIdentity(file, assetsDir, article, { root: dependencies.root || ROOT }); }
   catch (error) {
     if (!technical) throw error;
     issues.push(issue(OWNERS.CODEX, 'PACKAGE_FILES', 'PACKAGE_READ_ENVIRONMENT_FAILURE', error.message || error, { fix: 'Przywróć dostęp do plików paczki i ponów audyt.' }));

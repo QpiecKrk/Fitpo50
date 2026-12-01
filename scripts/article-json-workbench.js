@@ -59,6 +59,7 @@ function allocateOutput(outputDir, slug, keepRevisions = false) {
 function copyMediaPackage(manifest, sourceDir, targetDir) {
   const names = new Set();
   for (const entry of Array.isArray(manifest?.entries) ? manifest.entries : []) {
+    if (entry.published_asset !== undefined) continue;
     if (entry.source_file) names.add(entry.source_file);
     Object.values(entry.variants || {}).forEach((variant) => {
       if (variant?.file) names.add(variant.file);

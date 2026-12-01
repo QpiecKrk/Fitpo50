@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T13:18:46+01:00",
+  "updated_at": "2026-12-01T14:15:10+01:00",
   "items": [
+    {
+      "slug": "kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50",
+      "target_url": "https://fitpo50.pl/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html",
+      "source_urls": [
+        "https://fitpo50.pl/",
+        "https://fitpo50.pl/porady.html",
+        "https://fitpo50.pl/zdrowie.html"
+      ],
+      "sitemap_url": "https://fitpo50.pl/sitemap.xml",
+      "publication_at": "2026-12-01T14:15:10+01:00",
+      "transaction_id": "article-kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50-1796130884967-46593",
+      "status": "READY_AFTER_PUBLICATION"
+    },
     {
       "slug": "ferrytyna-norma-po-50",
       "target_url": "https://fitpo50.pl/ferrytyna-norma-po-50.html",
