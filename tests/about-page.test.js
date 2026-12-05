@@ -34,7 +34,10 @@ test('O mnie: ProfilePage, tożsamość autora, meta oraz mirror są zgodne', ()
   assert.match(html, /<h2>Jak powstają artykuły na FitPo50<\/h2>/);
   assert.equal((html.match(/<li><strong>/g) || []).length, 6);
   assert.match(html, /Pierwszą wersję tekstu przygotowuję z pomocą narzędzi sztucznej inteligencji\./);
-  assert.equal((html.match(/Ważna informacja: nie jestem lekarzem/g) || []).length, 1);
+  assert.equal((html.match(/Ważna informacja: nie jestem lekarzem/g) || []).length, 0);
+  assert.equal((html.match(/Teksty przygotowujemy z pomocą narzędzi AI\./g) || []).length, 1);
+  assert.match(html, /href="o-mnie\.html#jak-powstaja-artykuly"/);
+  assert.match(html, /id="jak-powstaja-artykuly"/);
   assert.ok(!html.includes('<h3>Ważne zastrzeżenie</h3>'));
   assert.match(html, /href="https:\/\/www.instagram.com\/_athletic_body__"/);
 });

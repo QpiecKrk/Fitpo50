@@ -220,7 +220,7 @@
 
     <div class="site-footer-bento__bottom">
       <p class="site-footer-bento__copy">\xA9 2026 FitPo50 | <a href="polityka-prywatnosci.html">Polityka Prywatno\u015Bci i Cookies</a></p>
-      <p class="site-footer-bento__note">Wa\u017Cna informacja: nie jestem lekarzem. Tre\u015Bci na stronie maj\u0105 charakter edukacyjny i informacyjny, nie zast\u0119puj\u0105 konsultacji medycznej ani indywidualnych zalece\u0144 specjalisty.</p>
+      <p class="site-footer-bento__note">Teksty przygotowujemy z pomoc\u0105 narz\u0119dzi AI. Fakty sprawdzamy w podanych \u017Ar\xF3d\u0142ach, a ka\u017Cdy tekst przed publikacj\u0105 czyta i zatwierdza w\u0142a\u015Bciciel serwisu. Artyku\u0142y nie zast\u0119puj\u0105 porady lekarza. <a href="o-mnie.html#jak-powstaja-artykuly">Jak powstaj\u0105 artyku\u0142y</a></p>
     </div>
   `;
     const shell = document.querySelector(".shell");

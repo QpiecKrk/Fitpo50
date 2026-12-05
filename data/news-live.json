@@ -1,7 +1,142 @@
 {
     "version": 1,
-    "updatedAt": "2026-11-07T22:41:27+00:00",
+    "updatedAt": "2026-12-05T07:23:42+00:00",
     "items": [
+        {
+            "id": "news_aa8fc0ada3fb",
+            "title": "AI przewidzi ryzyko zawału nawet 10 lat wcześniej",
+            "content_html": "<strong class=\"news-text-strong-black\" style=\"font-family: var(--font-body); font-size: 0.97rem;\"><p style=\"color: rgb(0, 0, 0); font-size: medium; display: inline !important;\"><strong>Sztuczna inteligencja </strong><span class=\"news-text-tone--4\">może wykrywać zagrożenie zawałem serca</span><strong> na wiele lat przed jego wystąpieniem. Technologia </strong><span class=\"news-text-tone--1\">CaRi-Heart</span><strong>, opracowana przez naukowców z Uniwersytetu Oksfordzkiego, została rekomendowana do stosowania w brytyjskiej służbie zdrowia NHS.</strong></p></strong><br><strong class=\"news-text-strong-black\"><p></p></strong><p><span>System analizuje obrazy </span><span class=\"news-text-tone--4\">tomografii</span><span> komputerowej tętnic wieńcowych, wykrywając subtelne oznaki stanu zapalnego, których nie widać podczas standardowej oceny badania.</span><br></p><p>W badaniu obejmującym ponad <span class=\"news-text-tone--3\">40 tysięcy pacjentów</span> wykazano, że analiza tych zmian pomaga dokładniej przewidywać ryzyko poważnych zdarzeń sercowych.</p><strong class=\"news-text-strong-black\"><p><strong>Co to oznacza dla osób po 50. roku życia?</strong></p><p></p></strong><p><span>Nowa technologia może pomóc <a href=\"mira-ai-agent-sor-lepszy-od-lekarzy.html\">lekarzom</a> wcześniej identyfikować osoby zagrożone zawałem i odpowiednio dobierać leczenie, </span><span class=\"news-text-tone--1\">zanim</span><span> pojawią się poważne objawy. A</span><span class=\"news-text-tone--3\">I nie przewiduje dokładnej daty zawału</span><span>, lecz szacuje ryzyko jego wystąpienia w ciągu 10 lat.</span><br></p>",
+            "status": "published",
+            "sort_order": 1,
+            "image_base": "news_20261203_061210_60bbf4f1",
+            "image_alt": "Sztuczna inteligencja analizuje obraz serca i tętnic wieńcowych, wykrywając oznaki miażdżycy i ryzyko zawału serca.",
+            "image_hashes": {
+                "jpg": "0e24c0bf1124683bf18e59b5631879892e29a879",
+                "webp": "57b1ecf55c48e7a8b19727b42b76f464b832b3bb",
+                "avif": "63c30d5ab1c4f62190053e3230db17f8d1029565"
+            },
+            "sources": [
+                {
+                    "label": "The Lancet",
+                    "url": "https://pubmed.ncbi.nlm.nih.gov/38823406/?utm_source=chatgpt.com"
+                },
+                {
+                    "label": "University of Oxford",
+                    "url": "https://www.ox.ac.uk/news/2026-12-02-ai-technology-that-predicts-heart-attack-risk-approved-for-nhs-use"
+                }
+            ],
+            "created_at": "2026-12-03T06:12:10+00:00",
+            "updated_at": "2026-12-03T06:12:14+00:00",
+            "published_at": "2026-12-03T06:12:14+00:00"
+        },
+        {
+            "id": "news_5812cef9594c",
+            "title": "Sztuczna inteligencja wykrywa raka trzustki ponad rok przed diagnozą!",
+            "content_html": "<strong><p><strong>Naukowcy z amerykańskiej Mayo Clinic opracowali system sztucznej inteligencji, który potrafi rozpoznać subtelne sygnały raka trzustki na długo przed pojawieniem się zmian widocznych dla lekarzy. To ważny krok w kierunku wcześniejszego wykrywania jednego z najgroźniejszych nowotworów.</strong></p><p></p></strong><p><span>System o nazwie </span><span class=\"news-text-tone--1\">REDMOD</span><span> analizuje obrazy tomografii komputerowej, wykrywając niewidoczne dla ludzkiego oka zmiany w strukturze trzustki.</span><br></p><p>W badaniu obejmującym <strong>1462</strong> obrazy tomografii komputerowej algorytm osiągnął <span class=\"news-text-tone--1\"><strong>73% czułości</strong></span>, podczas gdy doświadczeni radiolodzy uzyskali około 39%.</p><p>Co szczególnie istotne, sztuczna inteligencja rozpoznawała sygnały choroby średnio <span class=\"news-text-tone--1\"><strong>475 dni przed oficjalną diagnozą</strong></span>, a w niektórych przypadkach nawet około trzech lat wcześniej.</p><p><strong>Co to oznacza dla osób po 50. roku życia?</strong><br></p><p><span>Rak trzustki</span> często rozwija się bez wyraźnych objawów, dlatego bywa wykrywany zbyt późno. Nowa technologia może w przyszłości pomóc lekarzom identyfikować chorobę na etapie, kiedy szanse skutecznego leczenia są większe.</p><p>Na razie <span class=\"news-text-tone--1\">REDMOD</span> pozostaje narzędziem badawczym. Konieczne są dalsze badania kliniczne, które potwierdzą jego skuteczność i bezpieczeństwo w codziennej <a href=\"ai-w-diagnostyce-i-lekach-na-raka.html\">diagnostyce</a>.</p>",
+            "status": "published",
+            "sort_order": 1,
+            "image_base": "news_20261112_072521_b499dd28",
+            "image_alt": "ai-wykrywa-raka-trzustki-wczesniej",
+            "image_hashes": {
+                "jpg": "826bbb1db30e02850cedc9bf4cfd24ec51468e5f",
+                "webp": "0b6947dea84462d406b9886e1456493a98d70587",
+                "avif": "c08063bfea921a14d46f34504fbaa88e4202b5cb"
+            },
+            "sources": [
+                {
+                    "label": "BMJ – Gut",
+                    "url": "https://gut.bmj.com/content/early/2026/04/22/gutjnl-2025-337266?utm_source=chatgpt.com"
+                },
+                {
+                    "label": "Mayo Clinic",
+                    "url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-ai-detects-pancreatic-cancer-up-to-3-years-before-diagnosis-in-landmark-validation-study/?utm_source=chatgpt.com"
+                }
+            ],
+            "created_at": "2026-11-12T07:25:21+00:00",
+            "updated_at": "2026-12-01T21:49:12+00:00",
+            "published_at": "2026-12-01T21:49:12+00:00"
+        },
+        {
+            "id": "news_f31eabdcccc1",
+            "title": "Zastrzyk zamiast operacji kręgosłupa? Nowy żel daje nadzieję",
+            "content_html": "<p><strong class=\"news-text-strong-black\">Amerykańscy naukowcy opracowali specjalny żel, który można wstrzyknąć bezpośrednio do zużytego krążka międzykręgowego. Pierwsze badania kliniczne wykazały znaczną redukcję przewlekłego bólu pleców, utrzymującą się przez co najmniej rok.</strong><br></p><p>Preparat <span class=\"news-text-tone--2\">Hydrafil</span>, opracowany przez firmę ReGelTec, jest podawany przez cienką igłę. Początkowo ma płynną konsystencję, a po ostygnięciu do temperatury ciała tworzy elastyczny, uwodniony <span class=\"news-text-tone--2\">implant</span>.</p><p>Jego zadaniem jest uzupełnienie objętości zwyrodniałego dysku i poprawa amortyzacji między kręgami.</p><p><strong class=\"news-text-strong-black\"><a href=\"suplementy-po-50-tce-kompletny-przewodnik.html\">Wyniki badań</a> są obiecujące</strong><strong>.</strong> W grupie <span class=\"news-text-tone--1\">60 pacjentów</span> średnie nasilenie bólu spadło z <span class=\"news-text-tone--3\">7,3 do 2,1 </span>punktu w dziesięciostopniowej skali po 12 miesiącach. Uczestnicy zgłaszali również wyraźną poprawę codziennego funkcjonowania.</p><p><strong class=\"news-text-strong-black\">Co to oznacza dla osób po 50. roku życia?</strong><br></p><p>Zwyrodnienie krążków międzykręgowych jest częstym problemem wraz z wiekiem. <span class=\"news-text-tone--2\">Hydrafil</span> może w przyszłości stać się małoinwazyjną alternatywą dla części <span class=\"news-text-tone--3\">operacji kręgosłupa</span>.</p><p>Naukowcy zachowują jednak ostrożność. Dotychczasowe badanie było niewielkie i nie obejmowało grupy kontrolnej. Wystąpiły też powikłania związane z przemieszczeniem implantu.</p><p>Obecnie prowadzone jest większe badanie kliniczne, które ma potwierdzić skuteczność i bezpieczeństwo metody. <strong class=\"news-text-strong-black\"><span class=\"news-text-tone--2\">Hydrafil</span><strong> nie ma jeszcze dopuszczenia FDA do rutynowego stosowania w USA.</strong></strong></p>",
+            "status": "published",
+            "sort_order": 1,
+            "image_base": "news_20261121_055958_bab2f4a3",
+            "image_alt": "hydrafil-zel-na-zwyrodnienie-kregoslupa",
+            "image_hashes": {
+                "jpg": "4bd7ec16a046776f545e2bbeef9480259d97f3d8",
+                "webp": "16a656c9fe99e2d08497c296026f5a1442ade447",
+                "avif": "289aebba89d43650c6d847e364056e912df724b1"
+            },
+            "sources": [
+                {
+                    "label": "Pain Physician",
+                    "url": "https://pubmed.ncbi.nlm.nih.gov/41481877/?utm_source=chatgpt.com"
+                },
+                {
+                    "label": "ClinicalTrials.gov",
+                    "url": "https://clinicaltrials.gov/study/NCT06011551?utm_source=chatgpt.com"
+                }
+            ],
+            "created_at": "2026-11-21T05:59:57+00:00",
+            "updated_at": "2026-11-21T06:00:04+00:00",
+            "published_at": "2026-11-21T06:00:04+00:00"
+        },
+        {
+            "id": "news_c89081170cc0",
+            "title": "Rak prostaty bez operacji? 91% pacjentów bez nawrotu po 8 latach",
+            "content_html": "<p><strong>Zaledwie pięć zabiegów radioterapii może skutecznie kontrolować raka prostaty przez wiele lat, bez konieczności chirurgicznego usuwania gruczołu. Tak wynika z najnowszej analizy brytyjskiego badania klinicznego PACE-A.</strong><br></p><p>Naukowcy obserwowali <span class=\"news-text-tone--1\">123</span> mężczyzn z miejscowym rakiem prostaty o niskim lub pośrednim ryzyku. Część pacjentów poddano operacji, a pozostali otrzymali pięć precyzyjnych sesji radioterapii stereotaktycznej (<span class=\"news-text-tone--1\">SBRT</span>) w ciągu jednego lub dwóch tygodni.</p><p><strong>Po ośmiu latach 91,2% pacjentów leczonych radioterapią pozostawało bez oznak nawrotu lub progresji choroby. </strong></p><p>W grupie operowanej odsetek ten wyniósł <span class=\"news-text-tone--1\">83,7%</span>. Różnica nie była jednak statystycznie istotna.</p><p>Istotną zaletą radioterapii okazało się <span class=\"news-text-tone--2\">mniejsze ryzyko nietrzymania moczu i zaburzeń funkcji seksualnych</span>. Leczenie mogło jednak częściej powodować dolegliwości jelitowe.</p><p><strong>Co to oznacza dla mężczyzn po 50. roku życia?</strong><br></p><p>Precyzyjna radioterapia jest ważną alternatywą dla operacji u odpowiednio zakwalifikowanych pacjentów. Nie jest metodą eksperymentalną, choć przedstawione wyniki długoterminowe wymagają dalszego potwierdzenia. Wybór leczenia zależy od stopnia zaawansowania nowotworu, jego agresywności i indywidualnej sytuacji <a href=\"ai-w-medycynie-czy-naprawde-pomaga-pacjentom-fakty-badania.html\">pacjenta</a>.</p>",
+            "status": "published",
+            "sort_order": 1,
+            "image_base": "news_20261110_003210_242cc123",
+            "image_alt": "rak-prostaty-bez-operacji-radioterapia",
+            "image_hashes": {
+                "jpg": "7a169e5a489b3a7211d695ece650fddf56a72391",
+                "webp": "40ae0ef08cfa80c1d0f4e8548e5ae3edfddd92db",
+                "avif": "834e3dd8481325d3cb57dcd0426400a37a510d3f"
+            },
+            "sources": [
+                {
+                    "label": "Institute of Cancer Research",
+                    "url": "https://www.icr.ac.uk/about-us/icr-news/detail/radiotherapy--comparable--to-surgery-for-certain-prostate-cancer-patients?utm_source=chatgpt.com"
+                },
+                {
+                    "label": "European Urology",
+                    "url": "https://pubmed.ncbi.nlm.nih.gov/39266383/?utm_source=chatgpt.com"
+                }
+            ],
+            "created_at": "2026-11-10T00:32:09+00:00",
+            "updated_at": "2026-11-15T00:54:37+00:00",
+            "published_at": "2026-11-15T00:54:37+00:00"
+        },
+        {
+            "id": "news_36419f38f39c",
+            "title": "Miażdżycę można częściowo cofnąć? Blaszki zmniejszyły się o 21%",
+            "content_html": "<p><strong class=\"news-text-strong-black\">Nowe badanie opublikowane w prestiżowym czasopiśmie „JAMA Cardiology” przynosi obiecujące wiadomości dla osób z miażdżycą. Intensywne obniżanie cholesterolu LDL może nie tylko zatrzymać rozwój choroby, ale również zmniejszyć już istniejące blaszki miażdżycowe.</strong><br></p><p>W badaniu <span class=\"news-text-tone--1\">FLOWPROMOTE</span> uczestniczyły 104 osoby z chorobą wieńcową, średnio w wieku 64 lat. Naukowcy porównali dwa sposoby leczenia: samą atorwastatynę oraz połączenie <span class=\"news-text-tone--2\">rosuwastatyny z ezetymibem</span>.</p><p><strong class=\"news-text-strong-black\">Wyniki po 18 miesiącach okazały się imponujące:</strong><br></p><ul><li><p>Objętość blaszek miażdżycowych zmniejszyła się średnio o <strong><strong>21,1%</strong></strong> przy terapii dwoma lekami, wobec 13,6% przy stosowaniu samej atorwastatyny.</p></li><li><p><a href=\"centrum-cholesterolu-po-50.html\">Cholesterol</a> LDL spadł odpowiednio o <strong>65% i 38%.</strong></p></li><li><p>Zmniejszenie objętości blaszek zaobserwowano u około 90% pacjentów przyjmujących dwa leki.</p></li></ul><p><strong class=\"news-text-strong-black\">Co to oznacza dla osób po 50. roku życia?</strong><br></p><p>Wyniki pokazują, że miażdżyca nie zawsze jest procesem <span class=\"news-text-tone--4\">nieodwracalnym</span>. Nawet istniejące zmiany w tętnicach mogą częściowo się cofać, jeśli cholesterol LDL zostanie odpowiednio obniżony.</p><p>Naukowcy podkreślają jednak, że badanie było niewielkie i nie wykazało jeszcze, czy większe zmniejszenie blaszek oznacza mniej zawałów i udarów. Leczenie zawsze powinno być dobierane indywidualnie przez lekarza.</p>",
+            "status": "published",
+            "sort_order": 1,
+            "image_base": "news_20261110_002732_adedc340",
+            "image_alt": "- Zmniejszenie blaszki miażdżycowej w tętnicy wieńcowej – ilustracja przed i po leczeniu.",
+            "image_hashes": {
+                "jpg": "f8cd133432dabc76a75f6c119a36ed67f2f0deef",
+                "webp": "a2fb16bebbd3d39ba2b4aa234979d8302c778866",
+                "avif": "bde595dc7c37fb7a9b9577d5ec562dab9f2e8996"
+            },
+            "sources": [
+                {
+                    "label": "JAMA Cardiology",
+                    "url": "https://jamanetwork.com/journals/jamacardiology/article-abstract/2856138?utm_source=chatgpt.com"
+                },
+                {
+                    "label": "PubMed",
+                    "url": "https://pubmed.ncbi.nlm.nih.gov/42961412/?utm_source=chatgpt.com"
+                }
+            ],
+            "created_at": "2026-11-10T00:27:32+00:00",
+            "updated_at": "2026-11-14T09:39:45+00:00",
+            "published_at": "2026-11-14T09:39:45+00:00"
+        },
         {
             "id": "news_d06c9ba9d664",
             "title": "Dlaczego statyny powodują bóle mięśni? Naukowcy odkryli możliwą przyczynę",

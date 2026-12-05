@@ -62,7 +62,6 @@ const FOOTER_EXCEPTION_FILES = Object.freeze({
   legacyEntity: new Set([
     'jak-czytac-etykiety-sklad-produktow-e-numery-inci.html',
     'lektyny-szczawiany-fityniany-czy-sa-grozne-po-50.html',
-    'peptydy-co-to-jest-rodzaje-bezpieczenstwo-po-50.html',
     'trening-silowy-eliksir-mlodosci-po-50.html',
   ]),
   mity: new Set(['mity.html']),
@@ -177,6 +176,7 @@ function navigationOf(html) {
   const desktopBlock = elementByClass(html, 'nav', 'menu');
   const mobileBlock = elementByClass(html, 'nav', 'bottom-nav');
   const footerBlock = elementByClass(html, 'footer', 'site-footer-bento');
+  const footerNote = elementByClass(footerBlock, 'p', 'site-footer-bento__note');
   const toolHeaderBlock = elementByClass(html, 'header', 'tools-topbar');
   const topicCenterBlock = elementByClass(html, 'nav', 'hub-nav');
   const phenoHeaderBlock = elementByClass(html, 'header', 'pheno-topbar');
@@ -189,7 +189,8 @@ function navigationOf(html) {
     phenoHeaderBlock,
     desktop: anchors(desktopBlock),
     mobile: anchors(mobileBlock),
-    footer: anchors(footerBlock),
+    footer: anchors(footerNote ? footerBlock.replace(footerNote, '') : footerBlock),
+    footerNote: anchors(footerNote),
     toolHeader: anchors(toolHeaderBlock),
     topicCenter: anchors(topicCenterBlock),
     phenoHeader: anchors(phenoHeaderBlock),
@@ -320,7 +321,7 @@ function pageIssues(root, file, html) {
     issues.push(`${file}: stopka odbiega od dozwolonego wariantu ${footerVariant}`);
   }
 
-  for (const item of [...nav.desktop, ...nav.mobile, ...nav.footer, ...nav.toolHeader, ...nav.topicCenter, ...nav.phenoHeader]) {
+  for (const item of [...nav.desktop, ...nav.mobile, ...nav.footer, ...nav.footerNote, ...nav.toolHeader, ...nav.topicCenter, ...nav.phenoHeader]) {
     const retired = retiredPath(item.href);
     if (retired) issues.push(`${file}: link do wycofanego adresu ${retired}`);
     const target = localTarget(file, item.href);
@@ -384,6 +385,7 @@ test('każda publiczna strona ma zgodną, niepogorszoną nawigację w źródle i
         desktop: normalizedItems(file, sourceNav.desktop),
         mobile: normalizedItems(file, sourceNav.mobile),
         footer: normalizedItems(file, sourceNav.footer),
+        footerNote: normalizedItems(file, sourceNav.footerNote),
         toolHeader: normalizedItems(file, sourceNav.toolHeader),
         topicCenter: normalizedItems(file, sourceNav.topicCenter),
         phenoHeader: normalizedItems(file, sourceNav.phenoHeader),
@@ -392,6 +394,7 @@ test('każda publiczna strona ma zgodną, niepogorszoną nawigację w źródle i
         desktop: normalizedItems(file, siteNav.desktop),
         mobile: normalizedItems(file, siteNav.mobile),
         footer: normalizedItems(file, siteNav.footer),
+        footerNote: normalizedItems(file, siteNav.footerNote),
         toolHeader: normalizedItems(file, siteNav.toolHeader),
         topicCenter: normalizedItems(file, siteNav.topicCenter),
         phenoHeader: normalizedItems(file, siteNav.phenoHeader),

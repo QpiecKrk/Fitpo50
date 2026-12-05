@@ -14,6 +14,7 @@ const ADMIN_TESTS = new Set([
 ]);
 // Jawna mapa mechanizmów i ich regresji. Nie wnioskujemy z prefiksu article-*.
 const MODULES = [
+  { files: ['scripts/build-preview-hubs.js'], scope: 'articles', tests: ['tests/topic-center-pipeline.test.js', 'tests/navigation-contract.test.js'] },
   { files: ['o-mnie.html', '_site/o-mnie.html'], scope: 'articles', tests: ['tests/about-page.test.js'] },
   { files: ['.github/workflows/cwv-nightly.yml'], tests: ['tests/workflow-reliability.test.js'] },
   { files: ['scripts/lib/change-scope.js', 'scripts/run-all-prepush.js'], tests: ['tests/prepush-concurrency.test.js', 'tests/prepush-release-guardrails.test.js', 'tests/release-scope.test.js', 'tests/validation-reuse.test.js'] },
@@ -51,7 +52,7 @@ const MODULE_BY_FILE = new Map(MODULES.flatMap((module) => module.files.map((fil
 const KNOWN_PIPELINE_TESTS = new Set(MODULES.flatMap((module) => module.tests));
 const PIPELINE_ONLY_FILES = new Set(MODULES.filter((module) => module.scope !== 'news').flatMap((module) => module.files));
 const NEWS_CODE = new Set(MODULES.filter((module) => module.scope === 'news').flatMap((module) => module.files));
-const SHARED_PUBLIC_FILES = new Set(['.htaccess', 'robots.txt', 'style.css']);
+const SHARED_PUBLIC_FILES = new Set(['.htaccess', 'robots.txt', 'style.css', 'src/footer.ts', 'dist/footer.js']);
 const ARTICLE_WIDE_FILES = new Set(['article-template-bento.html', 'article.css']);
 
 function normalize(file) {
