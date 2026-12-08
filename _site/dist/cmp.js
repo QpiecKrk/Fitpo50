@@ -1,1 +1,403 @@
-"use strict";(()=>{const n="fitpo50_cookie_consent_v1",t="G-S21SKTVM7K",e="AW-18108612630",a=`https://www.googletagmanager.com/gtag/js?id=${t}`,o=window.location.hostname.toLowerCase(),c="localhost"===o||"127.0.0.1"===o||"::1"===o||o.endsWith(".local"),i=n=>{const a=window;a[`ga-disable-${t}`]=n,a[`ga-disable-${e}`]=n};c&&(i(!0),console.log("FitPo50: Środowisko lokalne wykryte. Śledzenie Google Analytics zostało zablokowane."));const p=window,r="fitpo50-cmp-style";if(!document.getElementById(r)){const n=document.createElement("style");n.id=r,n.textContent='\n      :root {\n        --cmp-bg: #fbf7f0;\n        --cmp-border: #d7cebf;\n        --cmp-text: #1f2b45;\n        --cmp-muted: #34415d;\n        --cmp-primary: #2f6f99;\n        --cmp-accent: #b86b4f;\n        --cmp-btn-text: #ffffff;\n        --cmp-shadow: 0 12px 26px rgba(31, 43, 69, 0.16);\n      }\n\n      html.night-shell {\n        --cmp-bg: #0f1623;\n        --cmp-border: #2a3a55;\n        --cmp-text: #e8eefb;\n        --cmp-muted: #c8d4ec;\n        --cmp-primary: #4d84b2;\n        --cmp-accent: #c27a59;\n        --cmp-shadow: 0 14px 30px rgba(3, 8, 16, 0.54);\n      }\n\n      .cmp-banner {\n        position: fixed;\n        left: 50%;\n        bottom: max(10px, env(safe-area-inset-bottom));\n        transform: translateX(-50%);\n        width: min(980px, calc(100% - 16px));\n        z-index: 9999;\n        display: grid;\n        gap: 8px;\n        background: var(--cmp-bg);\n        border: 1px solid var(--cmp-border);\n        border-radius: 12px;\n        box-shadow: var(--cmp-shadow);\n        padding: 8px;\n        color: var(--cmp-text);\n        font-family: "Work Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;\n      }\n\n      .cmp-banner[hidden] { display: none !important; }\n\n      .cmp-row {\n        display: flex;\n        align-items: center;\n        justify-content: space-between;\n        gap: 8px;\n        min-width: 0;\n      }\n\n      .cmp-text {\n        margin: 0;\n        font-size: 0.86rem;\n        line-height: 1.25;\n        color: var(--cmp-muted);\n        min-width: 0;\n      }\n\n      .cmp-text strong { color: var(--cmp-text); }\n\n      .cmp-actions {\n        display: flex;\n        align-items: center;\n        gap: 6px;\n        flex-shrink: 0;\n      }\n\n      .cmp-btn {\n        border: 1px solid transparent;\n        border-radius: 999px;\n        font-size: 0.77rem;\n        font-weight: 700;\n        line-height: 1;\n        padding: 8px 12px;\n        cursor: pointer;\n        white-space: nowrap;\n        transition: transform 0.16s ease, filter 0.16s ease;\n      }\n\n      .cmp-btn:hover { transform: translateY(-1px); filter: brightness(1.02); }\n      .cmp-btn:focus-visible {\n        outline: 2px solid #7ca0bf;\n        outline-offset: 2px;\n      }\n\n      .cmp-btn--accept {\n        background: var(--cmp-primary);\n        color: var(--cmp-btn-text);\n      }\n\n      .cmp-btn--reject {\n        background: transparent;\n        color: var(--cmp-text);\n        border-color: var(--cmp-border);\n      }\n\n      .cmp-btn--settings {\n        background: #f0e3db;\n        color: var(--cmp-text);\n        border-color: #d8b09f;\n      }\n\n      .cmp-panel {\n        border-top: 1px solid var(--cmp-border);\n        padding-top: 8px;\n        display: grid;\n        gap: 8px;\n      }\n\n      .cmp-panel[hidden] { display: none !important; }\n\n      .cmp-option {\n        display: flex;\n        align-items: center;\n        justify-content: space-between;\n        gap: 8px;\n      }\n\n      .cmp-option__label {\n        margin: 0;\n        font-size: 0.82rem;\n        color: var(--cmp-muted);\n      }\n\n      .cmp-option__label strong {\n        display: block;\n        color: var(--cmp-text);\n        font-size: 0.84rem;\n        margin-bottom: 2px;\n      }\n\n      .cmp-toggle {\n        appearance: none;\n        position: relative;\n        width: 42px;\n        height: 24px;\n        border-radius: 999px;\n        background: #c6cddb;\n        border: 1px solid var(--cmp-border);\n        cursor: pointer;\n        transition: background 0.2s ease;\n      }\n\n      .cmp-toggle::after {\n        content: "";\n        position: absolute;\n        top: 2px;\n        left: 2px;\n        width: 18px;\n        height: 18px;\n        border-radius: 50%;\n        background: #fff;\n        transition: transform 0.2s ease;\n      }\n\n      .cmp-toggle:checked {\n        background: #5a8fb8;\n      }\n\n      .cmp-toggle:checked::after {\n        transform: translateX(18px);\n      }\n\n      .cmp-toggle[disabled] {\n        cursor: not-allowed;\n        opacity: 0.75;\n      }\n\n      .cmp-panel__footer {\n        display: flex;\n        justify-content: flex-end;\n      }\n\n      @media (max-width: 820px) {\n        .cmp-banner {\n          width: calc(100% - 12px);\n          bottom: max(8px, env(safe-area-inset-bottom));\n          border-radius: 11px;\n          padding: 8px;\n        }\n\n        .cmp-row {\n          flex-direction: column;\n          align-items: stretch;\n          gap: 7px;\n        }\n\n        .cmp-actions {\n          width: 100%;\n          display: grid;\n          grid-template-columns: repeat(3, minmax(0, 1fr));\n          gap: 6px;\n        }\n\n        .cmp-btn {\n          width: 100%;\n          text-align: center;\n          padding: 9px 8px;\n        }\n      }\n    ',document.head.appendChild(n)}let s=(n=>{if(!n)return null;try{const t=JSON.parse(n);return"boolean"!=typeof t.analytics||"boolean"!=typeof t.marketing?null:{necessary:!0,analytics:t.analytics,marketing:t.marketing,updatedAt:"string"==typeof t.updatedAt?t.updatedAt:""}}catch(n){return null}})(localStorage.getItem(n));const d=()=>Boolean(null==s?void 0:s.analytics),l=()=>Boolean(null==s?void 0:s.marketing),m=()=>d()||l(),g=()=>{"function"==typeof p.gtag&&(d()&&p.gtag("config",t),l()&&p.gtag("config",e))},b=()=>{if(c)return;if(!m())return;if(i(!1),window.dataLayer=window.dataLayer||[],"function"!=typeof p.gtag&&(p.gtag=function(...n){var t;null==(t=window.dataLayer)||t.push(n)}),p.__fitpo50GtagBootstrapped||"function"!=typeof p.gtag||(p.gtag("js",new Date),p.__fitpo50GtagBootstrapped=!0),p.__fitpo50AnalyticsInjected)return void g();if(p.__fitpo50AnalyticsInjected=!0,document.querySelector(`script[src*="googletagmanager.com/gtag/js?id=${t}"]`))return void g();const n=document.createElement("script");n.async=!0,n.src=a,n.onload=()=>{g()},document.head.appendChild(n)};if(!p.__fitpo50CmpPatched){p.__fitpo50CmpPatched=!0;const n=n=>n instanceof HTMLScriptElement&&"string"==typeof n.src&&n.src.includes("googletagmanager.com/gtag/js")&&(c||!m()),t=Node.prototype.appendChild;Node.prototype.appendChild=function(e){return n(e)?e:t.call(this,e)};const e=Node.prototype.insertBefore;Node.prototype.insertBefore=function(t,a){return n(t)?t:e.call(this,t,a)}}if(s)return p.FitPo50Consent=s,void b();const u=document.createElement("aside");u.className="cmp-banner",u.setAttribute("role","dialog"),u.setAttribute("aria-label","Ustawienia plików cookies"),u.innerHTML='\n    <div class="cmp-row">\n      <p class="cmp-text"><strong>Cookies</strong>: używamy ich do działania strony, analityki i treści dopasowanych do Ciebie.</p>\n      <div class="cmp-actions">\n        <button type="button" class="cmp-btn cmp-btn--accept" data-cmp-action="accept">Akceptuję</button>\n        <button type="button" class="cmp-btn cmp-btn--reject" data-cmp-action="reject">Odrzucam</button>\n        <button type="button" class="cmp-btn cmp-btn--settings" data-cmp-action="toggle-settings" aria-expanded="false">Ustawienia</button>\n      </div>\n    </div>\n    <div class="cmp-panel" data-cmp-panel hidden>\n      <div class="cmp-option">\n        <p class="cmp-option__label"><strong>Niezbędne</strong>Zawsze aktywne - wymagane do działania strony.</p>\n        <input class="cmp-toggle" type="checkbox" checked disabled aria-label="Niezbędne cookies">\n      </div>\n      <div class="cmp-option">\n        <p class="cmp-option__label"><strong>Analityczne</strong>Pomagają mierzyć użycie strony i poprawiać wygodę.</p>\n        <input class="cmp-toggle" type="checkbox" data-cmp-consent="analytics" aria-label="Analityczne cookies">\n      </div>\n      <div class="cmp-option">\n        <p class="cmp-option__label"><strong>Marketingowe</strong>Pozwalają dopasować komunikację i kampanie.</p>\n        <input class="cmp-toggle" type="checkbox" data-cmp-consent="marketing" aria-label="Marketingowe cookies">\n      </div>\n      <div class="cmp-panel__footer">\n        <button type="button" class="cmp-btn cmp-btn--accept" data-cmp-action="save-selected">Zapisz wybór</button>\n      </div>\n    </div>\n  ';const f=u.querySelector("[data-cmp-panel]"),y=u.querySelector('[data-cmp-action="toggle-settings"]'),x=u.querySelector('[data-cmp-consent="analytics"]'),h=u.querySelector('[data-cmp-consent="marketing"]'),w=(t,e)=>{(t=>{s=t,localStorage.setItem(n,JSON.stringify(t)),p.FitPo50Consent=t,m()||i(!0),window.dispatchEvent(new CustomEvent("fitpo50:consent-updated",{detail:t})),b()})({necessary:!0,analytics:t,marketing:e,updatedAt:(new Date).toISOString()}),u.hidden=!0,u.remove()};u.addEventListener("click",n=>{var t;const e=n.target,a=null==(t=null==e?void 0:e.closest("[data-cmp-action]"))?void 0:t.dataset.cmpAction;if(a)if("accept"!==a)if("reject"!==a){if("toggle-settings"===a){if(!f||!y)return;const n="true"===y.getAttribute("aria-expanded");return y.setAttribute("aria-expanded",String(!n)),void(f.hidden=n)}"save-selected"===a&&w(Boolean(null==x?void 0:x.checked),Boolean(null==h?void 0:h.checked))}else w(!1,!1);else w(!0,!0)}),document.body.appendChild(u)})();
+"use strict";
+(() => {
+  (() => {
+    const STORAGE_KEY = "fitpo50_cookie_consent_v1";
+    const GA_ID = "G-S21SKTVM7K";
+    const ADS_ID = "AW-18108612630";
+    const GA_SRC = `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
+    const host = window.location.hostname.toLowerCase();
+    const isLocal = host === "localhost" || host === "127.0.0.1" || host === "::1" || host.endsWith(".local");
+    const setGoogleTrackingDisabled = (disabled) => {
+      const flags = window;
+      flags[`ga-disable-${GA_ID}`] = disabled;
+      flags[`ga-disable-${ADS_ID}`] = disabled;
+    };
+    if (isLocal) {
+      setGoogleTrackingDisabled(true);
+      console.log("FitPo50: \u015Arodowisko lokalne wykryte. \u015Aledzenie Google Analytics zosta\u0142o zablokowane.");
+    }
+    const win = window;
+    const styleId = "fitpo50-cmp-style";
+    if (!document.getElementById(styleId)) {
+      const style = document.createElement("style");
+      style.id = styleId;
+      style.textContent = `
+      :root {
+        --cmp-bg: #fbf7f0;
+        --cmp-border: #d7cebf;
+        --cmp-text: #1f2b45;
+        --cmp-muted: #34415d;
+        --cmp-primary: #2f6f99;
+        --cmp-accent: #b86b4f;
+        --cmp-btn-text: #ffffff;
+        --cmp-shadow: 0 12px 26px rgba(31, 43, 69, 0.16);
+      }
+
+      html.night-shell {
+        --cmp-bg: #0f1623;
+        --cmp-border: #2a3a55;
+        --cmp-text: #e8eefb;
+        --cmp-muted: #c8d4ec;
+        --cmp-primary: #4d84b2;
+        --cmp-accent: #c27a59;
+        --cmp-shadow: 0 14px 30px rgba(3, 8, 16, 0.54);
+      }
+
+      .cmp-banner {
+        position: fixed;
+        left: 50%;
+        bottom: max(10px, env(safe-area-inset-bottom));
+        transform: translateX(-50%);
+        width: min(980px, calc(100% - 16px));
+        z-index: 9999;
+        display: grid;
+        gap: 8px;
+        background: var(--cmp-bg);
+        border: 1px solid var(--cmp-border);
+        border-radius: 12px;
+        box-shadow: var(--cmp-shadow);
+        padding: 8px;
+        color: var(--cmp-text);
+        font-family: "Work Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      }
+
+      .cmp-banner[hidden] { display: none !important; }
+
+      .cmp-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        min-width: 0;
+      }
+
+      .cmp-text {
+        margin: 0;
+        font-size: 0.86rem;
+        line-height: 1.25;
+        color: var(--cmp-muted);
+        min-width: 0;
+      }
+
+      .cmp-text strong { color: var(--cmp-text); }
+
+      .cmp-actions {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-shrink: 0;
+      }
+
+      .cmp-btn {
+        border: 1px solid transparent;
+        border-radius: 999px;
+        font-size: 0.77rem;
+        font-weight: 700;
+        line-height: 1;
+        padding: 8px 12px;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: transform 0.16s ease, filter 0.16s ease;
+      }
+
+      .cmp-btn:hover { transform: translateY(-1px); filter: brightness(1.02); }
+      .cmp-btn:focus-visible {
+        outline: 2px solid #7ca0bf;
+        outline-offset: 2px;
+      }
+
+      .cmp-btn--accept {
+        background: var(--cmp-primary);
+        color: var(--cmp-btn-text);
+      }
+
+      .cmp-btn--reject {
+        background: transparent;
+        color: var(--cmp-text);
+        border-color: var(--cmp-border);
+      }
+
+      .cmp-btn--settings {
+        background: #f0e3db;
+        color: var(--cmp-text);
+        border-color: #d8b09f;
+      }
+
+      .cmp-panel {
+        border-top: 1px solid var(--cmp-border);
+        padding-top: 8px;
+        display: grid;
+        gap: 8px;
+      }
+
+      .cmp-panel[hidden] { display: none !important; }
+
+      .cmp-option {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .cmp-option__label {
+        margin: 0;
+        font-size: 0.82rem;
+        color: var(--cmp-muted);
+      }
+
+      .cmp-option__label strong {
+        display: block;
+        color: var(--cmp-text);
+        font-size: 0.84rem;
+        margin-bottom: 2px;
+      }
+
+      .cmp-toggle {
+        appearance: none;
+        position: relative;
+        width: 42px;
+        height: 24px;
+        border-radius: 999px;
+        background: #c6cddb;
+        border: 1px solid var(--cmp-border);
+        cursor: pointer;
+        transition: background 0.2s ease;
+      }
+
+      .cmp-toggle::after {
+        content: "";
+        position: absolute;
+        top: 2px;
+        left: 2px;
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        background: #fff;
+        transition: transform 0.2s ease;
+      }
+
+      .cmp-toggle:checked {
+        background: #5a8fb8;
+      }
+
+      .cmp-toggle:checked::after {
+        transform: translateX(18px);
+      }
+
+      .cmp-toggle[disabled] {
+        cursor: not-allowed;
+        opacity: 0.75;
+      }
+
+      .cmp-panel__footer {
+        display: flex;
+        justify-content: flex-end;
+      }
+
+      @media (max-width: 820px) {
+        .cmp-banner {
+          width: calc(100% - 12px);
+          bottom: max(8px, env(safe-area-inset-bottom));
+          border-radius: 11px;
+          padding: 8px;
+        }
+
+        .cmp-row {
+          flex-direction: column;
+          align-items: stretch;
+          gap: 7px;
+        }
+
+        .cmp-actions {
+          width: 100%;
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 6px;
+        }
+
+        .cmp-btn {
+          width: 100%;
+          text-align: center;
+          padding: 9px 8px;
+        }
+      }
+    `;
+      document.head.appendChild(style);
+    }
+    const safeParse = (raw) => {
+      if (!raw) return null;
+      try {
+        const parsed = JSON.parse(raw);
+        if (typeof parsed.analytics !== "boolean" || typeof parsed.marketing !== "boolean") return null;
+        return {
+          necessary: true,
+          analytics: parsed.analytics,
+          marketing: parsed.marketing,
+          updatedAt: typeof parsed.updatedAt === "string" ? parsed.updatedAt : ""
+        };
+      } catch (_) {
+        return null;
+      }
+    };
+    let consentState = safeParse(localStorage.getItem(STORAGE_KEY));
+    const hasAnalyticsConsent = () => Boolean(consentState == null ? void 0 : consentState.analytics);
+    const hasMarketingConsent = () => Boolean(consentState == null ? void 0 : consentState.marketing);
+    const hasAnyTagConsent = () => hasAnalyticsConsent() || hasMarketingConsent();
+    const initGtagBridge = () => {
+      window.dataLayer = window.dataLayer || [];
+      if (typeof win.gtag !== "function") {
+        win.gtag = function gtag() {
+          var _a;
+          (_a = window.dataLayer) == null ? void 0 : _a.push(arguments);
+        };
+      }
+    };
+    const configured = /* @__PURE__ */ new Set();
+    const applyGtagConfig = () => {
+      if (typeof win.gtag !== "function") return;
+      if (hasAnalyticsConsent() && !configured.has(GA_ID)) {
+        configured.add(GA_ID);
+        win.gtag("config", GA_ID);
+      }
+      if (hasMarketingConsent() && !configured.has(ADS_ID)) {
+        configured.add(ADS_ID);
+        win.gtag("config", ADS_ID);
+      }
+    };
+    const ensureAnalyticsLoaded = () => {
+      if (isLocal) return;
+      if (!hasAnyTagConsent()) return;
+      setGoogleTrackingDisabled(false);
+      initGtagBridge();
+      if (!win.__fitpo50GtagBootstrapped && typeof win.gtag === "function") {
+        win.gtag("js", /* @__PURE__ */ new Date());
+        win.__fitpo50GtagBootstrapped = true;
+      }
+      if (win.__fitpo50AnalyticsInjected) {
+        applyGtagConfig();
+        return;
+      }
+      win.__fitpo50AnalyticsInjected = true;
+      const existing = document.querySelector(`script[src*="googletagmanager.com/gtag/js?id=${GA_ID}"]`);
+      if (existing) {
+        applyGtagConfig();
+        return;
+      }
+      const script = document.createElement("script");
+      script.dataset.fitpo50Cmp = "true";
+      script.async = true;
+      script.src = GA_SRC;
+      script.onload = () => {
+        applyGtagConfig();
+      };
+      document.head.appendChild(script);
+    };
+    if (!win.__fitpo50CmpPatched) {
+      win.__fitpo50CmpPatched = true;
+      const shouldBlockTagScript = (node) => node instanceof HTMLScriptElement && typeof node.src === "string" && node.src.includes("googletagmanager.com/gtag/js") && (node.dataset.fitpo50Cmp !== "true" || isLocal || !hasAnyTagConsent());
+      const originalAppendChild = Node.prototype.appendChild;
+      Node.prototype.appendChild = function patchedAppendChild(node) {
+        if (shouldBlockTagScript(node)) {
+          return node;
+        }
+        return originalAppendChild.call(this, node);
+      };
+      const originalInsertBefore = Node.prototype.insertBefore;
+      Node.prototype.insertBefore = function patchedInsertBefore(node, child) {
+        if (shouldBlockTagScript(node)) {
+          return node;
+        }
+        return originalInsertBefore.call(this, node, child);
+      };
+    }
+    const persist = (state) => {
+      consentState = state;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      win.FitPo50Consent = state;
+      if (!hasAnyTagConsent()) {
+        setGoogleTrackingDisabled(true);
+      }
+      window.dispatchEvent(new CustomEvent("fitpo50:consent-updated", { detail: state }));
+      ensureAnalyticsLoaded();
+    };
+    if (consentState) {
+      win.FitPo50Consent = consentState;
+      ensureAnalyticsLoaded();
+      return;
+    }
+    const banner = document.createElement("aside");
+    banner.className = "cmp-banner";
+    banner.setAttribute("role", "dialog");
+    banner.setAttribute("aria-label", "Ustawienia plik\xF3w cookies");
+    banner.innerHTML = `
+    <div class="cmp-row">
+      <p class="cmp-text"><strong>Cookies</strong>: u\u017Cywamy ich do dzia\u0142ania strony, analityki i tre\u015Bci dopasowanych do Ciebie.</p>
+      <div class="cmp-actions">
+        <button type="button" class="cmp-btn cmp-btn--accept" data-cmp-action="accept">Akceptuj\u0119</button>
+        <button type="button" class="cmp-btn cmp-btn--reject" data-cmp-action="reject">Odrzucam</button>
+        <button type="button" class="cmp-btn cmp-btn--settings" data-cmp-action="toggle-settings" aria-expanded="false">Ustawienia</button>
+      </div>
+    </div>
+    <div class="cmp-panel" data-cmp-panel hidden>
+      <div class="cmp-option">
+        <p class="cmp-option__label"><strong>Niezb\u0119dne</strong>Zawsze aktywne - wymagane do dzia\u0142ania strony.</p>
+        <input class="cmp-toggle" type="checkbox" checked disabled aria-label="Niezb\u0119dne cookies">
+      </div>
+      <div class="cmp-option">
+        <p class="cmp-option__label"><strong>Analityczne</strong>Pomagaj\u0105 mierzy\u0107 u\u017Cycie strony i poprawia\u0107 wygod\u0119.</p>
+        <input class="cmp-toggle" type="checkbox" data-cmp-consent="analytics" aria-label="Analityczne cookies">
+      </div>
+      <div class="cmp-option">
+        <p class="cmp-option__label"><strong>Marketingowe</strong>Pozwalaj\u0105 dopasowa\u0107 komunikacj\u0119 i kampanie.</p>
+        <input class="cmp-toggle" type="checkbox" data-cmp-consent="marketing" aria-label="Marketingowe cookies">
+      </div>
+      <div class="cmp-panel__footer">
+        <button type="button" class="cmp-btn cmp-btn--accept" data-cmp-action="save-selected">Zapisz wyb\xF3r</button>
+      </div>
+    </div>
+  `;
+    const closeBanner = () => {
+      banner.hidden = true;
+      banner.remove();
+    };
+    const panel = banner.querySelector("[data-cmp-panel]");
+    const settingsBtn = banner.querySelector('[data-cmp-action="toggle-settings"]');
+    const analyticsInput = banner.querySelector('[data-cmp-consent="analytics"]');
+    const marketingInput = banner.querySelector('[data-cmp-consent="marketing"]');
+    const saveState = (analytics, marketing) => {
+      const state = {
+        necessary: true,
+        analytics,
+        marketing,
+        updatedAt: (/* @__PURE__ */ new Date()).toISOString()
+      };
+      persist(state);
+      closeBanner();
+    };
+    banner.addEventListener("click", (event) => {
+      var _a;
+      const target = event.target;
+      const action = (_a = target == null ? void 0 : target.closest("[data-cmp-action]")) == null ? void 0 : _a.dataset.cmpAction;
+      if (!action) return;
+      if (action === "accept") {
+        saveState(true, true);
+        return;
+      }
+      if (action === "reject") {
+        saveState(false, false);
+        return;
+      }
+      if (action === "toggle-settings") {
+        if (!panel || !settingsBtn) return;
+        const expanded = settingsBtn.getAttribute("aria-expanded") === "true";
+        settingsBtn.setAttribute("aria-expanded", String(!expanded));
+        panel.hidden = expanded;
+        return;
+      }
+      if (action === "save-selected") {
+        saveState(Boolean(analyticsInput == null ? void 0 : analyticsInput.checked), Boolean(marketingInput == null ? void 0 : marketingInput.checked));
+      }
+    });
+    document.body.appendChild(banner);
+  })();
+})();

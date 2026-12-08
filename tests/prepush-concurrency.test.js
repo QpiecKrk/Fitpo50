@@ -10,6 +10,21 @@ const ROOT = path.resolve(__dirname, '..');
 const { runDeploymentPrepare } = require('../scripts/prepare-deployment-marker');
 const { promotionCandidates } = require('../scripts/lib/article-staging');
 
+test('CMP ma jawny zakres i test; nieznane pliki pozostają zablokowane', () => {
+  for (const file of ['src/cmp.ts', 'dist/cmp.js', '_site/dist/cmp.js', 'tests/cmp-analytics.test.js']) {
+    const result = classifyChangedFiles([file]);
+    assert.equal(result.blocked, false, file);
+    assert.ok(result.testFiles.includes('tests/cmp-analytics.test.js'), file);
+  }
+  assert.equal(classifyChangedFiles(['src/inne.ts']).blocked, true);
+});
+
+test('kontrola CMP blokuje pominięty test', () => {
+  const { assertCmpTestPassed } = require('../scripts/run-all-prepush');
+  assert.throws(() => assertCmpTestPassed('ok 1 test # SKIP\n# tests 1\n# pass 0'), /pominięty/);
+  assert.doesNotThrow(() => assertCmpTestPassed('# tests 1\n# pass 1\n# skipped 0'));
+});
+
 test('każde zadanie prepush jawnie deklaruje odczyt albo zapis', () => {
   for (const [name, task] of Object.entries(TASKS)) assert.ok(['read', 'write'].includes(task.access), name);
 });

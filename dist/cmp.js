@@ -246,18 +246,21 @@
     const initGtagBridge = () => {
       window.dataLayer = window.dataLayer || [];
       if (typeof win.gtag !== "function") {
-        win.gtag = function gtag(...args) {
+        win.gtag = function gtag() {
           var _a;
-          (_a = window.dataLayer) == null ? void 0 : _a.push(args);
+          (_a = window.dataLayer) == null ? void 0 : _a.push(arguments);
         };
       }
     };
+    const configured = /* @__PURE__ */ new Set();
     const applyGtagConfig = () => {
       if (typeof win.gtag !== "function") return;
-      if (hasAnalyticsConsent()) {
+      if (hasAnalyticsConsent() && !configured.has(GA_ID)) {
+        configured.add(GA_ID);
         win.gtag("config", GA_ID);
       }
-      if (hasMarketingConsent()) {
+      if (hasMarketingConsent() && !configured.has(ADS_ID)) {
+        configured.add(ADS_ID);
         win.gtag("config", ADS_ID);
       }
     };
@@ -281,6 +284,7 @@
         return;
       }
       const script = document.createElement("script");
+      script.dataset.fitpo50Cmp = "true";
       script.async = true;
       script.src = GA_SRC;
       script.onload = () => {
@@ -290,7 +294,7 @@
     };
     if (!win.__fitpo50CmpPatched) {
       win.__fitpo50CmpPatched = true;
-      const shouldBlockTagScript = (node) => node instanceof HTMLScriptElement && typeof node.src === "string" && node.src.includes("googletagmanager.com/gtag/js") && (isLocal || !hasAnyTagConsent());
+      const shouldBlockTagScript = (node) => node instanceof HTMLScriptElement && typeof node.src === "string" && node.src.includes("googletagmanager.com/gtag/js") && (node.dataset.fitpo50Cmp !== "true" || isLocal || !hasAnyTagConsent());
       const originalAppendChild = Node.prototype.appendChild;
       Node.prototype.appendChild = function patchedAppendChild(node) {
         if (shouldBlockTagScript(node)) {

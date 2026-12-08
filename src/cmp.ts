@@ -271,18 +271,21 @@
   const initGtagBridge = () => {
     (window as typeof window & { dataLayer?: unknown[] }).dataLayer = (window as typeof window & { dataLayer?: unknown[] }).dataLayer || [];
     if (typeof win.gtag !== 'function') {
-      win.gtag = function gtag(...args: unknown[]) {
-        (window as typeof window & { dataLayer?: unknown[] }).dataLayer?.push(args);
+      win.gtag = function gtag() {
+        (window as typeof window & { dataLayer?: unknown[] }).dataLayer?.push(arguments);
       };
     }
   };
 
+  const configured = new Set<string>();
   const applyGtagConfig = () => {
     if (typeof win.gtag !== 'function') return;
-    if (hasAnalyticsConsent()) {
+    if (hasAnalyticsConsent() && !configured.has(GA_ID)) {
+      configured.add(GA_ID);
       win.gtag('config', GA_ID);
     }
-    if (hasMarketingConsent()) {
+    if (hasMarketingConsent() && !configured.has(ADS_ID)) {
+      configured.add(ADS_ID);
       win.gtag('config', ADS_ID);
     }
   };
@@ -313,6 +316,7 @@
     }
 
     const script = document.createElement('script');
+    script.dataset.fitpo50Cmp = 'true';
     script.async = true;
     script.src = GA_SRC;
     script.onload = () => {
@@ -327,7 +331,7 @@
       node instanceof HTMLScriptElement &&
       typeof node.src === 'string' &&
       node.src.includes('googletagmanager.com/gtag/js') &&
-      (isLocal || !hasAnyTagConsent())
+      (node.dataset.fitpo50Cmp !== 'true' || isLocal || !hasAnyTagConsent())
     );
     const originalAppendChild = Node.prototype.appendChild;
     Node.prototype.appendChild = function patchedAppendChild<T extends Node>(node: T): T {

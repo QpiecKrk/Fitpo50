@@ -14,6 +14,7 @@ const ADMIN_TESTS = new Set([
 ]);
 // Jawna mapa mechanizmów i ich regresji. Nie wnioskujemy z prefiksu article-*.
 const MODULES = [
+  { files: ['src/cmp.ts', 'dist/cmp.js', '_site/dist/cmp.js', 'tests/cmp-analytics.test.js'], tests: ['tests/cmp-analytics.test.js'] },
   { files: ['scripts/build-preview-hubs.js'], scope: 'articles', tests: ['tests/topic-center-pipeline.test.js', 'tests/navigation-contract.test.js'] },
   { files: ['o-mnie.html', '_site/o-mnie.html'], scope: 'articles', tests: ['tests/about-page.test.js'] },
   { files: ['.github/workflows/cwv-nightly.yml'], tests: ['tests/workflow-reliability.test.js'] },
@@ -168,6 +169,7 @@ function isDocumentationPath(file) {
 
 function isPipelineOnlyPath(file) {
   const value = withoutSitePrefix(file);
+  if (file === '_site/dist/cmp.js') return true;
   return !normalize(file).startsWith('_site/') && !ADMIN_TESTS.has(value)
     && (PIPELINE_ONLY_FILES.has(value) || KNOWN_PIPELINE_TESTS.has(value));
 }

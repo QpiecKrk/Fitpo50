@@ -13,6 +13,10 @@ const { compareExportTrees } = require('./lib/export-parity');
 const { validationIdentity, readCheckReceipt, writeCheckReceipt } = require('./lib/article-json-artifact');
 const { reusableArticleChecks } = require('./lib/article-staging');
 
+function assertCmpTestPassed(output) {
+  if (/\bSKIP\b/i.test(output) || !/# tests 1\b/.test(output) || !/# pass 1\b/.test(output)) throw new Error('test pominięty lub brak potwierdzenia PASS.');
+}
+
 function prefixOutput(tag, stream, logger) {
   if (!stream) return;
   const rl = readline.createInterface({ input: stream });
@@ -34,12 +38,14 @@ function runStep(tag, cmd, args, options = {}) {
   }
   return new Promise((resolve, reject) => {
     const started = Date.now();
+    let captured = '';
     const child = spawn(cmd, args, {
       cwd: root,
       env: { ...process.env, ...(args.includes('--test') ? { FITPO50_CHANGED_FILES_JSON: undefined, FITPO50_PUSH_BASE: undefined } : {}), ...(options.env || {}) },
       stdio: ['ignore', 'pipe', 'pipe'],
     });
     prefixOutput(tag, child.stdout, console.log);
+    if (options.failOnSkip) child.stdout.on('data', (chunk) => { captured += chunk.toString(); });
     prefixOutput(tag, child.stderr, console.error);
     child.on('error', (err) => reject(new Error(`${tag}: ${err.message || err}`)));
     child.on('close', (code) => {
@@ -47,6 +53,7 @@ function runStep(tag, cmd, args, options = {}) {
       if (code !== 0) reject(new Error(`${tag}: exit ${code ?? 'unknown'}`));
       else {
         try {
+          if (options.failOnSkip) assertCmpTestPassed(captured);
           if (identity) {
             if (identityFor() !== identity) throw new Error(`${tag}: zależności zmieniły się podczas kontroli.`);
             writeCheckReceipt(receiptFile, identity, { tag });
@@ -137,7 +144,8 @@ async function runPipelineChecks(classification, timings) {
   const testFiles = classification.testFiles || [];
   const controlledTests = new Set(['tests/prepush-concurrency.test.js', 'tests/prepush-release-guardrails.test.js', 'tests/release-scope.test.js', 'tests/publish-article-command.test.js']);
   const reusable = testFiles.filter((file) => controlledTests.has(file));
-  const ordinary = testFiles.filter((file) => !controlledTests.has(file));
+  const cmpTest = testFiles.includes('tests/cmp-analytics.test.js');
+  const ordinary = testFiles.filter((file) => !controlledTests.has(file) && file !== 'tests/cmp-analytics.test.js');
   if (reusable.length) {
     const modules = require('./lib/change-scope').MODULES;
     const code = [...new Set([...reusable, ...modules.filter((module) => module.tests.some((file) => reusable.includes(file))).flatMap((module) => module.files)])];
@@ -148,6 +156,7 @@ async function runPipelineChecks(classification, timings) {
   if (ordinary.length) {
     timings.push(await runStep('pipeline:tests', 'node', ['--test', ...ordinary]));
   }
+  if (cmpTest) timings.push(await runStep('pipeline:cmp', 'node', ['--test', '--test-reporter=tap', 'tests/cmp-analytics.test.js'], { failOnSkip: true }));
   const jsFiles = pipelineFiles
     .filter((file) => /^scripts\/.*\.js$/i.test(file));
   if (jsFiles.length) {
@@ -280,4 +289,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { assertExportDidNotModifySources, changedSnapshotFiles, repositorySnapshot, runStep };
+module.exports = { assertCmpTestPassed, assertExportDidNotModifySources, changedSnapshotFiles, repositorySnapshot, runStep };
