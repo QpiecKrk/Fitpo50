@@ -312,6 +312,10 @@ function deploymentVerificationTargets(rootDir, changedFiles) {
       || isNewsPath(relative)
       || relative === 'ads.txt';
     if (!isPublic) continue;
+    if (relative === 'article-template-bento.html') {
+      targets.set(relative, { path: relative, mode: 'protected' });
+      continue;
+    }
     if (!fs.existsSync(exported) && !fs.existsSync(source)) {
       targets.set(relative, { path: relative, mode: 'absent' });
       continue;

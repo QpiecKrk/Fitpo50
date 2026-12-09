@@ -6,7 +6,7 @@ const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 const { changedRootArticles, deploymentVerificationTargets, prepareDeploymentMarker } = require('../scripts/prepare-deployment-marker');
 const { verifyDeployment } = require('../scripts/lib/deployment-live-verifier');
-const { cacheBustUrl, isPublicRootHtmlPath, normalizeFinalResult, parseArgs, verificationTargetsForMarker } = require('../scripts/deployment-live-verify');
+const { cacheBustUrl, forEachLimited, isPublicRootHtmlPath, normalizeFinalResult, parseArgs, verificationTargetsForMarker, verifyTargetedRelease } = require('../scripts/deployment-live-verify');
 const { ADMIN_SENSITIVE_PATHS, SENSITIVE_PATHS, classifyExposureResponse } = require('../scripts/security-exposure-check');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -399,6 +399,72 @@ test('live finalize sprawdza tylko marker i jawne cele bieżącego wydania', () 
     { url: `${baseUrl}/admin/news-form.php`, mode: 'reachable' },
     { url: `${baseUrl}/assets/data/news-fallback.json`, mode: 'sha256', sha256: 'a'.repeat(64) },
   ]);
+});
+
+test('chroniony szablon zachowuje ochronę także ze starym markerem', () => {
+  const root = createManagedTempDir({ prefix: 'fitpo50-protected-template-', type: 'protected-template-test', projectRoot: ROOT });
+  try {
+    fs.writeFileSync(path.join(root, 'article-template-bento.html'), 'szablon');
+    fs.writeFileSync(path.join(root, 'publiczna.html'), 'publiczna');
+    const targets = deploymentVerificationTargets(root, ['article-template-bento.html', 'publiczna.html']);
+    assert.deepEqual(targets.find((target) => target.path === 'article-template-bento.html'), { path: 'article-template-bento.html', mode: 'protected' });
+    assert.equal(targets.find((target) => target.path === 'publiczna.html').mode, 'sha256');
+    const baseUrl = 'https://fitpo50.pl';
+    const marker = { release_id: 'test', verification_targets: [{ path: 'article-template-bento.html', mode: 'sha256', sha256: 'a'.repeat(64) }] };
+    assert.equal(verificationTargetsForMarker(baseUrl, marker)[1].mode, 'protected');
+    const responses = new Map([[`${baseUrl}/deployment.json`, { status: 200, body: Buffer.from(`${JSON.stringify(marker, null, 2)}\n`) }]]);
+    for (const status of [401, 403, 200, 404]) {
+      responses.set(`${baseUrl}/article-template-bento.html`, { status, body: Buffer.from('') });
+      const result = verifyTargetedRelease({ expectedCommit: 'abc', remoteCommit: 'abc', marker, responses, baseUrl });
+      assert.equal(result.status, [401, 403].includes(status) ? 'LIVE_DEPLOYED_AND_VALIDATED' : 'DEPLOYED', `HTTP ${status}`);
+    }
+  } finally { disposeTempWorkspace(root, { status: 'COMPLETED' }); }
+});
+
+test('pula live ogranicza równoległość do ośmiu i wykonuje każde zadanie', async () => {
+  let active = 0;
+  let peak = 0;
+  const completed = [];
+  await forEachLimited(Array.from({ length: 41 }, (_, i) => i), async (i) => {
+    active += 1;
+    peak = Math.max(peak, active);
+    await new Promise((resolve) => setTimeout(resolve, 2));
+    completed.push(i);
+    active -= 1;
+  });
+  assert.equal(peak, 8);
+  assert.equal(completed.length, 41);
+  assert.equal(new Set(completed).size, 41);
+});
+
+test('raport live podaje przyczynę HTTP 0', () => {
+  const baseUrl = 'https://fitpo50.pl';
+  const marker = { release_id: 'test', verification_targets: [{ path: 'publiczna.html', mode: 'sha256', sha256: 'a'.repeat(64) }] };
+  const responses = new Map([
+    [`${baseUrl}/deployment.json`, { status: 200, body: Buffer.from(`${JSON.stringify(marker, null, 2)}\n`) }],
+    [`${baseUrl}/publiczna.html`, { status: 0, error: 'ETIMEDOUT', body: Buffer.alloc(0) }],
+  ]);
+  const result = verifyTargetedRelease({ expectedCommit: 'abc', remoteCommit: 'abc', marker, responses, baseUrl });
+  assert.match(result.errors.join('\n'), /HTTP 0: ETIMEDOUT/);
+});
+
+test('JPEG na CDN zachowuje wymagane wymiary lub proporcje skalowania', () => {
+  const baseUrl = 'https://fitpo50.pl';
+  const jpeg = (width, height) => Buffer.from([0xff, 0xd8, 0xff, 0xc0, 0x00, 0x07, 0x08, height >> 8, height & 255, width >> 8, width & 255]);
+  for (const [width, height, liveWidth, liveHeight, expected] of [
+    [1672, 941, 1600, 900, true], [2400, 1792, 1600, 1195, true],
+    [1600, 900, 1600, 900, true], [1672, 941, 1600, 800, false],
+    [1080, 589, 1080, 589, true],
+  ]) {
+    const marker = { release_id: 'test', verification_targets: [{ path: 'assets/test-cdn.jpg', mode: 'jpeg', width, height }] };
+    const responses = new Map([
+      [`${baseUrl}/deployment.json`, { status: 200, body: Buffer.from(`${JSON.stringify(marker, null, 2)}\n`) }],
+      [`${baseUrl}/assets/test-cdn.jpg`, { status: 200, contentType: 'image/jpeg', body: jpeg(liveWidth, liveHeight) }],
+    ]);
+    const result = verifyTargetedRelease({ expectedCommit: 'abc', remoteCommit: 'abc', marker, responses, baseUrl });
+    assert.equal(result.status === 'LIVE_DEPLOYED_AND_VALIDATED', expected, `${width}x${height} -> ${liveWidth}x${liveHeight}`);
+    if (!expected) assert.match(result.errors[0], /oczekiwane 1600x900.*otrzymane 1600x800.*content-type image\/jpeg/);
+  }
 });
 
 test('raport crosslink jest celem chronionym, nie publicznym plikiem SHA', () => {

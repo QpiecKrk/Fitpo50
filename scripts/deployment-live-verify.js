@@ -6,6 +6,17 @@ const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 const { canonicalFromHtml, heroAssetPaths, jpegDimensions, modifiedDates, sha256, verifyDeployment } = require('./lib/deployment-live-verifier');
 const { assertPreparedPublicationState, extractLocalAssetPaths, publicFingerprint } = require('./prepare-deployment-marker');
+const MAX_CONCURRENT_REQUESTS = 8;
+
+async function forEachLimited(items, task) {
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(MAX_CONCURRENT_REQUESTS, items.length) }, async () => {
+    while (next < items.length) {
+      const index = next++;
+      await task(items[index]);
+    }
+  }));
+}
 
 function parseArgs(argv) {
   const out = { baseUrl: 'https://fitpo50.pl', retries: 4, delayMs: 15000, timeoutMs: 20000 };
@@ -29,6 +40,7 @@ function verificationTargetsForMarker(baseUrl, marker, extraTargets = [], siteRo
     if (!relative || relative.includes('..')) continue;
     if (targets.some((entry) => entry.url === `${normalizedBase}/${relative}`)) continue;
     const isCrosslinkReport = /^data\/crosslink-suggestions\/[^/]+\.json$/i.test(relative);
+    const isProtectedTemplate = relative === 'article-template-bento.html';
     const localJpeg = /\.jpg$/i.test(relative) && path.join(siteRoot, relative);
     const localDimensions = localJpeg && fs.existsSync(localJpeg) ? jpegDimensions(fs.readFileSync(localJpeg)) : null;
     const markerDimensions = target?.mode === 'jpeg' && Number.isInteger(target.width) && Number.isInteger(target.height)
@@ -37,8 +49,8 @@ function verificationTargetsForMarker(baseUrl, marker, extraTargets = [], siteRo
     const dimensions = localDimensions || markerDimensions;
     targets.push({
       url: `${normalizedBase}/${relative}`,
-      mode: isCrosslinkReport ? 'reachable' : (dimensions ? 'jpeg' : target.mode),
-      ...(dimensions ? { width: dimensions.width, height: dimensions.height } : (!isCrosslinkReport && target.sha256 ? { sha256: target.sha256 } : {})),
+      mode: isProtectedTemplate ? 'protected' : (isCrosslinkReport ? 'reachable' : (dimensions ? 'jpeg' : target.mode)),
+      ...(dimensions ? { width: dimensions.width, height: dimensions.height } : (!isProtectedTemplate && !isCrosslinkReport && target.sha256 ? { sha256: target.sha256 } : {})),
     });
   }
   return targets;
@@ -63,22 +75,28 @@ function verifyTargetedRelease({ expectedCommit, remoteCommit, marker, responses
   const expectedMarker = Buffer.from(`${JSON.stringify(marker, null, 2)}\n`);
   const markerMatches = Boolean(liveMarker?.status === 200 && sha256(liveMarker.body) === sha256(expectedMarker));
   if (!expectedCommit || remoteCommit !== expectedCommit) errors.push(`origin/main=${remoteCommit || 'MISSING'}; oczekiwano ${expectedCommit || 'MISSING'}.`);
-  if (!markerMatches) errors.push(`${markerTarget.url}: brak markera bieżącego wydania.`);
+  if (!markerMatches) errors.push(`${markerTarget.url}: brak markera bieżącego wydania${liveMarker?.status === 0 && liveMarker.error ? ` (HTTP 0: ${liveMarker.error})` : ''}.`);
   checks.push({ type: 'RELEASE_MARKER', url: markerTarget.url, pass: markerMatches });
   for (const target of targets.slice(1)) {
     const response = responses.get(target.url);
     let pass = false;
+    let jpegDetail = '';
     if (target.mode === 'sha256') pass = response?.status === 200 && sha256(response.body) === target.sha256;
     else if (target.mode === 'jpeg') {
       const dimensions = response?.status === 200 ? jpegDimensions(response.body) : null;
+      const expectedHeight = target.width > 1600 ? Math.round(target.height * 1600 / target.width) : target.height;
+      const expectedWidth = target.width > 1600 ? 1600 : target.width;
       pass = response?.status === 200
         && /^image\/jpeg(?:\s*;|$)/i.test(String(response.contentType || ''))
-        && dimensions?.width === target.width
-        && dimensions?.height === target.height;
+        && dimensions?.width === expectedWidth
+        && dimensions?.height !== undefined
+        && Math.abs(dimensions.height - expectedHeight) <= (target.width > 1600 ? 1 : 0);
+      jpegDetail = `; oczekiwane ${expectedWidth}x${expectedHeight}${target.width > 1600 ? ' (wysokość ±1)' : ''}, otrzymane ${dimensions ? `${dimensions.width}x${dimensions.height}` : 'brak'}, content-type ${response?.contentType || 'brak'}`;
     }
     else if (target.mode === 'absent') pass = [404, 410].includes(response?.status);
+    else if (target.mode === 'protected') pass = [401, 403].includes(response?.status);
     else if (target.mode === 'reachable') pass = Boolean(response && ((response.status >= 200 && response.status < 400) || [401, 403].includes(response.status)));
-    if (!pass) errors.push(`${target.url}: cel ${target.mode || 'UNKNOWN'} nie odpowiada bieżącemu wydaniu (HTTP ${response?.status ?? 0}).`);
+    if (!pass) errors.push(`${target.url}: cel ${target.mode || 'UNKNOWN'} nie odpowiada bieżącemu wydaniu (HTTP ${response?.status ?? 0}${response?.status === 0 && response.error ? `: ${response.error}` : ''}${jpegDetail}).`);
     checks.push({ type: `CHANGED_${String(target.mode || 'UNKNOWN').toUpperCase()}`, url: target.url, pass });
   }
   const pushed = Boolean(expectedCommit && remoteCommit === expectedCommit);
@@ -180,11 +198,11 @@ async function fetchOne(url, timeoutMs) {
 async function collect(urls, timeoutMs, options = {}) {
   const responses = new Map();
   const cacheBustedUrls = options.cacheBustedUrls || new Set();
-  await Promise.all(urls.map(async (url) => {
+  await forEachLimited(urls, async (url) => {
     const requestUrl = cacheBustedUrls.has(url) ? cacheBustUrl(url, options.releaseId) : url;
     try { responses.set(url, await fetchOne(requestUrl, timeoutMs)); }
-    catch (error) { responses.set(url, { status: 0, body: Buffer.alloc(0), error: String(error.message || error) }); }
-  }));
+    catch (error) { responses.set(url, { status: 0, body: Buffer.alloc(0), error: String(error.cause?.code || error.cause?.message || error.message || error) }); }
+  });
   return responses;
 }
 
@@ -195,7 +213,7 @@ function cacheBustUrl(url, releaseId) {
 }
 
 async function warmCurrentRelease(urls, timeoutMs, releaseId) {
-  await Promise.all(urls.map((url) => fetchOne(cacheBustUrl(url, releaseId), timeoutMs).catch(() => null)));
+  await forEachLimited(urls, (url) => fetchOne(cacheBustUrl(url, releaseId), timeoutMs).catch(() => null));
 }
 
 function sleep(ms) { return new Promise((resolve) => setTimeout(resolve, ms)); }
@@ -279,4 +297,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { articleHeroTargets, cacheBustUrl, collect, isPublicRootHtmlPath, newsUrlsFor, normalizeFinalResult, parseArgs, verificationTargetsForMarker, verifyTargetedRelease };
+module.exports = { articleHeroTargets, cacheBustUrl, collect, forEachLimited, isPublicRootHtmlPath, newsUrlsFor, normalizeFinalResult, parseArgs, verificationTargetsForMarker, verifyTargetedRelease };
