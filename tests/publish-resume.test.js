@@ -281,6 +281,54 @@ test('wznowienie: CDN ponawia tylko live; lista GSC powstaje dopiero po wszystki
   assert.equal(readPublicationState(root).gsc_ready, true);
 }, { publicChange: true }));
 
+test('live confirmation uses 16 retries and clearly distinguishes stale marker from CDN lag', () => fixture(async ({ root, options, calls, count, write }) => {
+  delete options.verify;
+  const executor = options.run;
+  let liveStatus = 'PUSHED';
+  let verifyArgs = [];
+  options.run = (command, args) => {
+    if (command === 'node' && args[0] === 'scripts/deployment-live-verify.js') {
+      verifyArgs = args;
+      const marker = JSON.parse(fs.readFileSync(path.join(root, 'deployment.json'), 'utf8'));
+      const report = path.join(root, 'data/reports/local/deployment-live-status.json');
+      fs.rmSync(report, { force: true });
+      write('data/reports/local/deployment-live-status.json', JSON.stringify({
+        status: liveStatus,
+        expected_commit: args[args.indexOf('--commit') + 1],
+        release_id: marker.release_id,
+        errors: liveStatus === 'PUSHED'
+          ? ['https://fitpo50.pl/deployment.json: brak markera bieżącego wydania.']
+          : ['https://fitpo50.pl/test.html: cel sha256 nie odpowiada bieżącemu wydaniu (HTTP 200).'],
+      }));
+      return { stdout: '' };
+    }
+    return executor(command, args);
+  };
+
+  const logs = [];
+  const originalLog = console.log;
+  console.log = (...values) => logs.push(values.join(' '));
+  try {
+    const pushed = await main(options);
+    assert.equal(pushed.status, 'AWAITING_LIVE_CONFIRMATION');
+    assert.equal(pushed.live_status, 'PUSHED');
+    assert.equal(verifyArgs[verifyArgs.indexOf('--retries') + 1], '16');
+    assert.ok(logs.some((line) => line.includes('Push jest na GitHubie') && line.includes('Sprawdź wdrożenie w Hostingerze')));
+    assert.equal(count('push'), 1);
+
+    logs.length = 0;
+    liveStatus = 'CDN_REFRESH_PENDING';
+    const cdn = await main({ ...options, argv: [] });
+    assert.equal(cdn.status, 'CDN_REFRESH_PENDING');
+    assert.equal(cdn.live_status, 'CDN_REFRESH_PENDING');
+    assert.ok(logs.some((line) => line.includes('Nowe wydanie jest wdrożone') && line.includes('https://fitpo50.pl/test.html') && line.includes('HTTP 200')));
+    assert.equal(count('push'), 1);
+    assert.equal(count('commit'), 1);
+  } finally {
+    console.log = originalLog;
+  }
+}, { publicChange: true }));
+
 test('wznowienie: brak SECURITY_EXPOSURE_PASS nie daje listy gotowej do GSC', () => fixture(async ({ root, options }) => {
   options.verify = async () => ({ status: 'LIVE_DEPLOYED_AND_VALIDATED', security_status: 'SECURITY_EXPOSURE_BLOCKED' });
   await assert.rejects(main(options), /SECURITY_EXPOSURE_PASS/);

@@ -20,7 +20,7 @@ jobs:
 
       - name: Verify live deployment and security exposure
         env:
-          RETRIES: "12"
+          RETRIES: "16"
           DELAY: "15"
           TIMEOUT: "20"
         run: |

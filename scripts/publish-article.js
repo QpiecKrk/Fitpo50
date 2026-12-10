@@ -373,7 +373,7 @@ async function confirmRelease(root, state, options, runCommand) {
     const file = path.join(root, 'data/reports/local/deployment-live-status.json');
     const previous = fs.existsSync(file) ? fs.statSync(file) : null;
     let commandError;
-    try { runCommand('node', ['scripts/deployment-live-verify.js', '--commit', state.commit, '--retries', '0']); } catch (error) { commandError = error; }
+    try { runCommand('node', ['scripts/deployment-live-verify.js', '--commit', state.commit, '--retries', '16']); } catch (error) { commandError = error; }
     const current = fs.existsSync(file) ? fs.statSync(file) : null;
     if (commandError && (!current || (previous && current.ino === previous.ino && current.mtimeMs === previous.mtimeMs))) throw commandError;
     result = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null;
@@ -387,8 +387,15 @@ async function confirmRelease(root, state, options, runCommand) {
     }
   }
   if (result.status !== 'LIVE_DEPLOYED_AND_VALIDATED') {
-    console.log(`[PUBLIKUJ] ${result.status}: wydanie jest wysłane, czeka na potwierdzenie live. Wznowienie nie powtórzy commita ani pusha.`);
-    return savePublicationState(root, state, { status: result.status === 'CDN_REFRESH_PENDING' ? result.status : 'AWAITING_LIVE_CONFIRMATION', live_status: result.status, gsc_ready: false, gsc_urls: [], last_error: (result.errors || []).join('; ') });
+    const pending = savePublicationState(root, state, { status: result.status === 'CDN_REFRESH_PENDING' ? result.status : 'AWAITING_LIVE_CONFIRMATION', live_status: result.status, gsc_ready: false, gsc_urls: [], last_error: (result.errors || []).join('; ') });
+    if (pending.live_status === 'PUSHED') {
+      console.log('[PUBLIKUJ] Push jest na GitHubie, ale strona po ~4 min pokazuje poprzednie wydanie: wdrożenie Hostingera opóźnione albo nieudane. Sprawdź wdrożenie w Hostingerze. Ponowne publikuj tylko sprawdzi live, bez commita i pusha.');
+    } else if (pending.live_status === 'CDN_REFRESH_PENDING') {
+      console.log(`[PUBLIKUJ] Nowe wydanie jest wdrożone, ale te pliki jeszcze się nie zgadzają:\n${(result.errors || []).map((error) => `- ${error}`).join('\n')}`);
+    } else {
+      console.log(`[PUBLIKUJ] ${pending.live_status}: wydanie jest wysłane, czeka na potwierdzenie live. Wznowienie nie powtórzy commita ani pusha.`);
+    }
+    return pending;
   }
   if (result.security_status !== 'SECURITY_EXPOSURE_PASS') throw new Error('Brak SECURITY_EXPOSURE_PASS bieżącej kontroli.');
   const urls = gscUrlsForRelease(root, marker);
