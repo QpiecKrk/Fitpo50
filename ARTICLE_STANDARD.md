@@ -8,7 +8,7 @@ Ten dokument definiuje standard przygotowania treści i technicznego dodania art
 - Zwykłe `article:add` odbiera gotową paczkę i sprawdza ją technicznie: składnia i obsługiwane struktury JSON, pola i typy wymagane przez importer, slug/kategoria/nazwy/ścieżki, konstrukcja HTML w polach, istnienie plików, czytelność i wymiary wariantów AVIF/WebP/JPG oraz kompletność HTML/PDF i `_site`.
 - `article:add`, importer i hooki nie oceniają ponownie claimów, źródeł, pochodzenia FAQ, liczby zdań, intencji SEO, kanibalizacji ani znaczenia obrazów. Nie pobierają źródeł z internetu i nie zmieniają treści JSON-u. Reguły redakcyjne, w tym limity tekstów SEO i wymagania dowodowe, są zadaniem Pisarza oraz jawnie zleconej redakcji, a nie ukrytymi blokerami technicznego dodania.
 - Audyt wejściowy zbiera wszystkie niezależnie wykrywalne błędy techniczne naraz. Niesprawdzone zależności wymienia jawnie. Jednoznaczne reguły wejścia wykorzystuje także importer; staging zbiera błędy wynikowe HTML/PDF, których nie można ustalić przed generowaniem.
-- Pełna kontrola redakcyjna pozostaje osobnym zadaniem. `popraw-seo` i `napraw paczkę N` zachowują swój jawnie zlecony zakres redakcyjny; nie zmieniamy ich mechanizmu w ramach uproszczenia nowego `article:add`.
+- Pełna kontrola redakcyjna pozostaje osobnym zadaniem. `popraw-seo` i aktualizacje obejmują przeglądem zakres zmian; `napraw paczkę N` zachowuje pełny zakres.
 - Zachowaj tożsamość istniejącej strony i tryb aktualizacji. Nie wymyślaj dowodów, źródeł, researchu FAQ ani wyników review dla uzyskania PASS. Centra zachowują własny kontrakt.
 - Wynik kontroli opisuje faktycznie wykonany zakres. Techniczny PASS nie potwierdza prawdziwości treści; niewykonanej kontroli redakcyjnej nie oznaczaj jako PASS i nie zamieniaj jej błędu w warning.
 - Aktualny wynik wykorzystuj ponownie tylko przy zgodnych parametrach i hashach danych, właściwego kodu oraz konfiguracji. Zmiana unieważnia wynik etapu i etapów zależnych. Sam marker lub identyczny JSON bez zgodności zależności nie wystarcza.
@@ -236,6 +236,13 @@ Artykuł nie przechodzi, jeśli:
 - Backup i dziennik są usuwane dopiero po zatwierdzeniu lokalnej transakcji. Wykorzystany artefakt `CONTENT_READY` pozostaje do ręcznego `article:cleanup-input`, które wymaga zgodnego dowodu `LIVE_DEPLOYED_AND_VALIDATED` dla sluga. IndexNow pozostaje osobnym etapem po pushu, `LIVE_DEPLOYED_AND_VALIDATED` i `SECURITY_EXPOSURE_PASS`; uruchamia go wyłącznie `npm run indexnow:release`.
 - Półgotowy zestaw nie może być uznany za publikację: brak artykułu w listingu, sitemapie, `llms`, indeksie wyszukiwarki, brak PDF/media albo rozjazd wymaganej pary source/`_site` jest błędem blokującym.
 - Kontrola końcowa obejmuje source/`_site` i pliki należące do zadania. Świeży, pełny eksport oraz szersze parity wykonujemy przy rzeczywistym wpływie na wspólny eksport; sonda porównuje wynik ze stanem sprzed operacji. Synchronizacja assetów nie może maskować różnicy HTML.
+
+## Pełna walidacja po `popraw-seo`
+
+- Każda aktualizacja i `popraw-seo` przechodzą wszystkie bramki automatyczne jak nowy artykuł: HTML, PDF, render desktop/mobile, `_site`, sitemap i `dateModified`.
+- Przegląd redakcyjny oraz wizualny obejmuje zmienione fragmenty, obrazy i komponenty układu. Manifest dokumentuje przegląd tekstu przez `reason` i `basis` każdej operacji.
+- Obraz o niezmienionym placement i nazwach oraz identycznym SHA-256 wszystkich wariantów dziedziczy wcześniejszy status; raport zapisuje źródło i hashe. Nowy lub zmieniony obraz wymaga pełnego przeglądu. Tekstowy patch bez zmian układu i obrazów może przejść po `TECHNICAL_PASS`; zmiana obrazu, tabeli, szablonu albo nietypowego komponentu wymaga kontroli wizualnej. Centra zachowują swój kontrakt.
+- `napraw paczkę N` zachowuje pełny zakres. Sam PASS HTML nie wystarcza, a brak wymaganej kontroli blokuje promocję.
 
 ## 12. Schema Citation Contract v2.0 (obowiązkowe)
 - `BlogPosting.citation` musi być zsynchronizowane z listą źródeł w HTML.

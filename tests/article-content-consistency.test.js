@@ -84,7 +84,9 @@ test('head validator accepts equivalent meta attributes in a different order', (
  <meta content="https://fitpo50.pl/assets/hero.jpg" property="og:image"><meta content="https://fitpo50.pl/assets/hero.jpg" name="twitter:image">
  <meta content="2026-09-30T10:00:00+02:00" property="article:published_time">
  <meta content="2026-09-30T11:00:00+02:00" property="article:modified_time">
- <script type="application/ld+json">${JSON.stringify({'@type':'BlogPosting',description,datePublished:'2026-09-30T10:00:00+02:00',dateModified:'2026-09-30T11:00:00+02:00',speakable:{'@type':'SpeakableSpecification',cssSelector:['#quick-answer']}})}</script>
+ <meta content="Redakcja FitPo50" name="author">
+ <meta content="Redakcja FitPo50" property="article:author">
+ <script type="application/ld+json">${JSON.stringify({'@type':'BlogPosting',author:{'@type':'Organization',name:'Redakcja FitPo50'},description,datePublished:'2026-09-30T10:00:00+02:00',dateModified:'2026-09-30T11:00:00+02:00',speakable:{'@type':'SpeakableSpecification',cssSelector:['#quick-answer']}})}</script>
  <script type="application/ld+json">${JSON.stringify({'@type':'BreadcrumbList',itemListElement:[]})}</script>`;
  assert.deepEqual(validateArticleHeadContract(html).errors, []);
 });

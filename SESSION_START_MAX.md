@@ -38,7 +38,7 @@ Dodatkowo według zadania:
 ### 3. Zasady bezwzględne
 
 - Zero generycznych tekstów, placeholderów i zgadywania.
-- Nowy artykuł, import, każda aktualizacja, `popraw-seo` i `napraw paczkę N` przechodzą ten sam pełny Quality Gate z `ARTICLE_STANDARD.md`, obejmujący całą stronę i wszystkie artefakty.
+- Nowy artykuł i import podlegają kontrolom z `ARTICLE_STANDARD.md`. Każda aktualizacja i `popraw-seo` przechodzą pełne bramki automatyczne oraz przegląd redakcyjny i wizualny zakresu zmian; `napraw paczkę N` zachowuje pełny zakres.
 - Liczba sekcji i obrazów wynika z realnego zakresu tematu. Nie wydłużaj tekstu dla minimum; wymagaj hero i odrębnego obrazu dla każdej głównej sekcji merytorycznej.
 - JSON z zewnątrz jest draftem. Sprawdź logikę akapit po akapicie, dowody, FAQ, intencję, linki i prawdziwe obrazy.
 - Każda liczba, próg, cena, ryzyko, mechanizm lub teza medyczna wymaga konkretnego źródła i mapowania claimu.

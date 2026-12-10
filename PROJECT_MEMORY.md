@@ -92,7 +92,7 @@ Start sesji jest wyłącznie odczytowy. Nie wykonuj wtedy `pull`, `restore`, eks
 
 ## 5. Publikacja artykułu z JSON-u
 
-- Przygotowanie i jawna redakcja materiału spełniają standard treści z `ARTICLE_STANDARD.md`; odpowiada za nie Pisarz. Zwykłe `article:add` odbiera paczkę technicznie. `popraw-seo` i `napraw paczkę N` zachowują własny, jawnie zlecony pełny zakres redakcyjny.
+- Przygotowanie i jawna redakcja materiału spełniają standard treści z `ARTICLE_STANDARD.md`; odpowiada za nie Pisarz. Zwykłe `article:add` odbiera paczkę technicznie. `popraw-seo` obejmuje redakcyjnie zakres zmian, a `napraw paczkę N` zachowuje pełny zakres redakcyjny.
 - JSON od autora nie jest dowodem prawdziwości twierdzeń. Techniczny import nie wydaje certyfikatu merytorycznego, nie pobiera źródeł ani nie ocenia ponownie FAQ, dowodów, SEO i znaczenia obrazów.
 - Zbiorczy audyt techniczny → gotowy pakiet roboczy → jeden staging HTML/PDF i `TECHNICAL_PASS` → atomowe dodanie lokalne. Commit i wysyłka są osobnym etapem po zgodzie. Dotychczasowe nazwy `DRAFT`/`CONTENT_READY` pozostają nazwami istniejącego mechanizmu, nie dowodem wykonania kontroli redakcyjnej.
 - Plik z `Downloads` pozostaje bez zmian. Pipeline pracuje na kontrolowanej kopii i nie archiwizuje zużytego JSON-u w repo.
@@ -196,7 +196,16 @@ Poniższe wymagania są kontraktem Pisarza i jawnie zleconej redakcji. Techniczn
 - Lokalny komplet ma status `VALIDATED_LOCALLY_AWAITING_USER_RELEASE_APPROVAL`, nie `DEPLOYED`. Końcowa lista GSC pozostaje pusta do kontroli publicznego HTTP 200, canonical, `dateModified`, zatwierdzonej treści, sitemap i PDF oraz statusu `LIVE_DEPLOYED_AND_VALIDATED`.
 - Po każdym wdrożeniu obejmującym zmianę artykułu agent przypomina Grzegorzowi o ręcznym zgłoszeniu objętych URL-i w GSC. Nie zgłasza ich automatycznie i nie przypomina o tym przy zmianach wyłącznie kodu lub dokumentacji.
 - Jeśli którykolwiek etap po akceptacji ID nie przejdzie, agent zgłasza dokładny bloker. Nie wolno pomijać PDF, mirroru, sitemap, kontroli live ani listy GSC; commit, push, deploy i IndexNow nadal wymagają osobnego „tak” użytkownika po raporcie.
-- Każdy artykuł zmieniany przez `popraw-seo` musi przejść pełną walidację jak nowy artykuł i spełnić wszystkie aktualne wymagania `ARTICLE_STANDARD.md`. Kontrola obejmuje całą stronę i wszystkie artefakty, również niezmienione sekcje; łączy walidatory z rzeczywistym przeglądem redakcyjnym i wizualnym. Sam PASS HTML nie wystarcza, a brak starego JSON-u nie pozwala pominąć bramek treści, dowodów lub architektury. Pełny kontrakt i sposób dokumentowania wyników określa sekcja „Pełna walidacja po `popraw-seo`” w `ARTICLE_STANDARD.md`.
+- `popraw-seo` wymaga pełnych bramek automatycznych całej strony oraz przeglądu redakcyjnego i wizualnego zakresu zmian, zgodnie z `ARTICLE_STANDARD.md`. Niezmienione obrazy dziedziczą wcześniejszą ocenę przy zgodnych hashach wszystkich wariantów; sam PASS HTML nie wystarcza.
+
+### Reguła pełnej luki i konsultacji Pisarza
+
+- Kandydat `BOOST`, `ROKUJE` lub `NAPRAWA` musi mieć pełną, jawną lukę: `fraza GSC → obecny tekst na stronie → konkretny nowy tekst`. Brak któregoś elementu oznacza `MONITORING`; URL zostaje w raporcie, ale nie trafia do fali, selekcji ani sugestii patcha.
+- Propozycja linku nie przechodzi, jeśli wynika wyłącznie z podobieństwa słów. Musi mieć ujawnioną frazę GSC, konkretny akapit źródłowy potwierdzający frazę oraz dokładny tekst nowego linku.
+- Codex ocenia techniczną i logiczną kompletność propozycji: frazę, różnicę `BYŁO → BĘDZIE`, konkret, zgodność z miejscem i brak generycznej sugestii. Nie rozstrzyga sam nowych twierdzeń zdrowotnych, liczb, ryzyk ani źródeł.
+- Do Pisarza kieruj pytanie z pełnym kontekstem, bez odsyłania go do samodzielnego szukania: ID i URL, fraza GSC, strona źródłowa, obecny akapit, proponowany dokładny tekst oraz prośba o odpowiedź `TAK` albo `NIE`. Przy `NIE` poproś o właściwy akapit, anchor albo decyzję o rezygnacji.
+- Wzór pytania: `Pisarzu, dla [ID/URL], fraza GSC: „[fraza]”. Źródło: [plik]. Obecny akapit: „[tekst]”. Proponowany tekst: „[tekst/link]”. Czy to właściwy kontekst i zmiana? Odpowiedz TAK/NIE; przy NIE wskaż właściwe miejsce, anchor albo powód rezygnacji.`
+- Dla nowych faktów, liczb, ryzyk i źródeł Pisarz wskazuje potrzebę konsultacji z Badaczem; nie zatwierdzamy takich zmian samą oceną SEO.
 
 ### `popraw-ai`
 

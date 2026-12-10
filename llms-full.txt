@@ -2,7 +2,7 @@
 
 source: https://fitpo50.pl/
 language: pl-PL
-generated_at: 2026-12-01T08:30:00.000Z
+generated_at: 2026-12-09T19:52:52.000Z
 articles_count: 122
 
 ## Otyłość sarkopeniczna: mięśnie, tłuszcz i diagnoza
@@ -10550,7 +10550,7 @@ Ferrytyna norma po 50 nie jest jedną liczbą, którą laboratorium dopisuje do 
 
 - U mężczyzn po 50. roku życia wysoka ferrytyna zdarza się częściej niż niedobór; u kobiet po menopauzie zapasy zwykle rosną, ale niedobór nadal się zdarza i wymaga szukania przyczyny, także w przewodzie pokarmowym.
 
-- Żelaza nie bierze się na ślepo ani „na próbę” po menopauzie i u mężczyzn; odstępy z lekami ustala się według ulotki, a czarne stolce, chudnięcie, trudność w połykaniu albo ból brzucha razem z niską ferrytyną lub anemią wymagają szybkiej wizyty.
+- Żelaza nie bierze się na ślepo ani „na próbę” po menopauzie i u mężczyzn; odstępy z lekami ustala się według ulotki, a czarne stolce, chudnięcie i trudność w połykaniu, a także ból brzucha przy niskiej ferrytynie lub anemii, wymagają szybkiej wizyty.
 
 ## Co pokazuje badanie ferrytyny i czym różni się od żelaza w surowicy?
 
@@ -10652,7 +10652,7 @@ Amerykańskie wytyczne AGA z 2020 roku u bezobjawowych kobiet po menopauzie i m�
 
 Leczenia żelazem, gdy niedobór jest już potwierdzony, zwykle nie odkłada się do czasu endoskopii, chyba że kolonoskopia jest zaplanowana niebawem. Innymi słowy: szuka się przyczyny i uzupełnia braki, a nie wybiera tylko jednej z tych dróg. Artykuł nie zastępuje skierowania; ma pomóc zrozumieć, dlaczego lekarz o tych badaniach mówi.
 
-Do lekarza trzeba się zgłosić szybko, gdy wraz z anemią albo niską ferrytyną pojawiają się czarne lub krwawe stolce, chudnięcie bez wyraźnej przyczyny, trudność w połykaniu albo ból brzucha. To sygnały alarmowe ze strony przewodu pokarmowego, których nie tłumaczy się samemu suplementem.
+Do lekarza trzeba się zgłosić szybko, gdy pojawiają się czarne lub krwawe stolce, chudnięcie bez wyraźnej przyczyny albo trudność w połykaniu. Szybkiej wizyty wymaga też ból brzucha, gdy towarzyszy mu anemia albo niska ferrytyna. To sygnały alarmowe ze strony przewodu pokarmowego, których nie tłumaczy się samemu suplementem.
 
 Endoskopia bywa nieprzyjemna w wyobraźni, ale odkładanie jej „na później, aż żelazo wstanie” nie rozwiązuje przyczyny. Warto zapytać lekarza, po co konkretnie ma być gastroskopia albo kolonoskopia, czy przygotowanie można dostosować do innych chorób i co się stanie, jeśli badanie nic nie pokaże. Świadoma zgoda jest częścią opieki, a nie formalnością.
 

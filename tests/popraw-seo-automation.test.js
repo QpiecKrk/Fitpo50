@@ -14,6 +14,29 @@ const { verifyLiveResponses } = require('../scripts/lib/popraw-seo-live-verifier
 
 const ROOT = path.resolve(__dirname, '..');
 
+test('SEO dziedziczy wyłącznie identyczne warianty i placement obrazów', () => {
+  const { inheritedSeoImages } = require('../scripts/lib/article-visual-review');
+  const image = { placement: 'hero', technical_status: 'PASS', variants: Object.fromEntries(['avif', 'webp', 'jpg'].map((ext) => [ext, { file: `assets/hero.${ext}`, sha256: 'a'.repeat(64) }])) };
+  image.inventory_sha256 = require('../scripts/lib/article-visual-review').imageInventoryHash(image);
+  const report = { version: 3, status: 'PREVIEW_READY', technical_review: { status: 'TECHNICAL_PASS', errors: [] }, errors: [], artifacts: { html_source: { sha256: 'x' }, html_site: { sha256: 'x' }, pdf_source: { sha256: 'y' }, pdf_site: { sha256: 'y' } }, images: [image], visual_review: { status: 'NOT_REQUIRED' } };
+  const headHash = () => 'a'.repeat(64);
+  assert.equal(inheritedSeoImages([image], [image], report, headHash)[0].status, 'inherited');
+  assert.equal(inheritedSeoImages([image], [image], report, () => 'b'.repeat(64)), null);
+  assert.equal(inheritedSeoImages([{ ...image, placement: 'nowy' }], [image], report, headHash), null);
+});
+
+test('SEO odrzuca z automatycznej ścieżki zmiany układu i tekst w tabeli', () => {
+  const { seoTextOnlyOperation } = require('../scripts/lib/article-visual-review');
+  assert.equal(seoTextOnlyOperation({ before: '<p>Stare <a href="x">słowa</a>.</p>', after: '<p>Nowe słowa.</p>' }, '<p>Stare <a href="x">słowa</a>.</p>'), true);
+  assert.equal(seoTextOnlyOperation({ before: 'stare', after: 'nowe' }, '<table><tr><td>stare</td></tr></table>'), false);
+  assert.equal(seoTextOnlyOperation({ before: '<p>stare</p>', after: '<div>nowe</div>' }, '<p>stare</p>'), false);
+  assert.equal(seoTextOnlyOperation({ before: 'old-class', after: 'new-class' }, '<div class="old-class">tekst</div>'), false);
+  assert.equal(seoTextOnlyOperation({ before: 'stary opis', after: 'nowy opis' }, '<meta name="description" content="stary opis">'), true);
+  assert.equal(seoTextOnlyOperation({ before: 'old.jpg', after: 'new.jpg' }, '<meta property="og:image" content="old.jpg">'), false);
+  assert.equal(seoTextOnlyOperation({ before: 'stare', after: 'nowe' }, '<script>stare</script>'), false);
+  assert.equal(seoTextOnlyOperation({ before: 'stare', after: 'nowe' }, '<script type="application/ld+json">stare</script>'), true);
+});
+
 test('patch FAQ uses the shared GSC/PAA/autocomplete contract and rejects manual research', () => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'seo-faq-'));
   const manifest = validManifest(root);

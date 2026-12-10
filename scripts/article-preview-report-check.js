@@ -14,4 +14,4 @@ if (!result.ok) {
   result.errors.forEach((error) => console.error(`[FAIL] ${error}`));
   process.exit(2);
 }
-console.log(`[PASS] PREVIEW_READY v3 = TECHNICAL_PASS + VISUAL_REVIEW_VERIFIED: ${slug}.`);
+console.log(`[PASS] PREVIEW_READY v3 = TECHNICAL_PASS + ${result.report.visual_review?.status || 'UNKNOWN'}: ${slug}.`);

@@ -4,7 +4,7 @@
 
 Użytkownik podaje tylko `popraw-seo`, a po raporcie zatwierdza konkretne ID. Nie musi znać ani uruchamiać komend technicznych. Akceptacja ID pozwala agentowi przygotować i zwalidować paczkę lokalnie, po czym agent raportuje wynik; nie jest zgodą na commit, push, deploy ani IndexNow.
 
-1. pełny przegląd każdego artykułu według wymagań nowej publikacji, naprawa wykrytych problemów oraz przygotowanie konkretnych tekstów i `data/reports/popraw-seo-patches.json`,
+1. przegląd redakcyjny zakresu zmian oraz przygotowanie konkretnych tekstów i `data/reports/popraw-seo-patches.json`,
 2. kontrola SHA-256 wszystkich plików oraz dry-run,
 3. atomowe `popraw-seo:apply`,
 4. `dateModified`, PDF, `_site`, sitemap i pełne walidatory,
@@ -14,7 +14,7 @@ Użytkownik podaje tylko `popraw-seo`, a po raporcie zatwierdza konkretne ID. Ni
 
 Jeśli dowolny etap nie może się zakończyć, agent nie pomija go i nie ogłasza sukcesu. Zwraca `BLOCKED` z nazwą etapu, przyczyną, cofniętymi zmianami i konkretnym działaniem naprawczym.
 
-Każdy zmieniany artykuł przechodzi **pełną walidację jak nowy artykuł**, zgodnie z [kanonicznym standardem](../ARTICLE_STANDARD.md#pełna-walidacja-po-popraw-seo). Dotyczy to wszystkich wymagań, całej strony i wszystkich jej artefaktów, także przy drobnej zmianie SEO. Samo uruchomienie `popraw-seo:apply` i uzyskanie PASS lokalnych walidatorów nie zastępuje kontroli dowodów, logiki, architektury ani rzeczywistej kontroli wizualnej. Agent dokumentuje komplet wyników dla każdego URL-a; bez pełnego PASS nie promuje stagingu ani nie publikuje.
+Każdy zmieniany artykuł przechodzi pełne bramki automatyczne; przegląd redakcyjny i wizualny dotyczy zakresu zmian zgodnie z [kanonicznym standardem](../ARTICLE_STANDARD.md#pełna-walidacja-po-popraw-seo). `reason` i `basis` dokumentują podstawę każdej operacji. Sam PASS HTML nie wystarcza.
 
 ## Kontrakt zatwierdzonego patcha
 
@@ -31,7 +31,7 @@ Manifest ma status `AWAITING_USER_APPROVAL`, `version: 1`, `source_hashes` i `it
 
 Automat blokuje placeholdery, dawny generyczny akapit `safe-links`, nieistniejące cele linków, niezgodny hash, fragment występujący zero lub więcej niż jeden raz oraz ID spoza manifestu.
 
-Przed promocją stagingu każdy artykuł wymaga jednego raportu `data/reports/article-preview/<slug>.json` w kontrakcie `version=3`. Generator zapisuje `TECHNICAL_PASS` i `VISUAL_REVIEW_PENDING`; po rzeczywistym obejrzeniu desktopu, mobile, każdego obrazu i każdej strony PDF ten sam raport może otrzymać `VISUAL_REVIEW_VERIFIED` oraz `PREVIEW_READY`. Aktywna ścieżka nie uruchamia równolegle dawnego `article-media-review`; JS i Python korzystają z jednego schema oraz wspólnych fixture wyłącznie dla zgodności i zamrożonego legacy.
+Przed promocją stagingu artykuł wymaga raportu `data/reports/article-preview/<slug>.json` w kontrakcie `version=3`. Dla zmian wyłącznie tekstowych bez zmiany obrazów i układu wystarcza `TECHNICAL_PASS` z udokumentowanym dziedziczeniem niezmienionych obrazów. Pozostałe zmiany oraz centra wymagają kontroli wizualnej zgodnie z `ARTICLE_STANDARD.md`.
 
 ## Stany
 
@@ -44,4 +44,4 @@ Przed promocją stagingu każdy artykuł wymaga jednego raportu `data/reports/ar
 Końcowe artefakty to `data/reports/gsc-live-submit-queue.json` i `.txt`. Workflow GitHub publikuje je także jako artefakt `popraw-seo-gsc-live` i w swoim podsumowaniu.
 # Staging i wznowienie
 
-Zatwierdzony apply przygotowuje zarządzany staging i zwraca `AWAITING_VISUAL_REVIEW`. Po kontroli wszystkich podglądów agent stosuje review przez istniejący `article-preview-gate`, po czym wznawia tę samą operację z `--promote-stage <katalog-stagingu>`. `article-preview-report-check --require-render-files` ponownie sprawdza hashe przed promocją. Pełny kontrakt centrów opisuje [topic-center-pipeline.md](topic-center-pipeline.md).
+Zatwierdzony apply przygotowuje zarządzany staging. Zakres zmian określa, czy wystarcza `TECHNICAL_PASS`, czy potrzebny jest przegląd wizualny; `article-preview-report-check --require-render-files` sprawdza hashe przed promocją. Pełny kontrakt centrów opisuje [topic-center-pipeline.md](topic-center-pipeline.md).

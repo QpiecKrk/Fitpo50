@@ -5,6 +5,8 @@ const fs = require('fs');
 const path = require('path');
 const { CONTRACT, imageInventoryHash, reviewEnvelope, technicalEvidenceIsClean, validateVisualReview } = require('./article-visual-review');
 const { pageKind } = require('./publication-page-kind');
+const { spawnSync } = require('node:child_process');
+const { resolveWorkspaceProjectRoot } = require('./temp-workspace');
 
 function sha256File(file) {
   return crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
@@ -95,6 +97,37 @@ function validateV3Report(root, report, options, errors) {
   }
 
   const images = Array.isArray(report.images) ? report.images : [];
+  if (report.seo_inheritance?.status === 'inherited') {
+    const scope = report.seo_inheritance;
+    const commit = String(scope.source || '').match(/^HEAD:([a-f0-9]{40,64})$/)?.[1];
+    if (!commit || !Array.isArray(scope.images) || scope.images.length !== images.length || !Array.isArray(scope.operations) || !scope.operations.length) errors.push('SEO: brak kompletnego dowodu dziedziczenia.');
+    else {
+      const sourceRoot = resolveWorkspaceProjectRoot(root);
+      for (const image of images) {
+        const inherited = scope.images.find((item) => item.placement === image.placement);
+        if (inherited?.status !== 'inherited' || !['VERIFIED', 'NOT_REQUIRED'].includes(inherited.previous_status)) { errors.push(`SEO ${image.placement}: brak wcześniejszego statusu.`); continue; }
+        for (const ext of CONTRACT.required_variants) {
+          const variant = image.variants?.[ext];
+          const prior = inherited.variants?.[ext];
+          const result = spawnSync('git', ['show', `${commit}:${variant?.file || ''}`], { cwd: sourceRoot, encoding: null, maxBuffer: 40 * 1024 * 1024 });
+          const hash = result.status === 0 ? crypto.createHash('sha256').update(result.stdout).digest('hex') : '';
+          if (!variant || prior?.file !== variant.file || prior?.sha256 !== variant.sha256 || hash !== variant.sha256) errors.push(`SEO ${image.placement}/${ext}: zmieniony wariant względem HEAD.`);
+        }
+      }
+      const source = spawnSync('git', ['show', `${commit}:${report.slug}.html`], { cwd: sourceRoot, encoding: 'utf8', maxBuffer: 40 * 1024 * 1024 });
+      const { seoTextOnlyOperation, inheritedSeoImages } = require('./article-visual-review');
+      if (source.status !== 0 || !scope.operations.every((operation) => seoTextOnlyOperation(operation, source.stdout))) errors.push('SEO: zmiana nie jest wyłącznie tekstowa.');
+      const previous = spawnSync('git', ['show', `${commit}:data/reports/article-preview/${report.slug}.json`], { cwd: sourceRoot, encoding: 'utf8', maxBuffer: 40 * 1024 * 1024 });
+      try {
+        const old = previous.status === 0 ? JSON.parse(previous.stdout) : null;
+        const expected = inheritedSeoImages(images, old?.images, old, (file) => {
+          const result = spawnSync('git', ['show', `${commit}:${file}`], { cwd: sourceRoot, encoding: null, maxBuffer: 40 * 1024 * 1024 });
+          return result.status === 0 ? crypto.createHash('sha256').update(result.stdout).digest('hex') : '';
+        });
+        if (!expected || JSON.stringify(expected) !== JSON.stringify(scope.images)) errors.push('SEO: status dziedziczenia nie odpowiada raportowi z HEAD.');
+      } catch (_error) { errors.push('SEO: nie można zweryfikować raportu źródłowego.'); }
+    }
+  }
   let allowsEmptyImageInventory = false;
   try {
     const htmlSource = safeRelative(root, report.artifacts?.html_source?.file);
@@ -133,6 +166,7 @@ function validateV3Report(root, report, options, errors) {
   });
 
   if (options.requireReady !== false) {
+    if (report.seo_inheritance?.status === 'review_required' && report.visual_review?.status !== CONTRACT.verified_status) errors.push('SEO: zmiana wymaga przeglądu wizualnego.');
     if (report.status !== CONTRACT.ready_status) errors.push(`Raport nie ma statusu ${CONTRACT.ready_status} (${report.status || 'brak'}).`);
     const visualReviewVerified = report.visual_review?.status === CONTRACT.verified_status;
     const visualReviewAttempted = visualReviewVerified

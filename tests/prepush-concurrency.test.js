@@ -19,6 +19,22 @@ test('CMP ma jawny zakres i test; nieznane pliki pozostają zablokowane', () => 
   assert.equal(classifyChangedFiles(['src/inne.ts']).blocked, true);
 });
 
+test('popraw-seo rozpoznaje raporty i testy artykułu, ale blokuje nieznane ścieżki', () => {
+  const known = [
+    'scripts/article-preview-report-check.js',
+    'scripts/lib/article-visual-review.js',
+    'tests/article-content-consistency.test.js',
+    'data/reports/ferrytyna-korekta-patches.json',
+  ];
+  for (const file of known) {
+    const result = classifyChangedFiles([file]);
+    assert.equal(result.blocked, false, file);
+  }
+  for (const file of ['scripts/inny-nieznany.js', 'data/reports/x/y-patches.json']) {
+    assert.equal(classifyChangedFiles([file]).blocked, true, file);
+  }
+});
+
 test('kontrola CMP blokuje pominięty test', () => {
   const { assertCmpTestPassed } = require('../scripts/run-all-prepush');
   assert.throws(() => assertCmpTestPassed('ok 1 test # SKIP\n# tests 1\n# pass 0'), /pominięty/);

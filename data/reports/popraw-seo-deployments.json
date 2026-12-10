@@ -1,66 +1,27 @@
 {
   "version": 2,
-  "generated_at": "2026-11-20T07:23:34+01:00",
+  "generated_at": "2026-12-09T20:52:52+01:00",
   "status": "COMMITTED_LOCALLY_AWAITING_LIVE_DEPLOYMENT",
-  "source_report_generated_at": "2026-11-19T09:35:21+01:00",
+  "source_report_generated_at": "",
   "approved_ids": [
-    "ROKUJE 4",
-    "NAPRAWA 7",
-    "NAPRAWA 6"
+    "NAPRAWA 1"
   ],
   "targets": [
     {
-      "id": "ROKUJE 4",
-      "file": "wino-i-miesnie-po-50.html",
-      "url": "https://fitpo50.pl/wino-i-miesnie-po-50.html",
+      "id": "NAPRAWA 1",
+      "file": "ferrytyna-norma-po-50.html",
+      "url": "https://fitpo50.pl/ferrytyna-norma-po-50.html",
       "target_changed": true,
-      "date_modified": "2026-11-20T07:23:34+01:00",
+      "date_modified": "2026-12-09T20:52:52+01:00",
       "content_needles": [
-        "<title>Alkohol po treningu po 50: mięśnie, sen i regeneracja | FitPo50</title>",
-        "<meta property=\"og:title\" content=\"Alkohol po treningu po 50: mięśnie, sen i regeneracja\"/>",
-        "<meta name=\"twitter:title\" content=\"Alkohol po treningu po 50: mięśnie, sen i regeneracja\"/>"
+        "a czarne stolce, chudnięcie i trudność w połykaniu, a także ból brzucha przy niskiej ferrytynie lub anemii, wymagają szybkiej wizyty",
+        "<p>Do lekarza trzeba się zgłosić szybko, gdy pojawiają się czarne lub krwawe stolce, chudnięcie bez wyraźnej przyczyny albo trudność w połykaniu. Szybkiej wizyty wymaga też ból brzucha, gdy towarzyszy mu anemia albo niska ferrytyna. To sygnały alarmowe ze strony przewodu pokarmowego, których nie tłumaczy się samemu suplementem.</p>"
       ],
-      "expected_html_sha256": "3ff4fff3d49aa22868ec14fbb0fbd77a73b6ab62ad1f03bb72e100ece03499f9",
-      "pdf_url": "https://fitpo50.pl/assets/pdf/wino-i-miesnie-po-50.pdf",
+      "expected_html_sha256": "265b6f646f87634aced3efc687a0e3426affcf38550842bf23a5c71c1ce27f35",
+      "pdf_url": "https://fitpo50.pl/assets/pdf/ferrytyna-norma-po-50.pdf",
       "source_pages_for_recrawl": [],
       "source_pages": [],
-      "expected_pdf_sha256": "9b3a2db3753099ed59771ea82addb1b2f342a0b8a94bfb3adbce01acdec9a284"
-    },
-    {
-      "id": "NAPRAWA 7",
-      "file": "post-przerywany-intermittent-fasting-po-50-korzysci-metaboliczne-ryzyko-utraty-miesni.html",
-      "url": "https://fitpo50.pl/post-przerywany-intermittent-fasting-po-50-korzysci-metaboliczne-ryzyko-utraty-miesni.html",
-      "target_changed": true,
-      "date_modified": "2026-11-20T07:23:34+01:00",
-      "content_needles": [
-        "<title>Post przerywany 14/10 po 50: efekty, mięśnie i ryzyko | FitPo50</title>",
-        "<meta property=\"og:title\" content=\"Post przerywany 14/10 po 50: efekty, mięśnie i ryzyko\">",
-        "<meta name=\"twitter:title\" content=\"Post przerywany 14/10 po 50: efekty, mięśnie i ryzyko\">",
-        "<meta property=\"og:image\" content=\"https://fitpo50.pl/assets/if-50plus-hero.jpg\">",
-        "<meta name=\"twitter:image\" content=\"https://fitpo50.pl/assets/if-50plus-hero.jpg\">"
-      ],
-      "expected_html_sha256": "646349bcb818fd59ce1395280d6b855752ae6ae1a02684a13141ca522561ce5f",
-      "pdf_url": "https://fitpo50.pl/assets/pdf/post-przerywany-intermittent-fasting-po-50-korzysci-metaboliczne-ryzyko-utraty-miesni.pdf",
-      "source_pages_for_recrawl": [],
-      "source_pages": [],
-      "expected_pdf_sha256": "61f53b5841434382bff2c48565089ecb4f49f481318da6bcb8200129eaf13b83"
-    },
-    {
-      "id": "NAPRAWA 6",
-      "file": "dieta-po-50.html",
-      "url": "https://fitpo50.pl/dieta-po-50.html",
-      "target_changed": true,
-      "date_modified": "2026-11-20T07:23:34+01:00",
-      "content_needles": [
-        "<title>Odchudzanie po 50: dieta, białko i realny plan | FitPo50</title>",
-        "<meta property=\"og:title\" content=\"Odchudzanie po 50: dieta, białko i realny plan\">",
-        "<meta name=\"twitter:title\" content=\"Odchudzanie po 50: dieta, białko i realny plan\">"
-      ],
-      "expected_html_sha256": "a8c747dc8a82bd88f71ce65a8d924019b398c288ef70eb504b6c944577ea2f50",
-      "pdf_url": "https://fitpo50.pl/assets/pdf/dieta-po-50.pdf",
-      "source_pages_for_recrawl": [],
-      "source_pages": [],
-      "expected_pdf_sha256": "f125c1c7866fd805a5266ebdd813796de7e839f37b59205f00bb1012dd4952ae"
+      "expected_pdf_sha256": "f48fb11eb8383a44a494ceea287b9a5d3e87f4d2fd5c2fa1733d6788bc429ab0"
     }
   ],
   "deployments": [
@@ -417,6 +378,33 @@
           "source_pages_for_recrawl": [],
           "source_pages": [],
           "expected_pdf_sha256": "f125c1c7866fd805a5266ebdd813796de7e839f37b59205f00bb1012dd4952ae"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "generated_at": "2026-12-09T20:52:52+01:00",
+      "status": "COMMITTED_LOCALLY_AWAITING_LIVE_DEPLOYMENT",
+      "source_report_generated_at": "",
+      "approved_ids": [
+        "NAPRAWA 1"
+      ],
+      "targets": [
+        {
+          "id": "NAPRAWA 1",
+          "file": "ferrytyna-norma-po-50.html",
+          "url": "https://fitpo50.pl/ferrytyna-norma-po-50.html",
+          "target_changed": true,
+          "date_modified": "2026-12-09T20:52:52+01:00",
+          "content_needles": [
+            "a czarne stolce, chudnięcie i trudność w połykaniu, a także ból brzucha przy niskiej ferrytynie lub anemii, wymagają szybkiej wizyty",
+            "<p>Do lekarza trzeba się zgłosić szybko, gdy pojawiają się czarne lub krwawe stolce, chudnięcie bez wyraźnej przyczyny albo trudność w połykaniu. Szybkiej wizyty wymaga też ból brzucha, gdy towarzyszy mu anemia albo niska ferrytyna. To sygnały alarmowe ze strony przewodu pokarmowego, których nie tłumaczy się samemu suplementem.</p>"
+          ],
+          "expected_html_sha256": "265b6f646f87634aced3efc687a0e3426affcf38550842bf23a5c71c1ce27f35",
+          "pdf_url": "https://fitpo50.pl/assets/pdf/ferrytyna-norma-po-50.pdf",
+          "source_pages_for_recrawl": [],
+          "source_pages": [],
+          "expected_pdf_sha256": "f48fb11eb8383a44a494ceea287b9a5d3e87f4d2fd5c2fa1733d6788bc429ab0"
         }
       ]
     }

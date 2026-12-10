@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "status": "AWAITING_USER_APPROVAL",
+  "source_hashes": {"ferrytyna-norma-po-50.html": "faa71b932ef11fb55945132e3f9c2441bf947487235aa960022211da82ac487d"},
+  "items": [{
+    "id": "NAPRAWA 1",
+    "file": "ferrytyna-norma-po-50.html",
+    "operations": [{
+      "type": "replace_exact",
+      "before": "a czarne stolce, chudnięcie, trudność w połykaniu albo ból brzucha razem z niską ferrytyną lub anemią wymagają szybkiej wizyty",
+      "after": "a czarne stolce, chudnięcie i trudność w połykaniu, a także ból brzucha przy niskiej ferrytynie lub anemii, wymagają szybkiej wizyty",
+      "reason": "korekta redakcyjna zatwierdzona przez Grzegorza 2026-12-07 (spójność z NICE NG12), źródło Pisarz, plik SHA a54827df8c01b0089708c9d29db8974bb7937558e6315dd3012bb406c969d88e",
+      "basis": [{"type": "SOURCE", "value": "https://www.nice.org.uk/guidance/ng12"}]
+    }, {
+      "type": "replace_exact",
+      "before": "<p>Do lekarza trzeba się zgłosić szybko, gdy wraz z anemią albo niską ferrytyną pojawiają się czarne lub krwawe stolce, chudnięcie bez wyraźnej przyczyny, trudność w połykaniu albo ból brzucha. To <a href=\"dyskopatia-po-50.html\">sygnały alarmowe</a> ze strony przewodu pokarmowego, których nie tłumaczy się samemu suplementem.</p>",
+      "after": "<p>Do lekarza trzeba się zgłosić szybko, gdy pojawiają się czarne lub krwawe stolce, chudnięcie bez wyraźnej przyczyny albo trudność w połykaniu. Szybkiej wizyty wymaga też ból brzucha, gdy towarzyszy mu anemia albo niska ferrytyna. To sygnały alarmowe ze strony przewodu pokarmowego, których nie tłumaczy się samemu suplementem.</p>",
+      "reason": "korekta redakcyjna zatwierdzona przez Grzegorza 2026-12-07 (spójność z NICE NG12), źródło Pisarz, plik SHA a54827df8c01b0089708c9d29db8974bb7937558e6315dd3012bb406c969d88e",
+      "basis": [{"type": "SOURCE", "value": "https://www.nice.org.uk/guidance/ng12"}]
+    }]
+  }]
+}

@@ -109,6 +109,15 @@ test('standardowy artykuł po TECHNICAL_PASS nie zatrzymuje się na VISUAL_REVIE
   assert.equal(ready.ok, true, ready.errors.join('\n'));
 });
 
+test('SEO blokuje promocję gdy obraz lub układ wymaga review', () => {
+  const value = fixture();
+  value.report.status = CONTRACT.ready_status;
+  value.report.visual_review.status = 'NOT_REQUIRED';
+  value.report.seo_inheritance = { status: 'review_required' };
+  fs.writeFileSync(value.reportPath, JSON.stringify(value.report));
+  assert.match(validatePreviewReport(value.root, value.slug).errors.join('\n'), /wymaga przeglądu wizualnego/);
+});
+
 test('kompletne review desktopu, mobile, każdego obrazu i strony PDF daje PREVIEW_READY', () => {
   const value = fixture();
   saveReviewed(value);
@@ -150,6 +159,10 @@ test('topic center bez obrazów ma kompletne puste inventory, ale zwykły artyku
   fs.writeFileSync(center.reportPath, JSON.stringify(center.report));
   const result = validatePreviewReport(center.root, center.slug, { requireReady: false });
   assert.equal(result.ok, true, result.errors.join('\n'));
+  center.report.status = CONTRACT.ready_status;
+  center.report.visual_review.status = 'NOT_REQUIRED';
+  fs.writeFileSync(center.reportPath, JSON.stringify(center.report));
+  assert.match(validatePreviewReport(center.root, center.slug).errors.join('\n'), /VISUAL_REVIEW_VERIFIED/);
 });
 
 test('zmiana kontrolowanego pliku po review blokuje', () => {

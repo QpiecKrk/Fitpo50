@@ -15,7 +15,10 @@ const {
   applyVisualReview,
   createReviewTemplate,
   imageInventoryHash,
+  inheritedSeoImages,
+  seoTextOnlyOperation,
 } = require('./lib/article-visual-review');
+const { readWorkspaceManifest } = require('./lib/temp-workspace');
 
 function parseArgs(argv) {
   const out = {};
@@ -72,20 +75,22 @@ function imageArtifacts(root, images, errors) {
   }).map((image) => ({ ...image, inventory_sha256: imageInventoryHash(image) }));
 }
 
-function collectDomInventory(isCenter) {
+function collectDomInventory(config) {
+  const isCenter = typeof config === 'object' ? config.isCenter : config;
+  const doc = typeof config === 'object' && config.html ? new DOMParser().parseFromString(config.html, 'text/html') : document;
   const normalize = (value) => String(value || '').replace(/\s+/g, ' ').trim();
   const slugify = (value) => normalize(value).toLowerCase().normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  const root = isCenter ? document.querySelector('main') : document.querySelector('article.article-content');
+  const root = isCenter ? doc.querySelector('main') : doc.querySelector('article.article-content');
   const tables = [...(root?.querySelectorAll('table') || [])];
   const tableErrors = tables.filter((table) => !table.closest('.article-table-wrap')).map((_table, index) => `tabela ${index + 1}: brak .article-table-wrap`);
   const roots = [];
-  const hero = document.querySelector('section.article-intro-grid .article-hero picture');
+  const hero = doc.querySelector('section.article-intro-grid .article-hero picture');
   if (hero) roots.push({ picture: hero, role: 'hero' });
   if (isCenter) {
     [...(root?.querySelectorAll('picture') || [])].forEach((picture) => { if (picture !== hero) roots.push({ picture, role: 'center' }); });
   } else {
-    const quick = document.querySelector('#quick-answer');
+    const quick = doc.querySelector('#quick-answer');
     if (quick && !quick.closest('article.article-content')) [...quick.querySelectorAll('picture')].forEach((picture) => roots.push({ picture, role: 'quick-answer' }));
     [...(root?.querySelectorAll('picture') || [])]
       .filter((picture) => !picture.closest('.share-article-section, .reading-room, .porady-preview'))
@@ -124,12 +129,12 @@ function collectDomInventory(isCenter) {
       },
     };
   });
-  const quickAnswer = document.querySelector('#quick-answer');
+  const quickAnswer = doc.querySelector('#quick-answer');
   const externalQuickAnswer = quickAnswer && !quickAnswer.closest('article.article-content') ? quickAnswer : null;
   const textRoots = isCenter ? [root] : [externalQuickAnswer, root];
   const text = textRoots.filter(Boolean).map((item) => {
     const parts = [];
-    const walker = document.createTreeWalker(item, NodeFilter.SHOW_TEXT);
+    const walker = doc.createTreeWalker(item, NodeFilter.SHOW_TEXT);
     while (walker.nextNode()) {
       const textNode = walker.currentNode;
       if (!textNode.parentElement?.closest('.share-article-section, .reading-room, .porady-preview')) {
@@ -410,6 +415,28 @@ async function main() {
   const pdf = path.join(root, 'assets', 'pdf', `${slug}.pdf`);
   const sitePdf = path.join(root, '_site', 'assets', 'pdf', `${slug}.pdf`);
   const errors = [];
+  let seoBaseline = null;
+  if (args['seo-ids']) {
+    const workspace = readWorkspaceManifest(root);
+    const sourceRoot = workspace?.workspace_type === 'article-publication-staging' && workspace.project_root;
+    if (sourceRoot) {
+      const readHead = (file) => spawnSync('git', ['show', `HEAD:${file}`], { cwd: sourceRoot, encoding: null, maxBuffer: 40 * 1024 * 1024 });
+      const head = spawnSync('git', ['rev-parse', 'HEAD'], { cwd: sourceRoot, encoding: 'utf8' });
+      const source = readHead(`${slug}.html`);
+      const old = readHead(`data/reports/article-preview/${slug}.json`);
+      const manifestFile = path.join(root, 'seo-input-manifest.json');
+      if (head.status === 0 && source.status === 0 && old.status === 0 && fs.existsSync(manifestFile)) {
+        const manifest = JSON.parse(fs.readFileSync(manifestFile, 'utf8'));
+        const ids = String(args['seo-ids']).split(',').map((id) => id.trim());
+        const operations = (manifest.items || []).filter((item) => ids.includes(item.id)).flatMap((item) => (item.operations || []).filter((operation) => (operation.file || item.file) === `${slug}.html`));
+        const htmlText = source.stdout.toString('utf8');
+        const sourceHash = crypto.createHash('sha256').update(source.stdout).digest('hex');
+        if (manifest.source_hashes?.[`${slug}.html`] === sourceHash && operations.length && operations.every((operation) => seoTextOnlyOperation(operation, htmlText))) {
+          seoBaseline = { sourceRoot, commit: head.stdout.trim(), htmlText, previousReport: JSON.parse(old.stdout.toString('utf8')), operations };
+        }
+      }
+    }
+  }
   for (const file of [html, siteHtml, pdf, sitePdf]) if (!fs.existsSync(file)) errors.push(`Brak stagingowego artefaktu: ${file}.`);
   if (errors.length) throw new Error(errors.join('\n'));
   if (sha256(html) !== sha256(siteHtml)) errors.push('HTML źródłowy i _site nie są identyczne 1:1.');
@@ -420,7 +447,7 @@ async function main() {
   const pageUrl = `file://${html}`;
   const center = pageKind(fs.readFileSync(html, 'utf8')) === 'topic_center';
   const playwright = require('playwright');
-  const { desktop, mobile, semantic } = await withChromium(playwright.chromium, async (browser) => {
+  const { desktop, mobile, semantic, baseline } = await withChromium(playwright.chromium, async (browser) => {
     const context = await browser.newContext();
     await context.route(/^https?:\/\//, (route) => route.abort());
     const page = await context.newPage();
@@ -434,10 +461,12 @@ async function main() {
     await page.goto(pageUrl, { waitUntil: 'domcontentloaded', timeout: 15000 });
     if (center) await prepareCenterPrint(page);
     const semanticResult = await page.evaluate(collectDomInventory, center);
+    const baselineResult = seoBaseline ? await page.evaluate(collectDomInventory, { isCenter: center, html: seoBaseline.htmlText }) : null;
     return {
       desktop: { ...desktopResult, technical_status: desktopErrors.length ? 'FAIL' : 'PASS', errors: desktopErrors },
       mobile: { ...mobileResult, technical_status: mobileErrors.length ? 'FAIL' : 'PASS', errors: mobileErrors },
       semantic: semanticResult,
+      baseline: baselineResult,
     };
   }, { timeoutMs: 120000, label: `Podgląd artykułu ${slug}` });
   semantic.tableErrors.forEach((error) => errors.push(error));
@@ -445,10 +474,15 @@ async function main() {
 
   const pdfResult = validatePdfStructure(pdf, semantic.text, semantic.expectedImages, path.join(previewDir, 'pdf-pages'), errors);
   const images = imageArtifacts(root, semantic.images, errors);
+  const baselineImages = baseline ? baseline.images.map((image) => ({ ...image, variants: Object.fromEntries(Object.entries(image.variants).map(([ext, file]) => [ext, { file: String(file).trim().split(/\s+/)[0].replace(/^\.\//, '') }])) })) : [];
+  const inherited = seoBaseline && !center ? inheritedSeoImages(images, baselineImages, seoBaseline.previousReport, (file) => {
+    const result = spawnSync('git', ['show', `${seoBaseline.commit}:${file}`], { cwd: seoBaseline.sourceRoot, encoding: null, maxBuffer: 40 * 1024 * 1024 });
+    return result.status === 0 ? crypto.createHash('sha256').update(result.stdout).digest('hex') : null;
+  }) : null;
   const generatedAt = warsawIso();
   const desktopScreenshot = path.join(previewDir, 'desktop.png');
   const mobileScreenshot = path.join(previewDir, 'mobile.png');
-  const standardArticleReady = !center && errors.length === 0;
+  const standardArticleReady = !center && errors.length === 0 && (!args['seo-ids'] || Boolean(inherited));
   const report = {
     version: CONTRACT.version,
     status: errors.length ? 'BLOCKED' : (standardArticleReady ? CONTRACT.ready_status : CONTRACT.pending_status),
@@ -476,6 +510,7 @@ async function main() {
       mobile: { technical_status: mobile.technical_status, viewport: { width: 390, height: 844 }, screenshot_file: relativeFile(root, mobileScreenshot), screenshot_sha256: sha256(mobileScreenshot), errors: mobile.errors },
     },
     images,
+    ...(args['seo-ids'] ? { seo_inheritance: inherited ? { status: 'inherited', source: `HEAD:${seoBaseline.commit}`, operations: seoBaseline.operations, images: inherited } : { status: 'review_required' } } : {}),
     pdf: { pages: pdfResult.pages, text_coverage: Number(pdfResult.coverage.toFixed(4)), rendered_pages: pdfResult.renders.length, page_reviews: pdfResult.pageReviews || [] },
     visual_review: {
       status: standardArticleReady ? 'NOT_REQUIRED' : CONTRACT.pending_status,
@@ -495,11 +530,11 @@ async function main() {
   if (!errors.length) {
     const validation = validatePreviewReport(root, slug, { requireReady: false, requireRenderFiles: true });
     if (!validation.ok) errors.push(...validation.errors);
-    report.status = errors.length ? 'BLOCKED' : (center ? CONTRACT.pending_status : CONTRACT.ready_status);
+    report.status = errors.length ? 'BLOCKED' : (standardArticleReady ? CONTRACT.ready_status : CONTRACT.pending_status);
     report.technical_review.status = errors.length ? 'TECHNICAL_BLOCKED' : CONTRACT.technical_status;
     report.technical_review.errors = [...errors];
     report.errors = errors;
-    report.visual_review.status = errors.length || center ? CONTRACT.pending_status : 'NOT_REQUIRED';
+    report.visual_review.status = errors.length || !standardArticleReady ? CONTRACT.pending_status : 'NOT_REQUIRED';
     atomicWriteFileSync(path.join(reportDir, `${slug}.json`), `${JSON.stringify(report, null, 2)}\n`, 'utf8');
   }
   const templatePath = path.join(previewDir, 'visual-review-template.json');
@@ -524,7 +559,7 @@ async function main() {
     process.exitCode = 2;
     return;
   }
-  if (center) {
+  if (!standardArticleReady) {
     console.log(`[${CONTRACT.pending_status}] ${slug}: ${CONTRACT.technical_status}; wymagany rzeczywisty review.`);
     console.log(`[REVIEW_TEMPLATE] ${templatePath}`);
     return;

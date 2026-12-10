@@ -99,7 +99,7 @@ To jest wejściowy kontrakt dla agentów pracujących w repozytorium. Nie zapisu
 - Raport kończy się `AWAITING_USER_APPROVAL`. Bez akceptacji konkretnych ID nie edytuj HTML.
 - Po zatwierdzeniu ID agent przygotowuje konkretny manifest patchy, dry-run, atomowy apply i rollback, PDF/_site/sitemap oraz walidację, po czym raportuje wynik. Commit, push, deploy i IndexNow wymagają osobnego „tak” użytkownika w czacie po tym raporcie; akceptacja ID ani raportu nie są taką zgodą. Jeżeli etap nie przejdzie, zgłasza bloker zamiast go pomijać.
 - Sam `git push` nie potwierdza produkcji. URL-e do GSC wolno podać dopiero po `LIVE_DEPLOYED_AND_VALIDATED`.
-- Każdy artykuł zmieniany przez `popraw-seo` przechodzi pełną walidację jak nowy artykuł i musi spełnić wszystkie aktualne wymagania `ARTICLE_STANDARD.md`, także w niezmienionych sekcjach. Obowiązują łącznie bramki automatyczne, przegląd redakcyjny i kontrola wizualna wszystkich artefaktów; sam PASS HTML nie wystarcza. Brak lub błąd dowolnej wymaganej kontroli blokuje publikację.
+- Każdy artykuł zmieniany przez popraw-seo przechodzi wszystkie bramki automatyczne jak nowy artykuł (HTML, PDF, render desktop/mobile, _site, sitemap, dateModified). Przegląd redakcyjny i kontrola wizualna obejmują zakres zmiany: zmienione fragmenty tekstu, nowe lub zmienione obrazy oraz zmienione komponenty układu. Obraz o identycznym SHA-256 wszystkich wariantów dziedziczy wcześniejszą ocenę. Sam PASS HTML nie wystarcza.
 
 ## `napraw paczkę N`
 

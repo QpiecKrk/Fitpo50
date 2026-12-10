@@ -33,7 +33,8 @@ const MODULES = [
   { files: ['scripts/prepare-article-architecture.js', 'scripts/lib/article-intent-links.js'], tests: ['tests/article-intent-links.test.js', 'tests/article-technical-flow.test.js'] },
   { files: ['scripts/article-preflight.js', 'scripts/article-contract-check.js', 'scripts/validate-article-standard.js', 'scripts/lib/article-head-contract.js', 'scripts/run-article-contract-diff.js', 'scripts/article-publish-guard.js', '.githooks/pre-commit'], tests: ['tests/article-technical-flow.test.js', 'tests/article-json-workflow.test.js', 'tests/release-scope.test.js'] },
   { files: ['scripts/predeploy-gate.js', 'scripts/sync-site-assets-mirror.js'], tests: ['tests/article-technical-flow.test.js', 'tests/deployment-safety.test.js'] },
-  { files: ['scripts/article-preview-gate.js', 'scripts/lib/article-preview-report.js'], tests: ['tests/article-preview-report.test.js', 'tests/article-preview-dom.test.js'] },
+  { files: ['scripts/article-preview-gate.js', 'scripts/article-preview-report-check.js', 'scripts/lib/article-preview-report.js', 'scripts/lib/article-visual-review.js'], tests: ['tests/article-preview-report.test.js', 'tests/article-preview-dom.test.js', 'tests/article-preview-flow-contract.test.js', 'tests/article-staging.test.js'] },
+  { files: ['scripts/article-content-consistency.py'], tests: ['tests/article-content-consistency.test.js'] },
   { files: ['scripts/validate-topic-center.py'], tests: ['tests/article-baseline-on-touch.test.js', 'tests/topic-center-pipeline.test.js'] },
   { files: ['scripts/lib/topic-center-print.js'], tests: ['tests/topic-center-pipeline.test.js', 'tests/article-preview-dom.test.js'] },
   { files: [], patterns: [/^templates\/topic-centers\/[^/]+\.html$/], scope: 'articles', tests: ['tests/topic-center-pipeline.test.js', 'tests/article-baseline-on-touch.test.js'] },
@@ -158,6 +159,7 @@ function isArticlePath(file) {
 
 function isArticleReportPath(file) {
   return /^data\/reports\/(?:article-publications|article-preview)\/[^/]+\.(?:json|md)$/.test(file)
+    || /^data\/reports\/[a-z0-9]+(?:-[a-z0-9]+)*-patches\.json$/.test(file)
     || ['data/reports/published-articles-log.json', 'data/reports/gsc-after-publication-queue.json', 'data/reports/gsc-after-publication-queue.txt', 'data/reports/popraw-seo-deployments.json'].includes(file);
 }
 

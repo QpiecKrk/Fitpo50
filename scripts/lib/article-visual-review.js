@@ -79,6 +79,67 @@ function imageInventoryHash(image) {
   });
 }
 
+// Operacje, które nie dają się jednoznacznie uznać za tekst, wymagają review.
+function seoTextOnlyOperation(operation, sourceHtml) {
+  const before = String(operation?.before || '');
+  const after = String(operation?.after || '');
+  const at = String(sourceHtml || '').indexOf(before);
+  if (!before || at < 0 || String(sourceHtml).indexOf(before, at + 1) !== -1) return false;
+  const prefix = String(sourceHtml).slice(0, at).toLowerCase();
+  if (prefix.lastIndexOf('<') > prefix.lastIndexOf('>')) {
+    const start = prefix.lastIndexOf('<');
+    const end = String(sourceHtml).indexOf('>', at);
+    if (end < 0) return false;
+    const tag = String(sourceHtml).slice(start, end + 1);
+    if (!/^<meta\b/i.test(tag) || !/\b(?:name|property)\s*=\s*["'](?:description|og:description|twitter:description|og:title|twitter:title)["']/i.test(tag)) return false;
+    const content = /\bcontent\s*=\s*(["'])(.*?)\1/i.exec(tag);
+    if (!content) return false;
+    const contentStart = start + content.index + content[0].indexOf(content[2]);
+    if (at < contentStart || at + before.length > contentStart + content[2].length || after.includes(content[1]) || /[<>]/.test(after)) return false;
+    return true;
+  }
+  const scriptStart = prefix.lastIndexOf('<script');
+  if (scriptStart > prefix.lastIndexOf('</script') && !/\btype\s*=\s*["']application\/ld\+json["']/i.test(prefix.slice(scriptStart, prefix.indexOf('>', scriptStart) + 1))) return false;
+  for (const tag of ['table', 'figure', 'aside', 'canvas', 'video', 'svg', 'iframe', 'style']) {
+    if (prefix.lastIndexOf(`<${tag}`) > prefix.lastIndexOf(`</${tag}`)) return false;
+  }
+  const signatures = (text) => {
+    const tags = text.match(/<[^>]*>/g) || [];
+    if (tags.some((tag) => /^<\/?(?:table|thead|tbody|tr|th|td|picture|source|img|figure|div|section|script|style|iframe|video|canvas)\b/i.test(tag))) return null;
+    return tags.filter((tag) => !/^<\/?a(?:\s|>)/i.test(tag)).join('');
+  };
+  const left = signatures(before);
+  const right = signatures(after);
+  return left !== null && right !== null && left === right;
+}
+
+function inheritedSeoImages(current, baseline, previousReport, headHash) {
+  if (!Array.isArray(current) || !Array.isArray(baseline) || !previousReport || previousReport.version !== CONTRACT.version || previousReport.status !== CONTRACT.ready_status || !technicalEvidenceIsClean(previousReport)) return null;
+  if (previousReport.visual_review?.status === CONTRACT.verified_status && !validateVisualReview(previousReport, reviewEnvelope(previousReport)).ok) return null;
+  if (current.length !== baseline.length || current.length !== (previousReport.images || []).length) return null;
+  const inherited = [];
+  for (const image of current) {
+    const prior = baseline.find((item) => item.placement === image.placement);
+    const reviewed = previousReport.images.find((item) => item.placement === image.placement);
+    if (!prior || !reviewed || reviewed.technical_status !== 'PASS' || reviewed.inventory_sha256 !== imageInventoryHash(reviewed)) return null;
+    const variants = {};
+    for (const extension of CONTRACT.required_variants) {
+      const currentVariant = image.variants?.[extension];
+      const oldVariant = reviewed.variants?.[extension];
+      const headVariant = prior.variants?.[extension];
+      if (!currentVariant?.file || currentVariant.file !== oldVariant?.file || currentVariant.file !== headVariant?.file) return null;
+      const hash = headHash(currentVariant.file);
+      if (!hash || hash !== currentVariant.sha256 || hash !== oldVariant.sha256) return null;
+      variants[extension] = { file: currentVariant.file, sha256: hash };
+    }
+    const review = (previousReport.visual_review?.images || []).find((item) => item.placement === image.placement);
+    const previousStatus = review?.status || previousReport.visual_review?.status;
+    if (!['VERIFIED', 'NOT_REQUIRED'].includes(previousStatus)) return null;
+    inherited.push({ placement: image.placement, status: 'inherited', previous_status: previousStatus, source: 'HEAD', variants });
+  }
+  return inherited;
+}
+
 function reusableImageReviews(previousReport) {
   if (!previousReport || previousReport.version !== CONTRACT.version || previousReport.status !== CONTRACT.ready_status) return new Map();
   const previousReview = reviewEnvelope(previousReport);
@@ -249,6 +310,8 @@ module.exports = {
   applyVisualReview,
   createReviewTemplate,
   imageInventoryHash,
+  inheritedSeoImages,
+  seoTextOnlyOperation,
   reviewEnvelope,
   stableHash,
   technicalEvidenceIsClean,

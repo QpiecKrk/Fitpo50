@@ -142,7 +142,11 @@ function main() {
         .map((file) => [file, sha256File(path.join(stageRoot, file))]));
       atomicWriteFileSync(path.join(stageRoot, 'seo-stage.json'), JSON.stringify({ sourceRoot: ROOT, ids: selectedIds, baseline: [...baseline], hashes }));
       markTempWorkspace(stageRoot, 'AWAITING_REVIEW');
-      console.log(`[AWAITING_VISUAL_REVIEW] ${stageRoot}`);
+      const reports = patched.articleFiles.map((file) => path.join(stageRoot, 'data', 'reports', 'article-preview', `${file.replace(/\.html$/, '')}.json`));
+      if (reports.length && reports.every((file) => fs.existsSync(file) && JSON.parse(fs.readFileSync(file, 'utf8')).seo_inheritance?.status === 'inherited' && JSON.parse(fs.readFileSync(file, 'utf8')).status === 'PREVIEW_READY')) {
+        const promoted = spawnSync('node', ['scripts/popraw-seo-apply.js', '--manifest', args.manifest, '--ids', args.ids, '--confirm', CONFIRMATION, '--promote-stage', stageRoot], { cwd: ROOT, stdio: 'inherit' });
+        if (promoted.status !== 0) throw new Error(`Promocja stagingu nie przeszła: ${stageRoot}`);
+      } else console.log(`[AWAITING_VISUAL_REVIEW] ${stageRoot}`);
       return;
     } else {
       const workspace = readWorkspaceManifest(stageRoot);
@@ -153,6 +157,11 @@ function main() {
       for (const [file, hash] of Object.entries(record.hashes)) if (sha256File(path.join(stageRoot, file)) !== hash) throw new Error(`Staging zmieniony po walidacji: ${file}`);
       for (const file of patched.articleFiles) {
         const slug = file.replace(/\.html$/, '');
+        const report = JSON.parse(fs.readFileSync(path.join(stageRoot, 'data', 'reports', 'article-preview', `${slug}.json`), 'utf8'));
+        if (report.visual_review?.status === 'NOT_REQUIRED') {
+          const expected = validation.items.flatMap((item) => (item.operations || []).filter((operation) => (operation.file || item.file) === file));
+          if (report.seo_inheritance?.status !== 'inherited' || JSON.stringify(report.seo_inheritance.operations) !== JSON.stringify(expected)) throw new Error(`SEO ${file}: brak dowodu dziedziczenia zgodnego z zatwierdzonym manifestem.`);
+        }
         run(`Kontrakt raportu wizualnego przed promocją ${file}`, 'node', [path.join(ROOT, 'scripts', 'article-preview-report-check.js'), '--slug', slug, '--require-render-files'], stageRoot);
       }
       reactivateTempWorkspace(stageRoot);
@@ -207,7 +216,7 @@ function main() {
       const slug = file.replace(/\.html$/, '');
       run(`Standard artykułu ${file}`, 'node', ['scripts/validate-article-standard.js', file, `_site/${file}`]);
       run(`Kontrakt artykułu ${file}`, 'node', ['scripts/article-contract-check.js', file]);
-      run(`Render desktop/mobile/PDF ${file}`, 'node', ['scripts/article-preview-gate.js', '--slug', slug]);
+      run(`Render desktop/mobile/PDF ${file}`, 'node', ['scripts/article-preview-gate.js', '--slug', slug, '--seo-ids', args.ids]);
       run(`Predeploy ${file}`, 'node', ['scripts/predeploy-gate.js', '--slug', slug]);
     }
     for (const file of patched.articleFiles) {
