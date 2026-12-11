@@ -14,7 +14,7 @@ Użytkownik podaje tylko `popraw-seo`, a po raporcie zatwierdza konkretne ID. Ni
 
 Jeśli dowolny etap nie może się zakończyć, agent nie pomija go i nie ogłasza sukcesu. Zwraca `BLOCKED` z nazwą etapu, przyczyną, cofniętymi zmianami i konkretnym działaniem naprawczym.
 
-Każdy zmieniany artykuł przechodzi pełne bramki automatyczne; przegląd redakcyjny i wizualny dotyczy zakresu zmian zgodnie z [kanonicznym standardem](../ARTICLE_STANDARD.md#pełna-walidacja-po-popraw-seo). `reason` i `basis` dokumentują podstawę każdej operacji. Sam PASS HTML nie wystarcza.
+Każdy zmieniany artykuł przechodzi pełne bramki automatyczne; przegląd redakcyjny obejmuje zmieniony tekst, a potrzebna ocena wizualna obrazy i komponenty zgodnie z [kanonicznym standardem](../ARTICLE_STANDARD.md#pełna-walidacja-po-popraw-seo). Wygląd zatwierdza Grzegorz. `reason` i `basis` dokumentują podstawę każdej operacji. Sam PASS HTML nie wystarcza.
 
 ## Kontrakt zatwierdzonego patcha
 

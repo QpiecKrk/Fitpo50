@@ -1,30 +1,28 @@
 {
   "version": 4,
-  "release_id": "1ad813a2-8ee6-4b5d-85c5-575df2c74aa7",
-  "prepared_at": "2026-12-10T13:26:32+01:00",
-  "prepared_from_head": "1a3b21061ea75822d2148f73814d95f6850d6e3d",
+  "release_id": "3e26bac8-d137-48a2-b41b-929686822428",
+  "prepared_at": "2026-12-11T14:59:05+01:00",
+  "prepared_from_head": "ecc2ef77d17afe577adb78c09d28bc0315b0b1a2",
   "publication_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "public_fingerprint_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "release_files": [
-    ".github/workflows/live-postpush-check.yml",
+    "AGENTS.md",
+    "ARTICLE_STANDARD.md",
+    "PROJECT_MEMORY.md",
+    "SESSION_START_MAX.md",
     "_site/deployment.json",
     "deployment.json",
-    "scripts/lib/change-scope.js",
-    "scripts/publish-article.js",
-    "tests/change-scope-coverage.test.js",
-    "tests/fixtures/change-scope-unmapped-baseline.json",
-    "tests/publish-resume.test.js"
+    "docs/popraw-seo-automation.md"
   ],
   "release_file_hashes": {
-    ".github/workflows/live-postpush-check.yml": "fa3fe4b9e2e7ce0a4495007e04d804bc7ec2d319ce765380f78cd9b31986d705",
-    "scripts/lib/change-scope.js": "1c84c6a89b62cc477a314ff42d07e09f4c573327d673ca565988179d9f5866c4",
-    "scripts/publish-article.js": "6b62837dfabc59e1b503abd5a34165a753f618ba766340cde48edc4e516df075",
-    "tests/change-scope-coverage.test.js": "08766332d0ea219e7ede92b616542008d8272b0d2d5956e9c2b0c75974b396dd",
-    "tests/fixtures/change-scope-unmapped-baseline.json": "f561f8ae29ea764d6ed754fb521ae0c69140c0281748c282cdeda30afdc5d042",
-    "tests/publish-resume.test.js": "5c43e3485a958194e4e43cb258eac8a207c889870a444a06ff6f3df94a106d13"
+    "AGENTS.md": "128c728049dbe85ac8640cde80662ff77e20986157decf0ed803e4970a9a65b2",
+    "ARTICLE_STANDARD.md": "480a3654a58637cfe2628ba532391838f0cea1e2f7724929eb6321d6f549d65b",
+    "PROJECT_MEMORY.md": "231746b84337ba88d095cab9d5cc9dd6f69a590ce975d501e7c5c22dc51fd38b",
+    "SESSION_START_MAX.md": "807b3db60a3882bdbf1ae2eabcc8057854a84fe3a8ed97d7a24288bfc2126127",
+    "docs/popraw-seo-automation.md": "caeb9b89d5d652a86460b363bc366dd728d913071231c05926858992564cbb52"
   },
   "change_scope": [
-    "pipeline"
+    "docs"
   ],
   "verification_targets": [],
   "news": {

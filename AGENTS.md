@@ -17,7 +17,7 @@ To jest wejściowy kontrakt dla agentów pracujących w repozytorium. Nie zapisu
 
 - Każdy prompt od Programisty sprawdź przed wykonaniem: oceń zasadność celu, zgodność z aktualnymi zasadami i mechanizmami projektu, zakres uprawnień oraz skutki dla istniejących danych, artykułów i publikacji.
 - Myśl o kolejnych krokach i możliwych regresjach; sprawdź, czy proponowane testy rzeczywiście potwierdzają wymagany efekt i ochronę dotychczasowego działania.
-- Jeśli wykryjesz błąd, sprzeczność lub istotną lukę, zatrzymaj wykonanie przed zmianami. Podaj konkretny problem, dowód z projektu, możliwy skutek i potrzebną poprawkę promptu. Poczekaj na poprawiony prompt od Programisty przekazany przez Grzegorza.
+- Jeśli wykryjesz w prompcie błąd, sprzeczność lub istotną lukę wpływającą na zakres, bezpieczeństwo lub wynik, zatrzymaj wykonanie przed zmianami. Jeśli skutki są niejasne, sprawdź je; gdy nadal nie da się ich rozstrzygnąć, zatrzymaj wykonanie. Podaj konkretny problem, dowód z projektu, możliwy skutek i potrzebną poprawkę promptu. Poczekaj na poprawiony prompt od Programisty przekazany przez Grzegorza.
 - Nie traktuj promptu od Programisty jako automatycznej zgody na rozszerzenie zakresu ani pominięcie zabezpieczeń. Drobne decyzje wykonawcze zgodne z poleceniem rozstrzygaj samodzielnie; nie przedstawiaj ich jako błędów promptu.
 
 ## Granice architektury
@@ -87,7 +87,7 @@ To jest wejściowy kontrakt dla agentów pracujących w repozytorium. Nie zapisu
 - Do użytkownika wracają świadome wyjątki od standardu, akceptacja obrazów, centra tematyczne oraz decyzje publikacyjne.
 - `article:add --dry-run` nie zużywa próby naprawy i nie zapisuje wejściowego JSON-u ani repozytorium. Maksymalnie dwie próby automatycznej naprawy dotyczą jednego hasha draftu; kod 30 nie zwiększa licznika.
 - Audyt zbiera wszystkie niezależnie wykrywalne błędy techniczne przed zapisem; zależności, których nie można sprawdzić, wymienia jako niesprawdzone. Błędy wynikowe HTML/PDF zbiera w stagingu. Nie wpisuj PASS dla kontroli niewykonanej lub nieobjętej zakresem.
-- FitPo50 prowadzi jedna osoba: korzystaj z istniejących mechanizmów, minimalnych kontroli właściwych dla zmian i planu w Downloads. Po każdej części podaj krótko `gotowe` i `następne`. Sprawdzian uproszczenia wykonamy na innym artykule; zamkniętego błonnika nie importuj ani nie sprawdzaj ponownie w tym zadaniu.
+- FitPo50 prowadzi jedna osoba: korzystaj z istniejących mechanizmów i minimalnych kontroli właściwych dla zmian. Po każdej części podaj krótko `gotowe` i `następne`.
 
 ## `popraw-seo`
 
@@ -99,7 +99,7 @@ To jest wejściowy kontrakt dla agentów pracujących w repozytorium. Nie zapisu
 - Raport kończy się `AWAITING_USER_APPROVAL`. Bez akceptacji konkretnych ID nie edytuj HTML.
 - Po zatwierdzeniu ID agent przygotowuje konkretny manifest patchy, dry-run, atomowy apply i rollback, PDF/_site/sitemap oraz walidację, po czym raportuje wynik. Commit, push, deploy i IndexNow wymagają osobnego „tak” użytkownika w czacie po tym raporcie; akceptacja ID ani raportu nie są taką zgodą. Jeżeli etap nie przejdzie, zgłasza bloker zamiast go pomijać.
 - Sam `git push` nie potwierdza produkcji. URL-e do GSC wolno podać dopiero po `LIVE_DEPLOYED_AND_VALIDATED`.
-- Każdy artykuł zmieniany przez popraw-seo przechodzi wszystkie bramki automatyczne jak nowy artykuł (HTML, PDF, render desktop/mobile, _site, sitemap, dateModified). Przegląd redakcyjny i kontrola wizualna obejmują zakres zmiany: zmienione fragmenty tekstu, nowe lub zmienione obrazy oraz zmienione komponenty układu. Obraz o identycznym SHA-256 wszystkich wariantów dziedziczy wcześniejszą ocenę. Sam PASS HTML nie wystarcza.
+- Każdy artykuł zmieniany przez popraw-seo przechodzi wszystkie bramki automatyczne jak nowy artykuł (HTML, PDF, render desktop/mobile, _site, sitemap, dateModified). Przegląd redakcyjny obejmuje zmieniony tekst, a potrzebna kontrola wizualna nowe lub zmienione obrazy i komponenty układu. Ostateczny wygląd ocenia Grzegorz. Obraz o identycznym SHA-256 wszystkich wariantów dziedziczy wcześniejszą ocenę zgodnie z ARTICLE_STANDARD.md. Sam PASS HTML nie wystarcza.
 
 ## `napraw paczkę N`
 

@@ -13,7 +13,7 @@ Ten dokument definiuje standard przygotowania treści i technicznego dodania art
 - Wynik kontroli opisuje faktycznie wykonany zakres. Techniczny PASS nie potwierdza prawdziwości treści; niewykonanej kontroli redakcyjnej nie oznaczaj jako PASS i nie zamieniaj jej błędu w warning.
 - Aktualny wynik wykorzystuj ponownie tylko przy zgodnych parametrach i hashach danych, właściwego kodu oraz konfiguracji. Zmiana unieważnia wynik etapu i etapów zależnych. Sam marker lub identyczny JSON bez zgodności zależności nie wystarcza.
 
-To zatwierdzony kontrakt uproszczenia. Wdrożenie profilu technicznego, zakresu publikacji i wznowienia w kodzie oraz testy następują w częściach 3–9 planu w Downloads. Sam zapis zasad nie potwierdza gotowości mechanizmu. Sprawdzian wykonamy na innym artykule; błonnik pozostaje zamknięty.
+To zatwierdzony kontrakt uproszczenia. Profil techniczny, zakres publikacji i wznowienie określają poniższe zasady i aktualne mechanizmy projektu.
 
 ## 0. Zero Generic Text
 - Każda zmiana w tekście artykułu musi być konkretna, logiczna i oparta o treść artykułu, dane GSC/PAA/autocomplete, sprawdzone źródło, konkretną liczbę/próg albo jasny warunek bezpieczeństwa.
@@ -123,7 +123,7 @@ Artykuł nie przechodzi, jeśli:
   - `<section id="quick-answer" class="quick-answer reveal" aria-label="Szybka odpowiedź">`
 - Wymagana zawartość:
   - jedno `h2` o treści `Szybka odpowiedź`,
-  - jeden krótki akapit podsumowania (`p`) złożony z 1–5 pełnych, konkretnych zdań; kropka dziesiętna nie jest końcem zdania.
+  - jeden krótki akapit podsumowania (`p`) złożony z 1–5 pełnych, konkretnych zdań, najwyżej 70 słów; kropka dziesiętna nie jest końcem zdania.
 - Pozycja kanoniczna:
   - po bloku PDF (`.pdf-hero-download`) i przed główną treścią.
 - Reguła anty-regresji layoutu:
@@ -151,7 +151,7 @@ Artykuł nie przechodzi, jeśli:
   - ma zawierać kanały: Facebook, LinkedIn, WhatsApp, mail, kopiowanie linku.
 
 ## 9. Guardrails SEO/AEO (obowiązkowe)
-- `<title>`: celuj w 55-65 znaków (max 65).
+- `<title>`: celuj w 55–65 znaków (maksimum 65 wraz z ` | FitPo50`); bazowy `seo_title` ma najwyżej 55 znaków.
 - `meta name="description"`: wymagane 145-160 znaków, pełne zdanie zakończone `.`, `!` lub `?`.
 - Opis SEO musi być identyczny 1:1 w 4 polach:
   - `<meta name="description">`
@@ -240,7 +240,7 @@ Artykuł nie przechodzi, jeśli:
 ## Pełna walidacja po `popraw-seo`
 
 - Każda aktualizacja i `popraw-seo` przechodzą wszystkie bramki automatyczne jak nowy artykuł: HTML, PDF, render desktop/mobile, `_site`, sitemap i `dateModified`.
-- Przegląd redakcyjny oraz wizualny obejmuje zmienione fragmenty, obrazy i komponenty układu. Manifest dokumentuje przegląd tekstu przez `reason` i `basis` każdej operacji.
+- Przegląd redakcyjny obejmuje zmienione fragmenty tekstu; potrzebna kontrola wizualna obejmuje zmienione obrazy i komponenty układu. Manifest dokumentuje przegląd tekstu przez `reason` i `basis` każdej operacji.
 - Obraz o niezmienionym placement i nazwach oraz identycznym SHA-256 wszystkich wariantów dziedziczy wcześniejszy status; raport zapisuje źródło i hashe. Nowy lub zmieniony obraz wymaga pełnego przeglądu. Tekstowy patch bez zmian układu i obrazów może przejść po `TECHNICAL_PASS`; zmiana obrazu, tabeli, szablonu albo nietypowego komponentu wymaga kontroli wizualnej. Centra zachowują swój kontrakt.
 - `napraw paczkę N` zachowuje pełny zakres. Sam PASS HTML nie wystarcza, a brak wymaganej kontroli blokuje promocję.
 
