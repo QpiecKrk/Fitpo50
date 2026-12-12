@@ -1,0 +1,573 @@
+{
+  "version": 3,
+  "status": "PREVIEW_READY",
+  "generated_at": "2026-12-12T07:14:42+01:00",
+  "reviewed_at": null,
+  "slug": "cisnienie-po-60-tabela-wiekowa-mit",
+  "html_sha256": "2f07fefcb5e9937d25d2c3f971598f75e2ee98169e16dc50a646452944808990",
+  "site_html_sha256": "2f07fefcb5e9937d25d2c3f971598f75e2ee98169e16dc50a646452944808990",
+  "pdf_sha256": "e084eb708a89f502d0c1cec6465d2f1aadac280cb1fa297ae66b9c6ef414d86f",
+  "site_pdf_sha256": "e084eb708a89f502d0c1cec6465d2f1aadac280cb1fa297ae66b9c6ef414d86f",
+  "technical_review": {
+    "status": "TECHNICAL_PASS",
+    "completed_at": "2026-12-12T07:14:42+01:00",
+    "errors": []
+  },
+  "html": {
+    "semantic_tables": 4
+  },
+  "artifacts": {
+    "html_source": {
+      "file": "cisnienie-po-60-tabela-wiekowa-mit.html",
+      "sha256": "2f07fefcb5e9937d25d2c3f971598f75e2ee98169e16dc50a646452944808990",
+      "bytes": 61363
+    },
+    "html_site": {
+      "file": "_site/cisnienie-po-60-tabela-wiekowa-mit.html",
+      "sha256": "2f07fefcb5e9937d25d2c3f971598f75e2ee98169e16dc50a646452944808990",
+      "bytes": 61363
+    },
+    "pdf_source": {
+      "file": "assets/pdf/cisnienie-po-60-tabela-wiekowa-mit.pdf",
+      "sha256": "e084eb708a89f502d0c1cec6465d2f1aadac280cb1fa297ae66b9c6ef414d86f",
+      "bytes": 809441
+    },
+    "pdf_site": {
+      "file": "_site/assets/pdf/cisnienie-po-60-tabela-wiekowa-mit.pdf",
+      "sha256": "e084eb708a89f502d0c1cec6465d2f1aadac280cb1fa297ae66b9c6ef414d86f",
+      "bytes": 809441
+    }
+  },
+  "views": {
+    "desktop": {
+      "technical_status": "PASS",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "screenshot_file": ".tmp/article-preview/cisnienie-po-60-tabela-wiekowa-mit/desktop.png",
+      "screenshot_sha256": "9d07c8d6ddec620a518aa0ea34964867dd4dea4a7689faaafe95a6795765cebb",
+      "errors": []
+    },
+    "mobile": {
+      "technical_status": "PASS",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screenshot_file": ".tmp/article-preview/cisnienie-po-60-tabela-wiekowa-mit/mobile.png",
+      "screenshot_sha256": "36abb36adf7c630738f07bbdccb69065d14dcb02d263a76c2f984c8c1bf0182e",
+      "errors": []
+    }
+  },
+  "images": [
+    {
+      "placement": "hero",
+      "role": "hero",
+      "heading": "",
+      "context": "MITY 14 min czytania Ciśnienie po 60: czy „tabela wiekowa” to mit? Próg 140/90 Wiek zmienia cel leczenia, a nie próg rozpoznania nadciśnienia.",
+      "alt": "Kobieta po sześćdziesiątce siedzi przy drewnianym stole w zamieszkałym salonie z jadalnią i mierzy ciśnienie aparatem z mankietem na ramieniu. W tle regał z książkami, kanapa z kocem i duże okna z widokiem na zaśnieżony ogród.",
+      "caption": "",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.avif",
+          "sha256": "a11a9850791c6470dc9963838d063fe0a8f0af5a300793fd7f74ac652f00ac00",
+          "bytes": 120815,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.webp",
+          "sha256": "9db535ed43156a372ec94fb348f468bf1553adfdf6fd1059865b3ee2ec734fde",
+          "bytes": 130242,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.jpg",
+          "sha256": "9df176698cf65db215153ab31a5a9b8283a2a11a429d6cc4563e99c01427dd56",
+          "bytes": 177610,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "7c2301e64c0fe6b9874bf4b423575b75eebd84c550d1e03ff1cf9e34660aa1da"
+    },
+    {
+      "placement": "content:2:czy-istnieje-tabela-norm-cisnienia-wedlug-wieku",
+      "role": "content",
+      "heading": "Czy istnieje tabela norm ciśnienia według wieku?",
+      "context": "Ktoś wpisuje w wyszukiwarkę „ciśnienie norma po 60” i dostaje tabelę, w której każda dekada życia ma swoją, coraz wyższą wartość. Sprawdziliśmy, skąd biorą się takie tabele i co piszą o tym aktualne wytyczne europejskie, polskie i amerykańskie. Pokazujemy, czym różni się próg rozpoznania od celu leczenia, co naprawdę zmienia się po 60. roku życia i kiedy wynik wymaga pilnej reakcji. Szybka odpowiedź Osobnej normy ciśnienia dla 60-, 70- czy 80-latka nie ma. Według wytycznych ESC 2024, ESH 2023 i PTNT/PTK 2024 nadciśnienie u dorosłych w każdym wieku rozpoznaje się od 140/90 mmHg w gabinecie i od 135/85 mmHg w pomiarach domowych. Wiek i sprawność zmieniają dopiero cel leczenia, który lekarz ustala indywidualnie. Kluczowe wnioski Aktualne wytyczne ESC 2024, ESH 2023, PTNT/PTK 2024 i AHA/ACC 20",
+      "alt": "Mężczyzna po pięćdziesiątce siedzi w aptece przy stanowisku pomiaru ciśnienia, a farmaceutka obok tłumaczy mu wynik. Za szklanymi drzwiami widać zaśnieżoną ulicę.",
+      "caption": "Wynik z jednego pomiaru to początek rozmowy, bo próg rozpoznania jest taki sam w każdym wieku.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.avif",
+          "sha256": "2458973be4efa276686698f4d652c38036b4fe5a84a007a12b5ae6a450d56036",
+          "bytes": 51506,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.webp",
+          "sha256": "47689cfaf2ca52c91d034ffb03f46d9842ab47b2bb607301c9e96ae0ef370c5f",
+          "bytes": 81920,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.jpg",
+          "sha256": "54fdbdbf1517e73279e8e2e794020d92d4643986ce4b012ac1a06641ce9298d3",
+          "bytes": 136805,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "ed92949e3b329decd02ee6508cf718b04b828c6b0ac19c5ee46fd7e7b49c9dc6"
+    },
+    {
+      "placement": "content:3:skad-wziely-sie-tabele-wiekowe-cisnienia",
+      "role": "content",
+      "heading": "Skąd wzięły się „tabele wiekowe” ciśnienia?",
+      "context": "Ktoś wpisuje w wyszukiwarkę „ciśnienie norma po 60” i dostaje tabelę, w której każda dekada życia ma swoją, coraz wyższą wartość. Sprawdziliśmy, skąd biorą się takie tabele i co piszą o tym aktualne wytyczne europejskie, polskie i amerykańskie. Pokazujemy, czym różni się próg rozpoznania od celu leczenia, co naprawdę zmienia się po 60. roku życia i kiedy wynik wymaga pilnej reakcji. Szybka odpowiedź Osobnej normy ciśnienia dla 60-, 70- czy 80-latka nie ma. Według wytycznych ESC 2024, ESH 2023 i PTNT/PTK 2024 nadciśnienie u dorosłych w każdym wieku rozpoznaje się od 140/90 mmHg w gabinecie i od 135/85 mmHg w pomiarach domowych. Wiek i sprawność zmieniają dopiero cel leczenia, który lekarz ustala indywidualnie. Kluczowe wnioski Aktualne wytyczne ESC 2024, ESH 2023, PTNT/PTK 2024 i AHA/ACC 20",
+      "alt": "Troje znajomych po sześćdziesiątce siedzi przy stoliku w kawiarni przy oknie i ożywiona rozmawia. Na stole stoją filiżanki kawy i ciasto, a za oknem widać zaśnieżoną ulicę.",
+      "caption": "Tabele wiekowe krążą z ust do ust, ale wytyczne nie mają norm ciśnienia według wieku.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-kawiarnia-tabela-z-internetu-v1.avif",
+          "sha256": "1e5ea34f3bf56ec1068164c980d11b5ba33908e70c2d67bab3bae6c7677e6282",
+          "bytes": 61916,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-kawiarnia-tabela-z-internetu-v1.webp",
+          "sha256": "91ed47ffc353e6a09bab9863e77afbea986a100831e3c82c39ce18b84bc75b87",
+          "bytes": 97964,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-kawiarnia-tabela-z-internetu-v1.jpg",
+          "sha256": "e157b4a7271d91a29f9c0cf181053c4367f3aec384f2ce5534fdc75ffa6c1704",
+          "bytes": 147790,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "97f3c47f87c2d07add68af69a071acc8e50b2fa13dece871991b9f7f090c3d92"
+    },
+    {
+      "placement": "content:4:jaki-prog-obowiazuje-w-gabinecie-w-domu-i-w-calo",
+      "role": "content",
+      "heading": "Jaki próg obowiązuje w gabinecie, w domu i w całodobowym pomiarze?",
+      "context": "Ktoś wpisuje w wyszukiwarkę „ciśnienie norma po 60” i dostaje tabelę, w której każda dekada życia ma swoją, coraz wyższą wartość. Sprawdziliśmy, skąd biorą się takie tabele i co piszą o tym aktualne wytyczne europejskie, polskie i amerykańskie. Pokazujemy, czym różni się próg rozpoznania od celu leczenia, co naprawdę zmienia się po 60. roku życia i kiedy wynik wymaga pilnej reakcji. Szybka odpowiedź Osobnej normy ciśnienia dla 60-, 70- czy 80-latka nie ma. Według wytycznych ESC 2024, ESH 2023 i PTNT/PTK 2024 nadciśnienie u dorosłych w każdym wieku rozpoznaje się od 140/90 mmHg w gabinecie i od 135/85 mmHg w pomiarach domowych. Wiek i sprawność zmieniają dopiero cel leczenia, który lekarz ustala indywidualnie. Kluczowe wnioski Aktualne wytyczne ESC 2024, ESH 2023, PTNT/PTK 2024 i AHA/ACC 20",
+      "alt": "Mężczyzna po pięćdziesiątce siedzi przy biurku w biurze i pracuje przy laptopie z mankietem do całodobowego pomiaru ciśnienia na ramieniu. Za oknem widać zaśnieżone dachy.",
+      "caption": "Próg rozpoznania zależy od miejsca pomiaru, a nie od wieku.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-biuro-pomiar-calodobowy-v1.avif",
+          "sha256": "00a6d005906beb8205e548cd84d5f1a209ad3868c68cddf951e7f2832da63ae0",
+          "bytes": 46348,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-biuro-pomiar-calodobowy-v1.webp",
+          "sha256": "a13fdcb34920aac85c25fa33656d0d0ca648d810d786da5f68b56deed8a1fc86",
+          "bytes": 70546,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-biuro-pomiar-calodobowy-v1.jpg",
+          "sha256": "e9f4946e82ac036abce59cf5e4f561b6652935f6fad9869e3508f376679982a6",
+          "bytes": 122581,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "d7b4885437ffcff1efa074bdb4e3a4a605fa46b2917da05c2d48cda11a44d500"
+    },
+    {
+      "placement": "content:5:co-naprawde-zmienia-wiek-prog-rozpoznania-czy-ce",
+      "role": "content",
+      "heading": "Co naprawdę zmienia wiek: próg rozpoznania czy cel leczenia?",
+      "context": "Ktoś wpisuje w wyszukiwarkę „ciśnienie norma po 60” i dostaje tabelę, w której każda dekada życia ma swoją, coraz wyższą wartość. Sprawdziliśmy, skąd biorą się takie tabele i co piszą o tym aktualne wytyczne europejskie, polskie i amerykańskie. Pokazujemy, czym różni się próg rozpoznania od celu leczenia, co naprawdę zmienia się po 60. roku życia i kiedy wynik wymaga pilnej reakcji. Szybka odpowiedź Osobnej normy ciśnienia dla 60-, 70- czy 80-latka nie ma. Według wytycznych ESC 2024, ESH 2023 i PTNT/PTK 2024 nadciśnienie u dorosłych w każdym wieku rozpoznaje się od 140/90 mmHg w gabinecie i od 135/85 mmHg w pomiarach domowych. Wiek i sprawność zmieniają dopiero cel leczenia, który lekarz ustala indywidualnie. Kluczowe wnioski Aktualne wytyczne ESC 2024, ESH 2023, PTNT/PTK 2024 i AHA/ACC 20",
+      "alt": "Lekarka w białym fartuchu rozmawia z pacjentem po sześćdziesiątce w nowoczesnym gabinecie lekarskim. Pacjent słucha spokojnie, a za nimi widać kozetkę i okno z zimowym dniem.",
+      "caption": "Wiek i kruchość zmieniają cel leczenia, który lekarz ustala indywidualnie.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-gabinet-rozmowa-o-celu-leczenia-v1.avif",
+          "sha256": "81cd1ada002fb5d0d8dad2922950eac15cc61f2368ac641b518866636669c466",
+          "bytes": 40325,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-gabinet-rozmowa-o-celu-leczenia-v1.webp",
+          "sha256": "7160456c5aa13cc487b6f16f0e5de907e465cdb7efb39d8010f5eae55fe4a70d",
+          "bytes": 59208,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-gabinet-rozmowa-o-celu-leczenia-v1.jpg",
+          "sha256": "dd6cfa77b69e5b788eaeed67dd07987526b92552ed45709053ec7a63f4c2c10e",
+          "bytes": 110485,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "54313821737d72528a6fe33043afa89c074202a08a2d43faf1680e33096cebff"
+    },
+    {
+      "placement": "content:6:dlaczego-po-60-roku-zycia-gorne-cisnienie-rosnie",
+      "role": "content",
+      "heading": "Dlaczego po 60. roku życia górne ciśnienie rośnie, a dolne nie?",
+      "context": "Ktoś wpisuje w wyszukiwarkę „ciśnienie norma po 60” i dostaje tabelę, w której każda dekada życia ma swoją, coraz wyższą wartość. Sprawdziliśmy, skąd biorą się takie tabele i co piszą o tym aktualne wytyczne europejskie, polskie i amerykańskie. Pokazujemy, czym różni się próg rozpoznania od celu leczenia, co naprawdę zmienia się po 60. roku życia i kiedy wynik wymaga pilnej reakcji. Szybka odpowiedź Osobnej normy ciśnienia dla 60-, 70- czy 80-latka nie ma. Według wytycznych ESC 2024, ESH 2023 i PTNT/PTK 2024 nadciśnienie u dorosłych w każdym wieku rozpoznaje się od 140/90 mmHg w gabinecie i od 135/85 mmHg w pomiarach domowych. Wiek i sprawność zmieniają dopiero cel leczenia, który lekarz ustala indywidualnie. Kluczowe wnioski Aktualne wytyczne ESC 2024, ESH 2023, PTNT/PTK 2024 i AHA/ACC 20",
+      "alt": "Mężczyzna po sześćdziesiątce idzie z kijkami do nordic walkingu ubitą śnieżną ścieżką przez las. W dole widać dolinę z wioską, a niskie słońce oświetla śnieg.",
+      "caption": "Z wiekiem rośnie przede wszystkim ciśnienie skurczowe, bo sztywnieją duże tętnice.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-szlak-zimowy-spacer-z-kijkami-v1.avif",
+          "sha256": "a7f2ed84802645827fe37e7417508db2a63234139a15ae3285affea08c9087b0",
+          "bytes": 96952,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-szlak-zimowy-spacer-z-kijkami-v1.webp",
+          "sha256": "2dcbea7af695df35cd0976a9266ee1a82e2712d7d665ef013f1120fef83b408e",
+          "bytes": 170850,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-szlak-zimowy-spacer-z-kijkami-v1.jpg",
+          "sha256": "c741a7676c2a2ba32ffec0814a4034c0840692e190f8d5680a69a1adfac836c6",
+          "bytes": 208788,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "692c1d553d3c808f060a610fbfce3d1932cab28ecff7af0c0d9a35bf4ae075cc"
+    },
+    {
+      "placement": "content:7:czy-kobiety-po-60-maja-inna-norme-cisnienia",
+      "role": "content",
+      "heading": "Czy kobiety po 60. mają inną normę ciśnienia?",
+      "context": "Ktoś wpisuje w wyszukiwarkę „ciśnienie norma po 60” i dostaje tabelę, w której każda dekada życia ma swoją, coraz wyższą wartość. Sprawdziliśmy, skąd biorą się takie tabele i co piszą o tym aktualne wytyczne europejskie, polskie i amerykańskie. Pokazujemy, czym różni się próg rozpoznania od celu leczenia, co naprawdę zmienia się po 60. roku życia i kiedy wynik wymaga pilnej reakcji. Szybka odpowiedź Osobnej normy ciśnienia dla 60-, 70- czy 80-latka nie ma. Według wytycznych ESC 2024, ESH 2023 i PTNT/PTK 2024 nadciśnienie u dorosłych w każdym wieku rozpoznaje się od 140/90 mmHg w gabinecie i od 135/85 mmHg w pomiarach domowych. Wiek i sprawność zmieniają dopiero cel leczenia, który lekarz ustala indywidualnie. Kluczowe wnioski Aktualne wytyczne ESC 2024, ESH 2023, PTNT/PTK 2024 i AHA/ACC 20",
+      "alt": "Dwie kobiety po sześćdziesiątce idą aleją w zaśnieżonym parku, rozmawiają i się śmieją. Jedna z nich trzyma kubek z herbatą, a za nimi widać oszronione drzewa i staw.",
+      "caption": "Dla kobiet po sześćdziesiątce obowiązują te same progi rozpoznania co dla mężczyzn.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-dwie-kobiety-zimowy-spacer-w-parku-v1.avif",
+          "sha256": "44831cae8c0145d669873b2d2cc4c9680890b175b953f879f5c5fc49a5e123b3",
+          "bytes": 77812,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-dwie-kobiety-zimowy-spacer-w-parku-v1.webp",
+          "sha256": "6e4debd075157e73180ebc1a63886d20bdcdd915e88655ab3434635fe8f14a32",
+          "bytes": 131122,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-dwie-kobiety-zimowy-spacer-w-parku-v1.jpg",
+          "sha256": "c96b34a76aa25fba910a9707034687ad911d4c98a2d193f60ff48d95e731eacd",
+          "bytes": 172967,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "e2aed9ac4ef709fe37ac2df2378311fbae50f10507b8644e464769673acd04b5"
+    },
+    {
+      "placement": "content:8:czy-puls-60-70-i-80-latka-ma-osobne-normy",
+      "role": "content",
+      "heading": "Czy puls 60-, 70- i 80-latka ma osobne normy?",
+      "context": "Ktoś wpisuje w wyszukiwarkę „ciśnienie norma po 60” i dostaje tabelę, w której każda dekada życia ma swoją, coraz wyższą wartość. Sprawdziliśmy, skąd biorą się takie tabele i co piszą o tym aktualne wytyczne europejskie, polskie i amerykańskie. Pokazujemy, czym różni się próg rozpoznania od celu leczenia, co naprawdę zmienia się po 60. roku życia i kiedy wynik wymaga pilnej reakcji. Szybka odpowiedź Osobnej normy ciśnienia dla 60-, 70- czy 80-latka nie ma. Według wytycznych ESC 2024, ESH 2023 i PTNT/PTK 2024 nadciśnienie u dorosłych w każdym wieku rozpoznaje się od 140/90 mmHg w gabinecie i od 135/85 mmHg w pomiarach domowych. Wiek i sprawność zmieniają dopiero cel leczenia, który lekarz ustala indywidualnie. Kluczowe wnioski Aktualne wytyczne ESC 2024, ESH 2023, PTNT/PTK 2024 i AHA/ACC 20",
+      "alt": "Mężczyzna po sześćdziesiątce siedzi na ławce przy basenie z ręcznikiem na ramionach i dwoma palcami sprawdza puls na nadgarstku. Za nim widać tory pływackie i okna z zaśnieżonymi drzewami.",
+      "caption": "Dla dorosłych podaje się jeden zakres pulsu spoczynkowego, bez osobnych norm dla kolejnych dekad życia.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-basen-sprawdzanie-pulsu-v1.avif",
+          "sha256": "7cc6d25a3f122e2829413fa7424f387b10dcb3599dc19061ca1819218a2b9be3",
+          "bytes": 48090,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-basen-sprawdzanie-pulsu-v1.webp",
+          "sha256": "53c0c47a9f0dad58434f48e543009d82fb505de8cb57d73ad7c09c019538abac",
+          "bytes": 73402,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-basen-sprawdzanie-pulsu-v1.jpg",
+          "sha256": "7651f389ec9542ae79e5948c11802fa4036bc86d78c23b44566860ed2a5878a7",
+          "bytes": 124833,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "d1e5b75b6fe716775dff9a0040e7ed4380667c20425784cc4e5f49e2184b3b39"
+    },
+    {
+      "placement": "content:9:jak-zmierzyc-cisnienie-w-domu-zeby-wynik-mial-se",
+      "role": "content",
+      "heading": "Jak zmierzyć ciśnienie w domu, żeby wynik miał sens?",
+      "context": "Ktoś wpisuje w wyszukiwarkę „ciśnienie norma po 60” i dostaje tabelę, w której każda dekada życia ma swoją, coraz wyższą wartość. Sprawdziliśmy, skąd biorą się takie tabele i co piszą o tym aktualne wytyczne europejskie, polskie i amerykańskie. Pokazujemy, czym różni się próg rozpoznania od celu leczenia, co naprawdę zmienia się po 60. roku życia i kiedy wynik wymaga pilnej reakcji. Szybka odpowiedź Osobnej normy ciśnienia dla 60-, 70- czy 80-latka nie ma. Według wytycznych ESC 2024, ESH 2023 i PTNT/PTK 2024 nadciśnienie u dorosłych w każdym wieku rozpoznaje się od 140/90 mmHg w gabinecie i od 135/85 mmHg w pomiarach domowych. Wiek i sprawność zmieniają dopiero cel leczenia, który lekarz ustala indywidualnie. Kluczowe wnioski Aktualne wytyczne ESC 2024, ESH 2023, PTNT/PTK 2024 i AHA/ACC 20",
+      "alt": "Mężczyzna po sześćdziesiątce siedzi przy kuchennym stole z mankietem ciśnieniomierza na ramieniu, a obok żona trzyma długopis nad pustym zeszytem. Za oknem widać zaśnieżone podwórko.",
+      "caption": "Pomiary w domu mają sens jako seria zapisanych wyników, a nie pojedynczy odczyt.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-kuchnia-para-dzienniczek-pomiarow-v1.avif",
+          "sha256": "de5c0850c387ff7effdedfb9745705ee53001d96dcec44010dac6a4251fd76a5",
+          "bytes": 56232,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-kuchnia-para-dzienniczek-pomiarow-v1.webp",
+          "sha256": "211e72e33a07f8acde34228e4667ee0c62af3e0f2cccb68b82ebd7d144f9c585",
+          "bytes": 90820,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-kuchnia-para-dzienniczek-pomiarow-v1.jpg",
+          "sha256": "a25e5fd6fe16ed354e74d4ba547185b37f147e1012f3dc913ef6497f83bc3923",
+          "bytes": 140749,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "63fb88d1cb6a7454e7a79c58c4ae41ceeb0b33e903054f674c5d24b4d4de0724"
+    },
+    {
+      "placement": "content:10:kiedy-wysokie-cisnienie-wymaga-pilnej-pomocy",
+      "role": "content",
+      "heading": "Kiedy wysokie ciśnienie wymaga pilnej pomocy?",
+      "context": "Ktoś wpisuje w wyszukiwarkę „ciśnienie norma po 60” i dostaje tabelę, w której każda dekada życia ma swoją, coraz wyższą wartość. Sprawdziliśmy, skąd biorą się takie tabele i co piszą o tym aktualne wytyczne europejskie, polskie i amerykańskie. Pokazujemy, czym różni się próg rozpoznania od celu leczenia, co naprawdę zmienia się po 60. roku życia i kiedy wynik wymaga pilnej reakcji. Szybka odpowiedź Osobnej normy ciśnienia dla 60-, 70- czy 80-latka nie ma. Według wytycznych ESC 2024, ESH 2023 i PTNT/PTK 2024 nadciśnienie u dorosłych w każdym wieku rozpoznaje się od 140/90 mmHg w gabinecie i od 135/85 mmHg w pomiarach domowych. Wiek i sprawność zmieniają dopiero cel leczenia, który lekarz ustala indywidualnie. Kluczowe wnioski Aktualne wytyczne ESC 2024, ESH 2023, PTNT/PTK 2024 i AHA/ACC 20",
+      "alt": "Kobieta po sześćdziesiątce stoi w przedpokoju swojego domu i z telefonem przy uchu spokojnie rozmawia. Za nią widać schody, wieszak z zimowymi płaszczami i okno z zaśnieżonym ogrodem.",
+      "caption": "O pilności decydują objawy, a nie sama liczba na ekranie.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-przedpokoj-telefon-po-pomoc-v1.avif",
+          "sha256": "30d08553d1771eb37387ff0dcc7e64499fd80678b352665e25c1c95715d6953d",
+          "bytes": 47269,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-przedpokoj-telefon-po-pomoc-v1.webp",
+          "sha256": "779bc0b4620efd1b235e9936c1b485369fd028b3bcb1af97e5d641be0a1a959e",
+          "bytes": 74316,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/cisnienie-po-60-tabela-wiekowa-mit-przedpokoj-telefon-po-pomoc-v1.jpg",
+          "sha256": "e9971be10d8612b8eccd7bf8b83c88244b31d9af6d08837e06d480ad88806ee1",
+          "bytes": 129156,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "c7da82d56b8ef4def8bd9bae2c716a5598392301517edb812c7cb6ec4374e5d1"
+    }
+  ],
+  "pdf": {
+    "pages": 11,
+    "text_coverage": 1,
+    "rendered_pages": 11,
+    "page_reviews": [
+      {
+        "page": 1,
+        "file": ".tmp/article-preview/cisnienie-po-60-tabela-wiekowa-mit/pdf-pages/page-01.png",
+        "sha256": "41fa0e40c69ef6eb661fcd03ff48482d72e1532a0415f8eee4a415bb771aea30",
+        "bytes": 782788,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 59,
+          "width": 1062,
+          "height": 1591
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 2,
+        "file": ".tmp/article-preview/cisnienie-po-60-tabela-wiekowa-mit/pdf-pages/page-02.png",
+        "sha256": "e49465fdd8606fc1f858d9bea1c033d0b9be8fe453904f1ea39bbb2c5ed0979b",
+        "bytes": 679314,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 57,
+          "width": 1078,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 3,
+        "file": ".tmp/article-preview/cisnienie-po-60-tabela-wiekowa-mit/pdf-pages/page-03.png",
+        "sha256": "5be8497cb7ce3c676530c3a4a1b5ed22943522463d85125e517ea7766dd59c9f",
+        "bytes": 704923,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 57,
+          "width": 1078,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 4,
+        "file": ".tmp/article-preview/cisnienie-po-60-tabela-wiekowa-mit/pdf-pages/page-04.png",
+        "sha256": "69988390275f424711bd48d40ed4a1d91a0f66059c6095f4f64567d9bf879d80",
+        "bytes": 678342,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 56,
+          "width": 1078,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 5,
+        "file": ".tmp/article-preview/cisnienie-po-60-tabela-wiekowa-mit/pdf-pages/page-05.png",
+        "sha256": "c828cbba82e5a3d11ed5357bc144481933163eeccd88a8d0a9dba8fa955dbc3a",
+        "bytes": 554340,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 57,
+          "width": 1078,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 6,
+        "file": ".tmp/article-preview/cisnienie-po-60-tabela-wiekowa-mit/pdf-pages/page-06.png",
+        "sha256": "9f738239d78b24b0e1bdb09acb99444d0bffed33b4ac4d96216b7764b4a68b8a",
+        "bytes": 854667,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 57,
+          "width": 1061,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 7,
+        "file": ".tmp/article-preview/cisnienie-po-60-tabela-wiekowa-mit/pdf-pages/page-07.png",
+        "sha256": "001f04077f7e8d60ed279b668c37a229a1330e8a15e369173269e27233872616",
+        "bytes": 993247,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 56,
+          "width": 1057,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 8,
+        "file": ".tmp/article-preview/cisnienie-po-60-tabela-wiekowa-mit/pdf-pages/page-08.png",
+        "sha256": "32933f447cb0a671f131d37eff777fec0194c6f8c0e154feac743534d9635e1d",
+        "bytes": 728421,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 59,
+          "y": 57,
+          "width": 1066,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 9,
+        "file": ".tmp/article-preview/cisnienie-po-60-tabela-wiekowa-mit/pdf-pages/page-09.png",
+        "sha256": "adfe1c0440cf7ef337212beb3da71777ac0f6ed6f0c06d4891d1c7c699f907ba",
+        "bytes": 548364,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 60,
+          "y": 57,
+          "width": 1062,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 10,
+        "file": ".tmp/article-preview/cisnienie-po-60-tabela-wiekowa-mit/pdf-pages/page-10.png",
+        "sha256": "e401375b6fa3487c3356908504032b756c7b0f580134df5579b407328a22abd0",
+        "bytes": 455145,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 50,
+          "y": 57,
+          "width": 1073,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 11,
+        "file": ".tmp/article-preview/cisnienie-po-60-tabela-wiekowa-mit/pdf-pages/page-11.png",
+        "sha256": "6d9477802cac6850720c1c6d9105303666a593b65979fb19aaec5eae1b717f1f",
+        "bytes": 37779,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 57,
+          "width": 1054,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      }
+    ]
+  },
+  "visual_review": {
+    "status": "NOT_REQUIRED",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_method": null,
+    "views": {},
+    "images": [],
+    "pdf_pages": [],
+    "errors": []
+  },
+  "timing": {
+    "technical_ms": 10153,
+    "review_wait_ms": null
+  },
+  "errors": []
+}

@@ -108,6 +108,7 @@ const hubs = [
       ['Wydolność VO2max po 50', 'wydolnosc-vo2max-starzenie-po-50.html', 'kondycja'],
       ['Tłuszcz trzewny', 'tluszcz-trzewny-choroby-jak-walczyc.html', 'ryzyko'],
       ['Badania po 50', 'badania-po-50.html', 'kontrola'],
+      ['Ciśnienie po 60: czy tabela wiekowa to mit?', 'cisnienie-po-60-tabela-wiekowa-mit.html', 'mit / wiek'],
     ],
     assets: ['Jak prawidłowo prowadzić domowe pomiary ciśnienia', 'Jak połączyć wynik z rozsądnym następnym krokiem', 'Jak przygotować pytania na wizytę lekarską'],
   },

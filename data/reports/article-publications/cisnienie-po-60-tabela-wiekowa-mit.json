@@ -1,0 +1,623 @@
+{
+  "version": 1,
+  "transaction_id": "article-cisnienie-po-60-tabela-wiekowa-mit-1797056063914-16141",
+  "validation_profile": "technical",
+  "generated_at": "2026-12-12T07:14:44+01:00",
+  "status": "PUBLISHED",
+  "operation": "CREATE",
+  "slug": "cisnienie-po-60-tabela-wiekowa-mit",
+  "source_package_sha256": "de116dcf7584cd8a46de413704904c7845ccdbef9145d8a7b55d94b45eb42e3e",
+  "url": "https://fitpo50.pl/cisnienie-po-60-tabela-wiekowa-mit.html",
+  "manifest_file": "data/reports/article-publications/cisnienie-po-60-tabela-wiekowa-mit.json",
+  "validation_receipt": "66b0720d43c7a13d36d95be22976f0db000b7485ac69e8818ab6bb85d48ff574",
+  "gates": [
+    "CONTENT_READY",
+    "ARTICLE_PREFLIGHT",
+    "MEDIA_MANIFEST",
+    "ARTICLE_CONTRACT",
+    "SCHEMA_VALIDATION",
+    "MIRROR_SYNC",
+    "PREDEPLOY_STAGING",
+    "TECHNICAL_PREVIEW_DESKTOP_MOBILE_PDF",
+    "POST_PROMOTION_VALIDATION",
+    "POST_PUBLICATION_BASELINE_AND_GSC_QUEUE"
+  ],
+  "files": [
+    {
+      "path": "cisnienie-po-60-tabela-wiekowa-mit.html",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2f07fefcb5e9937d25d2c3f971598f75e2ee98169e16dc50a646452944808990",
+      "bytes": 61363
+    },
+    {
+      "path": "index.html",
+      "action": "UPDATE",
+      "before_sha256": "9224f81b5fbd524e3b7c9ce0c572d757fa621e30758737df301e6fce04ee1f55",
+      "after_sha256": "4df99db07352a698fecd5e174f6934a7f6aa1861ac249d27897741d09b48b909",
+      "bytes": 71550
+    },
+    {
+      "path": "porady.html",
+      "action": "UPDATE",
+      "before_sha256": "3f55b736fd2a19663069e6f4e45171dfc526055cf27bfb51c167cd250c941166",
+      "after_sha256": "d56cd43061bf482f288e0ee96712bdd5f3c341a1b6ad6f493560c6abe0b5f2ee",
+      "bytes": 174682
+    },
+    {
+      "path": "mity.html",
+      "action": "UPDATE",
+      "before_sha256": "4da51a3d3fabb9572ef93c044aed3e74d0adca32b33946ca02c6779154384592",
+      "after_sha256": "8b9f56b6ff1e0ba458eed91aa861bcc7fd1385af33ebcbf673ee0a924a173d54",
+      "bytes": 40895
+    },
+    {
+      "path": "sitemap.xml",
+      "action": "UPDATE",
+      "before_sha256": "f61f0f14b2266d03ee832107794a54b26a9ece394e966400c99adf8ae68f2d20",
+      "after_sha256": "d10b512a25c1f89d86efb51ccec652895d52f8f01ee39445fc1fdab81a32ca35",
+      "bytes": 22079
+    },
+    {
+      "path": "llms.txt",
+      "action": "UPDATE",
+      "before_sha256": "c25406c39816b69c2d1a5cb24406c4d17eae7971f8537c78e036a3d91936a2ae",
+      "after_sha256": "be39f6cad2f9d6aaaee265b9fde8bb3088332ebf0e0445ed1249077c9db95992",
+      "bytes": 43084
+    },
+    {
+      "path": "llms-full.txt",
+      "action": "UPDATE",
+      "before_sha256": "eda4c231a3661219b1dc9c6ed3132e476fc3b1fa0a26713a4fcf0036274e50f3",
+      "after_sha256": "0edebf961a238e085218d98b1a84cd10dae9c4dfe7bdad98bc4a7c1d6b388d21",
+      "bytes": 1118781
+    },
+    {
+      "path": "assets/data/search-index.json",
+      "action": "UPDATE",
+      "before_sha256": "4da61d7f8111b6acbdb324d8604798340c590042ca178b297930a7eed668d211",
+      "after_sha256": "5b62a4d8f9961938954e64bb04532ae0aec6471c411bbfea1d9b21d2239fcb02",
+      "bytes": 1168690
+    },
+    {
+      "path": "assets/pdf/cisnienie-po-60-tabela-wiekowa-mit.pdf",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "e084eb708a89f502d0c1cec6465d2f1aadac280cb1fa297ae66b9c6ef414d86f",
+      "bytes": 809441
+    },
+    {
+      "path": "data/crosslink-suggestions/cisnienie-po-60-tabela-wiekowa-mit.json",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c0861d1b6a3c808362ede81b4de81fed70c55e241e2b3f9c1b5b6b0ad1f1038c",
+      "bytes": 1341
+    },
+    {
+      "path": "data/reports/article-preview/cisnienie-po-60-tabela-wiekowa-mit.json",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "f59b5438bc5c20a8936be280b01729e1248adaf845d6814cb150be6652cbb9c6",
+      "bytes": 30424
+    },
+    {
+      "path": "data/reports/article-preview/cisnienie-po-60-tabela-wiekowa-mit.md",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "9d0164faeb5627b516f6e65304f4954e051dd50083f31d040d48a3358d0a438e",
+      "bytes": 358
+    },
+    {
+      "path": "data/reports/published-articles-log.json",
+      "action": "UPDATE",
+      "before_sha256": "2a4cfc825307d6675799c4b9ffc0df1f1a46272c5461b793542264ac13210013",
+      "after_sha256": "a19573cd82684fbcb7060305e72f431d7d11d1559430eeb08eed77155b3a0aac",
+      "bytes": 111225
+    },
+    {
+      "path": "data/reports/gsc-after-publication-queue.json",
+      "action": "UPDATE",
+      "before_sha256": "9962311524404d6234bbdb78b0aeb95fbe4232206ed924635c0e474de22dc517",
+      "after_sha256": "6bce16a7b8ae6729b209d73e0a051885aa12f382ef48a791ab80510bc2d34377",
+      "bytes": 13317
+    },
+    {
+      "path": "data/reports/gsc-after-publication-queue.txt",
+      "action": "UPDATE",
+      "before_sha256": "e43207bdcfd9ade7c4006e8a5c22371b9e63d4588c1f5c9dd95887c3a3fcc283",
+      "after_sha256": "d90947efece770d29947ae858957db95176c41146e1ed4c5059110931b0a6330",
+      "bytes": 6542
+    },
+    {
+      "path": "_site/cisnienie-po-60-tabela-wiekowa-mit.html",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2f07fefcb5e9937d25d2c3f971598f75e2ee98169e16dc50a646452944808990",
+      "bytes": 61363
+    },
+    {
+      "path": "_site/index.html",
+      "action": "UPDATE",
+      "before_sha256": "9224f81b5fbd524e3b7c9ce0c572d757fa621e30758737df301e6fce04ee1f55",
+      "after_sha256": "4df99db07352a698fecd5e174f6934a7f6aa1861ac249d27897741d09b48b909",
+      "bytes": 71550
+    },
+    {
+      "path": "_site/porady.html",
+      "action": "UPDATE",
+      "before_sha256": "3f55b736fd2a19663069e6f4e45171dfc526055cf27bfb51c167cd250c941166",
+      "after_sha256": "d56cd43061bf482f288e0ee96712bdd5f3c341a1b6ad6f493560c6abe0b5f2ee",
+      "bytes": 174682
+    },
+    {
+      "path": "_site/mity.html",
+      "action": "UPDATE",
+      "before_sha256": "4da51a3d3fabb9572ef93c044aed3e74d0adca32b33946ca02c6779154384592",
+      "after_sha256": "8b9f56b6ff1e0ba458eed91aa861bcc7fd1385af33ebcbf673ee0a924a173d54",
+      "bytes": 40895
+    },
+    {
+      "path": "_site/sitemap.xml",
+      "action": "UPDATE",
+      "before_sha256": "f61f0f14b2266d03ee832107794a54b26a9ece394e966400c99adf8ae68f2d20",
+      "after_sha256": "d10b512a25c1f89d86efb51ccec652895d52f8f01ee39445fc1fdab81a32ca35",
+      "bytes": 22079
+    },
+    {
+      "path": "_site/llms.txt",
+      "action": "UPDATE",
+      "before_sha256": "c25406c39816b69c2d1a5cb24406c4d17eae7971f8537c78e036a3d91936a2ae",
+      "after_sha256": "be39f6cad2f9d6aaaee265b9fde8bb3088332ebf0e0445ed1249077c9db95992",
+      "bytes": 43084
+    },
+    {
+      "path": "_site/llms-full.txt",
+      "action": "UPDATE",
+      "before_sha256": "eda4c231a3661219b1dc9c6ed3132e476fc3b1fa0a26713a4fcf0036274e50f3",
+      "after_sha256": "0edebf961a238e085218d98b1a84cd10dae9c4dfe7bdad98bc4a7c1d6b388d21",
+      "bytes": 1118781
+    },
+    {
+      "path": "_site/assets/data/search-index.json",
+      "action": "UPDATE",
+      "before_sha256": "4da61d7f8111b6acbdb324d8604798340c590042ca178b297930a7eed668d211",
+      "after_sha256": "5b62a4d8f9961938954e64bb04532ae0aec6471c411bbfea1d9b21d2239fcb02",
+      "bytes": 1168690
+    },
+    {
+      "path": "_site/assets/pdf/cisnienie-po-60-tabela-wiekowa-mit.pdf",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "e084eb708a89f502d0c1cec6465d2f1aadac280cb1fa297ae66b9c6ef414d86f",
+      "bytes": 809441
+    },
+    {
+      "path": "_site/data/crosslink-suggestions/cisnienie-po-60-tabela-wiekowa-mit.json",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c0861d1b6a3c808362ede81b4de81fed70c55e241e2b3f9c1b5b6b0ad1f1038c",
+      "bytes": 1341
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a11a9850791c6470dc9963838d063fe0a8f0af5a300793fd7f74ac652f00ac00",
+      "bytes": 120815
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a11a9850791c6470dc9963838d063fe0a8f0af5a300793fd7f74ac652f00ac00",
+      "bytes": 120815
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "9db535ed43156a372ec94fb348f468bf1553adfdf6fd1059865b3ee2ec734fde",
+      "bytes": 130242
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "9db535ed43156a372ec94fb348f468bf1553adfdf6fd1059865b3ee2ec734fde",
+      "bytes": 130242
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "9df176698cf65db215153ab31a5a9b8283a2a11a429d6cc4563e99c01427dd56",
+      "bytes": 177610
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "9df176698cf65db215153ab31a5a9b8283a2a11a429d6cc4563e99c01427dd56",
+      "bytes": 177610
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2458973be4efa276686698f4d652c38036b4fe5a84a007a12b5ae6a450d56036",
+      "bytes": 51506
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2458973be4efa276686698f4d652c38036b4fe5a84a007a12b5ae6a450d56036",
+      "bytes": 51506
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "47689cfaf2ca52c91d034ffb03f46d9842ab47b2bb607301c9e96ae0ef370c5f",
+      "bytes": 81920
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "47689cfaf2ca52c91d034ffb03f46d9842ab47b2bb607301c9e96ae0ef370c5f",
+      "bytes": 81920
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "54fdbdbf1517e73279e8e2e794020d92d4643986ce4b012ac1a06641ce9298d3",
+      "bytes": 136805
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "54fdbdbf1517e73279e8e2e794020d92d4643986ce4b012ac1a06641ce9298d3",
+      "bytes": 136805
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-kawiarnia-tabela-z-internetu-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1e5ea34f3bf56ec1068164c980d11b5ba33908e70c2d67bab3bae6c7677e6282",
+      "bytes": 61916
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-kawiarnia-tabela-z-internetu-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1e5ea34f3bf56ec1068164c980d11b5ba33908e70c2d67bab3bae6c7677e6282",
+      "bytes": 61916
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-kawiarnia-tabela-z-internetu-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "91ed47ffc353e6a09bab9863e77afbea986a100831e3c82c39ce18b84bc75b87",
+      "bytes": 97964
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-kawiarnia-tabela-z-internetu-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "91ed47ffc353e6a09bab9863e77afbea986a100831e3c82c39ce18b84bc75b87",
+      "bytes": 97964
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-kawiarnia-tabela-z-internetu-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "e157b4a7271d91a29f9c0cf181053c4367f3aec384f2ce5534fdc75ffa6c1704",
+      "bytes": 147790
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-kawiarnia-tabela-z-internetu-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "e157b4a7271d91a29f9c0cf181053c4367f3aec384f2ce5534fdc75ffa6c1704",
+      "bytes": 147790
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-biuro-pomiar-calodobowy-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "00a6d005906beb8205e548cd84d5f1a209ad3868c68cddf951e7f2832da63ae0",
+      "bytes": 46348
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-biuro-pomiar-calodobowy-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "00a6d005906beb8205e548cd84d5f1a209ad3868c68cddf951e7f2832da63ae0",
+      "bytes": 46348
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-biuro-pomiar-calodobowy-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a13fdcb34920aac85c25fa33656d0d0ca648d810d786da5f68b56deed8a1fc86",
+      "bytes": 70546
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-biuro-pomiar-calodobowy-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a13fdcb34920aac85c25fa33656d0d0ca648d810d786da5f68b56deed8a1fc86",
+      "bytes": 70546
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-biuro-pomiar-calodobowy-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "e9f4946e82ac036abce59cf5e4f561b6652935f6fad9869e3508f376679982a6",
+      "bytes": 122581
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-biuro-pomiar-calodobowy-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "e9f4946e82ac036abce59cf5e4f561b6652935f6fad9869e3508f376679982a6",
+      "bytes": 122581
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-gabinet-rozmowa-o-celu-leczenia-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "81cd1ada002fb5d0d8dad2922950eac15cc61f2368ac641b518866636669c466",
+      "bytes": 40325
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-gabinet-rozmowa-o-celu-leczenia-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "81cd1ada002fb5d0d8dad2922950eac15cc61f2368ac641b518866636669c466",
+      "bytes": 40325
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-gabinet-rozmowa-o-celu-leczenia-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "7160456c5aa13cc487b6f16f0e5de907e465cdb7efb39d8010f5eae55fe4a70d",
+      "bytes": 59208
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-gabinet-rozmowa-o-celu-leczenia-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "7160456c5aa13cc487b6f16f0e5de907e465cdb7efb39d8010f5eae55fe4a70d",
+      "bytes": 59208
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-gabinet-rozmowa-o-celu-leczenia-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "dd6cfa77b69e5b788eaeed67dd07987526b92552ed45709053ec7a63f4c2c10e",
+      "bytes": 110485
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-gabinet-rozmowa-o-celu-leczenia-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "dd6cfa77b69e5b788eaeed67dd07987526b92552ed45709053ec7a63f4c2c10e",
+      "bytes": 110485
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-szlak-zimowy-spacer-z-kijkami-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a7f2ed84802645827fe37e7417508db2a63234139a15ae3285affea08c9087b0",
+      "bytes": 96952
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-szlak-zimowy-spacer-z-kijkami-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a7f2ed84802645827fe37e7417508db2a63234139a15ae3285affea08c9087b0",
+      "bytes": 96952
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-szlak-zimowy-spacer-z-kijkami-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2dcbea7af695df35cd0976a9266ee1a82e2712d7d665ef013f1120fef83b408e",
+      "bytes": 170850
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-szlak-zimowy-spacer-z-kijkami-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2dcbea7af695df35cd0976a9266ee1a82e2712d7d665ef013f1120fef83b408e",
+      "bytes": 170850
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-szlak-zimowy-spacer-z-kijkami-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c741a7676c2a2ba32ffec0814a4034c0840692e190f8d5680a69a1adfac836c6",
+      "bytes": 208788
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-szlak-zimowy-spacer-z-kijkami-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c741a7676c2a2ba32ffec0814a4034c0840692e190f8d5680a69a1adfac836c6",
+      "bytes": 208788
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-dwie-kobiety-zimowy-spacer-w-parku-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "44831cae8c0145d669873b2d2cc4c9680890b175b953f879f5c5fc49a5e123b3",
+      "bytes": 77812
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-dwie-kobiety-zimowy-spacer-w-parku-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "44831cae8c0145d669873b2d2cc4c9680890b175b953f879f5c5fc49a5e123b3",
+      "bytes": 77812
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-dwie-kobiety-zimowy-spacer-w-parku-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "6e4debd075157e73180ebc1a63886d20bdcdd915e88655ab3434635fe8f14a32",
+      "bytes": 131122
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-dwie-kobiety-zimowy-spacer-w-parku-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "6e4debd075157e73180ebc1a63886d20bdcdd915e88655ab3434635fe8f14a32",
+      "bytes": 131122
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-dwie-kobiety-zimowy-spacer-w-parku-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c96b34a76aa25fba910a9707034687ad911d4c98a2d193f60ff48d95e731eacd",
+      "bytes": 172967
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-dwie-kobiety-zimowy-spacer-w-parku-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c96b34a76aa25fba910a9707034687ad911d4c98a2d193f60ff48d95e731eacd",
+      "bytes": 172967
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-basen-sprawdzanie-pulsu-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "7cc6d25a3f122e2829413fa7424f387b10dcb3599dc19061ca1819218a2b9be3",
+      "bytes": 48090
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-basen-sprawdzanie-pulsu-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "7cc6d25a3f122e2829413fa7424f387b10dcb3599dc19061ca1819218a2b9be3",
+      "bytes": 48090
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-basen-sprawdzanie-pulsu-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "53c0c47a9f0dad58434f48e543009d82fb505de8cb57d73ad7c09c019538abac",
+      "bytes": 73402
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-basen-sprawdzanie-pulsu-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "53c0c47a9f0dad58434f48e543009d82fb505de8cb57d73ad7c09c019538abac",
+      "bytes": 73402
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-basen-sprawdzanie-pulsu-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "7651f389ec9542ae79e5948c11802fa4036bc86d78c23b44566860ed2a5878a7",
+      "bytes": 124833
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-basen-sprawdzanie-pulsu-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "7651f389ec9542ae79e5948c11802fa4036bc86d78c23b44566860ed2a5878a7",
+      "bytes": 124833
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-kuchnia-para-dzienniczek-pomiarow-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "de5c0850c387ff7effdedfb9745705ee53001d96dcec44010dac6a4251fd76a5",
+      "bytes": 56232
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-kuchnia-para-dzienniczek-pomiarow-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "de5c0850c387ff7effdedfb9745705ee53001d96dcec44010dac6a4251fd76a5",
+      "bytes": 56232
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-kuchnia-para-dzienniczek-pomiarow-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "211e72e33a07f8acde34228e4667ee0c62af3e0f2cccb68b82ebd7d144f9c585",
+      "bytes": 90820
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-kuchnia-para-dzienniczek-pomiarow-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "211e72e33a07f8acde34228e4667ee0c62af3e0f2cccb68b82ebd7d144f9c585",
+      "bytes": 90820
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-kuchnia-para-dzienniczek-pomiarow-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a25e5fd6fe16ed354e74d4ba547185b37f147e1012f3dc913ef6497f83bc3923",
+      "bytes": 140749
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-kuchnia-para-dzienniczek-pomiarow-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a25e5fd6fe16ed354e74d4ba547185b37f147e1012f3dc913ef6497f83bc3923",
+      "bytes": 140749
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-przedpokoj-telefon-po-pomoc-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "30d08553d1771eb37387ff0dcc7e64499fd80678b352665e25c1c95715d6953d",
+      "bytes": 47269
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-przedpokoj-telefon-po-pomoc-v1.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "30d08553d1771eb37387ff0dcc7e64499fd80678b352665e25c1c95715d6953d",
+      "bytes": 47269
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-przedpokoj-telefon-po-pomoc-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "779bc0b4620efd1b235e9936c1b485369fd028b3bcb1af97e5d641be0a1a959e",
+      "bytes": 74316
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-przedpokoj-telefon-po-pomoc-v1.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "779bc0b4620efd1b235e9936c1b485369fd028b3bcb1af97e5d641be0a1a959e",
+      "bytes": 74316
+    },
+    {
+      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-przedpokoj-telefon-po-pomoc-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "e9971be10d8612b8eccd7bf8b83c88244b31d9af6d08837e06d480ad88806ee1",
+      "bytes": 129156
+    },
+    {
+      "path": "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-przedpokoj-telefon-po-pomoc-v1.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "e9971be10d8612b8eccd7bf8b83c88244b31d9af6d08837e06d480ad88806ee1",
+      "bytes": 129156
+    }
+  ],
+  "files_count": 85
+}

@@ -2,8 +2,8 @@
 
 source: https://fitpo50.pl/
 language: pl-PL
-generated_at: 2026-12-09T19:52:52.000Z
-articles_count: 122
+generated_at: 2026-12-12T08:30:00.000Z
+articles_count: 123
 
 ## Otyłość sarkopeniczna: mięśnie, tłuszcz i diagnoza
 URL: https://fitpo50.pl/sarkopeniczna-otylosc-problem-ktorego-nie-widac-w-lustrze.html
@@ -10733,5 +10733,165 @@ Warto też zabrać wcześniejsze wydruki, jeśli ferrytynę oznaczano już kiedy
 ### Czy wysoka ferrytyna to nowotwór?
 
  Zwykle nie, ale sam wynik tego nie rozstrzyga. Nowotwór to jedna z możliwych przyczyn wysokiej ferrytyny, obok zapalenia, chorób wątroby, alkoholu i zespołu metabolicznego. Bardzo wysoki i utrzymujący się wynik wymaga pilnej diagnostyki u lekarza, a nie uspokajania się jedną liczbą z wydruku.
+
+---
+
+## Ciśnienie po 60: czy tabela wiekowa to mit? 140/90
+URL: https://fitpo50.pl/cisnienie-po-60-tabela-wiekowa-mit.html
+Opis: Nie ma osobnej normy ciśnienia dla 60-, 70- czy 80-latka. Sprawdź, jaki próg podają wytyczne ESC, ESH i PTNT, skąd wzięły się tabele wiekowe i co zmienia wiek.
+
+Ktoś wpisuje w wyszukiwarkę „ciśnienie norma po 60” i dostaje tabelę, w której każda dekada życia ma swoją, coraz wyższą wartość. Sprawdziliśmy, skąd biorą się takie tabele i co piszą o tym aktualne wytyczne europejskie, polskie i amerykańskie. Pokazujemy, czym różni się próg rozpoznania od celu leczenia, co naprawdę zmienia się po 60. roku życia i kiedy wynik wymaga pilnej reakcji.
+
+## Szybka odpowiedź
+
+ Osobnej normy ciśnienia dla 60-, 70- czy 80-latka nie ma. Według wytycznych ESC 2024, ESH 2023 i PTNT/PTK 2024 nadciśnienie u dorosłych w każdym wieku rozpoznaje się od 140/90 mmHg w gabinecie i od 135/85 mmHg w pomiarach domowych. Wiek i sprawność zmieniają dopiero cel leczenia, który lekarz ustala indywidualnie.
+
+## Kluczowe wnioski
+
+- Aktualne wytyczne ESC 2024, ESH 2023, PTNT/PTK 2024 i AHA/ACC 2025 nie mają tabeli norm ciśnienia według wieku.
+
+- W Europie i w Polsce nadciśnienie zaczyna się od 140/90 mmHg w gabinecie i od średniej 135/85 mmHg w domu, u kobiet i mężczyzn w każdym wieku.
+
+- Wiek i kruchość wpływają na cel leczenia: łagodniejsze cele dotyczą głównie osób od 80. lub 85. roku życia i osób kruchych.
+
+- Ból w klatce piersiowej, duszność, zaburzenia widzenia lub mowy przy wysokim ciśnieniu wymagają pilnej pomocy, nawet gdy wynik nie sięga 180/110 mmHg.
+
+## Czy istnieje tabela norm ciśnienia według wieku?
+
+Nie. Aktualne wytyczne europejskie, polskie i amerykańskie nie zawierają tabeli norm ciśnienia według wieku. W Europie i w Polsce nadciśnienie rozpoznaje się, gdy ciśnienie zmierzone w gabinecie wynosi 140/90 mmHg lub więcej. Ten sam próg dotyczy zarówno 45-latka, jak i 75-latka.
+
+Mit brzmi zwykle tak: po sześćdziesiątce wyższe ciśnienie jest normalne, a dla każdej dekady życia obowiązuje osobna wartość. Takie tabele wyglądają poważnie, ale wytyczne ESC 2024, ESH 2023, PTNT/PTK 2024 i AHA/ACC 2025 stosują jeden próg rozpoznania dla wszystkich dorosłych.
+
+Polscy autorzy wytycznych PTNT/PTK 2024 piszą wprost, że wartości graniczne definiujące nadciśnienie są umowne. Próg wyznacza moment, od którego obniżenie ciśnienia przynosi istotne korzyści dla długości i jakości życia. Ciśnienie rośnie przez całe życie, ale próg 140/90 mmHg w pomiarze gabinetowym utrzymano.
+
+ Mit kontra fakty: co mówią aktualne wytyczne o ciśnieniu po 60. roku życia. Mit Fakt i dowód Po 60. roku życia norma ciśnienia jest wyższa. Próg rozpoznania nadciśnienia to 140/90 mmHg w gabinecie u dorosłych w każdym wieku (ESC 2024, ESH 2023, PTNT/PTK 2024). Każda grupa wieku ma swoją wartość z tabeli. Żadne z wytycznych ESC 2024, ESH 2023, PTNT/PTK 2024 ani AHA/ACC 2025 nie ma tabeli norm według wieku. Skoro średnie ciśnienie 70-latków jest wyższe, to jest zdrowe. Ryzyko chorób serca i naczyń rośnie razem z ciśnieniem w sposób ciągły (ESC 2024). Lekarz pozwala mi na 145, więc moja norma to 145. Wiek i kruchość zmieniają cel leczenia ustalany indywidualnie, a nie próg rozpoznania.
+
+ Wynik z jednego pomiaru to początek rozmowy, bo próg rozpoznania jest taki sam w każdym wieku.
+
+## Skąd wzięły się „tabele wiekowe” ciśnienia?
+
+Tabele wiekowe biorą się z trzech rzeczy: dawną regułę „100 plus wiek”, starsze wytyczne z łagodniejszymi celami dla seniorów i mylenie średniej z normą. Żaden z nich nie jest dziś podstawą rozpoznania nadciśnienia.
+
+Pół wieku temu wielu lekarzy uważało, że wzrost ciśnienia skurczowego z wiekiem jest naturalną i nieszkodliwą reakcją na sztywnienie tętnic. Za prawidłowe uznawano skurczowe nieprzekraczające „100 plus wiek”. Według tej reguły 70-letnia kobieta z ciśnieniem skurczowym 170 mmHg nie potrzebowała leczenia. Badania epidemiologiczne i badania kliniczne wykazały, że to przekonanie było fałszywe.
+
+Później część wytycznych naprawdę traktowała starszych łagodniej. Amerykański raport JNC 8 z 2014 roku zalecał u osób od 60. roku życia włączanie leków od 150/90 mmHg i leczenie do wartości poniżej 150/90 mmHg. Wytyczne ESH 2023 przypominają, że przez lata próg leczenia u starszych wynosił 160 mmHg skurczowego, bo od takiej wartości przyjmowano chorych do badań. Według ESC 2024 spośród 34 wytycznych na świecie 18 zalecało 150 mmHg jako cel skurczowy u osób starszych lub kruchych.
+
+Wszystkie te liczby dotyczyły leczenia, czyli tego, kiedy zacząć leki i do jakiej wartości obniżać ciśnienie. Nie zmieniały definicji nadciśnienia. Naszym zdaniem tabele w sieci często przepisują takie cele jako „normę dla wieku”.
+
+Trzecie źródło pomyłki to średnie. Ciśnienie skurczowe w populacji rośnie z wiekiem, więc średni wynik 70-latków jest wyższy niż 40-latków. Średnia opisuje, jak jest, a nie, co jest zdrowe. Wytyczne ESC 2024 opisują ciągły związek między ciśnieniem a ryzykiem chorób serca i naczyń, widoczny już od około 90 mmHg skurczowego.
+
+ Trzy różne liczby, które tabele wiekowe mieszają ze sobą. Pojęcie Co oznacza Czy zależy od wieku Średnia w populacji Typowy wynik ludzi w danym wieku; skurczowe rośnie z wiekiem. Tak, ale średnia nie oznacza zdrowej wartości. Próg rozpoznania Od tej wartości mówi się o nadciśnieniu: 140/90 mmHg w gabinecie. Nie, jest taki sam dla dorosłych w każdym wieku. Cel leczenia Wartość, do której lekarz obniża ciśnienie u osoby leczonej. Pośrednio: łagodniejszy cel bywa u osób najstarszych i kruchych.
+
+ Tabele wiekowe krążą z ust do ust, ale wytyczne nie mają norm ciśnienia według wieku.
+
+## Jaki próg obowiązuje w gabinecie, w domu i w całodobowym pomiarze?
+
+Próg zależy od miejsca pomiaru, a nie od wieku. W gabinecie nadciśnienie zaczyna się od 140/90 mmHg, w pomiarach domowych od średniej 135/85 mmHg, a w całodobowym pomiarze holterem ciśnieniowym (ABPM) od średniej 130/80 mmHg.
+
+W domu wyniki są zwykle niższe, bo nie ma efektu białego fartucha, czyli wzrostu ciśnienia wywołanego samą wizytą u lekarza. Średnia domowa 135/85 mmHg odpowiada gabinetowemu wynikowi 140/90 mmHg.
+
+Holter ciśnieniowy ocenia osobno dzień i noc. W ciągu dnia próg wynosi 135/85 mmHg, a w nocy 120/70 mmHg. Nocny próg jest niższy, bo podczas snu ciśnienie fizjologicznie spada o 10–20% w porównaniu z dniem.
+
+Amerykańskie wytyczne AHA/ACC 2025 dzielą wyniki inaczej. Nadciśnienie 1. stopnia zaczyna się tam od 130–139 mmHg skurczowego lub 80–89 mmHg rozkurczowego, a 2. stopnia od 140/90 mmHg. To różnica między systemami, a nie między grupami wieku. W USA te progi także dotyczą wszystkich dorosłych.
+
+ Progi rozpoznania nadciśnienia według miejsca pomiaru (ESC 2024, ESH 2023, PTNT/PTK 2024). Te same wartości obowiązują w każdym wieku. Rodzaj pomiaru Nadciśnienie od Gabinet lekarski 140/90 mmHg Pomiary domowe, średnia 135/85 mmHg Holter ciśnieniowy, średnia z doby 130/80 mmHg Holter ciśnieniowy, dzień 135/85 mmHg Holter ciśnieniowy, noc 120/70 mmHg
+
+ Próg rozpoznania zależy od miejsca pomiaru, a nie od wieku.
+
+## Co naprawdę zmienia wiek: próg rozpoznania czy cel leczenia?
+
+Wiek zmienia cel leczenia, a próg rozpoznania zostaje ten sam. Cel to wartość, do której lekarz chce obniżyć ciśnienie u osoby już leczonej. U osób najstarszych i kruchych ten cel bywa łagodniejszy.
+
+Wytyczne ESC 2024 zalecają u większości leczonych dorosłych ciśnienie skurczowe 120–129 mmHg, jeśli leczenie jest dobrze tolerowane. Dla rozkurczowego podają zakres 70–79 mmHg. Gdy taki cel źle się znosi, obowiązuje zasada „tak nisko, jak rozsądnie możliwe”. Osoby poniżej 85 lat bez umiarkowanej lub ciężkiej kruchości leczy się według tych samych zasad co młodszych.
+
+Łagodniejszy cel, np. poniżej 140 mmHg skurczowego, ESC 2024 zaleca rozważyć od 85. roku życia oraz u osób, u których przed leczeniem ciśnienie spadało po wstaniu z objawami. Łagodniejszy cel można też rozważyć przy umiarkowanej lub ciężkiej kruchości, w każdym wieku, albo gdy przewidywany czas życia jest krótki.
+
+Kruchość, nazywana też zespołem kruchości, to wielowymiarowa utrata rezerw i możliwości fizycznych, poznawczych lub społecznych organizmu. Polskie wytyczne PTNT/PTK 2024 zalecają ocenę kruchości na 9-stopniowej skali przy wstępnych i corocznych badaniach osób po 60. roku życia.
+
+PTNT/PTK 2024 zaleca wszystkim dorosłym, którzy dobrze znoszą leczenie, ciśnienie poniżej 130/80 mmHg, ale nie niżej niż 120/70 mmHg. Cel poniżej 140/90 mmHg przewiduje u osób od 80. roku życia, przy co najmniej łagodnej kruchości w każdym wieku, przy epizodach niskiego ciśnienia, przy izolowanym nadciśnieniu skurczowym w podeszłym wieku i przy przewidywanym czasie przeżycia krótszym niż 3 lata.
+
+Autorzy polskich wytycznych pokazują, dlaczego sam wiek to słaba miara. Zespół kruchości może występować u 6,6% Polaków w wieku 60–64 lat, a 11,8% osób w wieku 75–79 lat jest zdrowych i nie wymaga łagodniejszych celów. Dlatego decyzja o celu ma się opierać na ocenie kruchości, a nie tylko na wieku.
+
+Wytyczne ESH 2023 traktują najstarszych ostrożniej. U osób od 80. roku życia zalecają włączanie leków od 160 mmHg skurczowego i pozwalają rozważyć niższy próg 140–159 mmHg. U osób od 80. roku życia bez kruchości pierwszym celem jest wynik poniżej 150 mmHg, a przy dobrej tolerancji można rozważyć 130–139 mmHg. Dobrze znoszonego leczenia nie przerywa się tylko dlatego, że ktoś skończył 80 lat.
+
+Jeśli lekarz mówi starszej osobie, że 145 mmHg w gabinecie jest w porządku, może chodzić o indywidualny cel leczenia, a nie o inną normę. Warto zapytać, z czego ten cel wynika: z kruchości, spadków ciśnienia po wstaniu, chorób współistniejących czy tolerancji leków. Leczenia przepisanego przez lekarza nie przerywa się samodzielnie.
+
+ Porównanie wytycznych: próg rozpoznania, miejsce pomiaru, cel leczenia i wyjątki u osób starszych. Wytyczne Próg rozpoznania w gabinecie Progi poza gabinetem Cel leczenia u większości dorosłych Wyjątki u starszych i kruchych ESC 2024 140/90 mmHg dom 135/85; doba 130/80; dzień 135/85; noc 120/70 mmHg skurczowe 120–129 mmHg, jeśli dobrze tolerowane łagodniejszy cel, np. poniżej 140 mmHg, od 85 lat i przy objawowych spadkach ciśnienia po wstaniu; rozważany przy umiarkowanej lub ciężkiej kruchości ESH 2023 140/90 mmHg dom 135/85; doba 130/80; dzień 135/85; noc 120/70 mmHg pierwszy cel poniżej 140/80 mmHg, potem poniżej 130/80 mmHg, jeśli leczenie jest dobrze tolerowane; nie niżej niż 120/70 mmHg; u osób 65–79 lat z izolowanym nadciśnieniem skurczowym najpierw skurczowe 140–150 mmHg, potem 130–139 mmHg od 80 lat leki od 160 mmHg skurczowego, pierwszy cel poniżej 150 mmHg; u kruchych indywidualnie PTNT/PTK 2024 140/90 mmHg dom 135/85; doba 130/80; dzień 135/85; noc 120/70 mmHg poniżej 130/80 mmHg, nie niżej niż 120/70 mmHg cel poniżej 140/90 mmHg od 80 lat, przy co najmniej łagodnej kruchości i w innych opisanych sytuacjach AHA/ACC 2025 (USA) 1. stopień od 130/80 mmHg, 2. stopień od 140/90 mmHg nie podajemy (brak potwierdzonych danych) poniżej 130/80 mmHg w opiece instytucjonalnej i przy ograniczonym przeżyciu cel ustalany indywidualnie
+
+ Wiek i kruchość zmieniają cel leczenia, który lekarz ustala indywidualnie.
+
+## Dlaczego po 60. roku życia górne ciśnienie rośnie, a dolne nie?
+
+Górne ciśnienie, czyli skurczowe, rośnie z wiekiem, bo sztywnieją aorta i duże tętnice. Według ESC 2024 skurczowe rośnie u kobiet i mężczyzn mniej więcej do ósmej dekady życia, czyli do około 70.–80. roku życia. Dolne, czyli rozkurczowe, rośnie do piątej lub szóstej dekady, a potem stoi w miejscu albo spada.
+
+W efekcie różnica między górnym a dolnym ciśnieniem, zwana ciśnieniem tętna, poszerza się od średniego wieku. ESC 2024 wiąże te zmiany ze sztywnieniem aorty. Wytyczne ESH 2023 uznają ciśnienie tętna 60 mmHg lub większe u starszych osób za oznakę sztywnych dużych tętnic.
+
+Tak powstaje izolowane nadciśnienie skurczowe: górne wynosi 140 mmHg lub więcej, a dolne mniej niż 90 mmHg. To najczęstsza postać nadciśnienia u starszych. Według ESC 2024 ma je ponad 80% nieleczonych osób z nadciśnieniem po 60. roku życia.
+
+Z wiekiem o ryzyku zawału, udaru i innych zdarzeń sercowo-naczyniowych decyduje bardziej ciśnienie skurczowe niż rozkurczowe. Niskie dolne ciśnienie nie unieważnia więc wysokiego górnego. ESC 2024 zaleca leczyć izolowane nadciśnienie skurczowe u starszych zasadniczo tak samo jak nadciśnienie, w którym podwyższone są obie wartości.
+
+Leczenie przynosi tu korzyść także u starszych. Wytyczne ESH 2023 opisują metaanalizę 5 badań z udziałem 15 636 osób w wieku 70–84 lat z izolowanym nadciśnieniem skurczowym. Obniżenie skurczowego średnio ze 171,3 do 145,2 mmHg wiązało się z o 30% mniejszą liczbą poważnych zdarzeń sercowo-naczyniowych niż w grupie placebo. To zmniejszenie względne; wytyczne nie podają w tym miejscu ryzyka bezwzględnego.
+
+ Z wiekiem rośnie przede wszystkim ciśnienie skurczowe, bo sztywnieją duże tętnice.
+
+## Czy kobiety po 60. mają inną normę ciśnienia?
+
+Nie. Progi rozpoznania w wytycznych ESC 2024, ESH 2023 i PTNT/PTK 2024 nie zależą od płci. U kobiety po 60. nadciśnienie zaczyna się od tych samych 140/90 mmHg w gabinecie i 135/85 mmHg w domu co u mężczyzny.
+
+Różni się natomiast droga do tych wartości. Przed menopauzą nadciśnienie występuje u kobiet zwykle rzadziej niż u mężczyzn w tym samym wieku. Po menopauzie jego częstość wyraźnie rośnie, a po 65. roku życia nadciśnienie jest częstsze u kobiet niż u mężczyzn.
+
+Wytyczne ESH 2023 tłumaczą to częściowo spadkiem estrogenów. Przed menopauzą estrogeny pomagają rozszerzać naczynia i chronią ich wewnętrzną wyściółkę. Po menopauzie sztywność tętnic rośnie u kobiet szybciej. Według ESH 2023 podawanie estrogenów kobietom po menopauzie nie wpływa na ciśnienie ani na ryzyko chorób serca i naczyń.
+
+Dlatego „tabela wiekowa dla kobiet” powtarza ten sam błąd co każda inna tabela wiekowa. Wytyczne ESH 2023 zalecają zwracać szczególną uwagę na pomiary ciśnienia u kobiet po menopauzie.
+
+ Dla kobiet po sześćdziesiątce obowiązują te same progi rozpoznania co dla mężczyzn.
+
+## Czy puls 60-, 70- i 80-latka ma osobne normy?
+
+W wytycznych i źródłach, które sprawdziliśmy, nie ma osobnych norm pulsu dla 60-, 70- i 80-latka. Amerykańskie Towarzystwo Kardiologiczne (AHA) podaje dla dorosłych jeden zakres tętna spoczynkowego: 60–100 uderzeń na minutę, gdy siedzimy lub leżymy, jesteśmy spokojni i dobrze się czujemy.
+
+Puls wolniejszy niż 60 na minutę nie zawsze oznacza chorobę. Według AHA może wynikać z leków, np. beta-blokerów, albo z dobrej kondycji.
+
+U osób z nadciśnieniem wytyczne ESH 2023 i PTNT/PTK 2024 traktują spoczynkowe tętno powyżej 80 uderzeń na minutę jako czynnik ryzyka. Takie tętno odzwierciedla większą aktywność układu współczulnego, czyli części układu nerwowego, która pobudza serce. To informacja, którą lekarz bierze pod uwagę przy ocenie ryzyka, a nie nowa granica normy.
+
+AHA radzi powiedzieć lekarzowi, jeśli tętno jest wolniejsze lub szybsze niż zwykle i towarzyszy temu osłabienie, zawroty głowy albo uczucie zbliżającego się omdlenia. Gdy tętno nagle staje się bardzo szybkie lub bardzo wolne i pojawia się ból w klatce piersiowej, duszność lub omdlenie, trzeba wezwać pomoc.
+
+ Dla dorosłych podaje się jeden zakres pulsu spoczynkowego, bez osobnych norm dla kolejnych dekad życia.
+
+## Jak zmierzyć ciśnienie w domu, żeby wynik miał sens?
+
+Wynik ma sens, gdy pochodzi z serii pomiarów, a nie z jednego odczytu. Wytyczne ESC 2024 zalecają mierzyć ciśnienie rano i wieczorem przez co najmniej 3, a najlepiej 7 dni, za każdym razem dwukrotnie w odstępie 1–2 minut.
+
+Przed pomiarem trzeba odpocząć 5 minut w cichym pokoju, z podpartymi plecami i ręką. Aparat powinien być zwalidowany, czyli sprawdzony w niezależnym badaniu dokładności, i mieć mankiet na ramię. Rano mierzy się przed śniadaniem i przed lekami, ale nie zaraz po przebudzeniu.
+
+Polskie wytyczne PTNT/PTK 2024 opisują ten schemat jako „2 × 2”: dwa pomiary rano i dwa wieczorem, przed posiłkiem i przyjęciem leków, przez 7 kolejnych dni, nie krócej niż przez 3 dni. Taką serię warto zrobić przed wizytą u lekarza.
+
+Wytyczne różnią się w jednym szczególe. ESH 2023 zaleca odrzucić wyniki z pierwszego dnia, bo zwykle są wyższe i niestabilne, a ESC 2024 uśrednia wszystkie odczyty. Najprościej zapisać każdy wynik z datą i godziną i pokazać lekarzowi całą listę.
+
+Średnia domowa 135/85 mmHg lub wyższa oznacza według ESC 2024 nadciśnienie, bez względu na to, ile masz lat. Łatwiej o to z gotowym dzienniczkiem.
+
+ Pomiary w domu mają sens jako seria zapisanych wyników, a nie pojedynczy odczyt.
+
+## Kiedy wysokie ciśnienie wymaga pilnej pomocy?
+
+O pilności decydują przede wszystkim objawy, a nie sama liczba. Ból w klatce piersiowej, duszność, zaburzenia widzenia, nagły, silny ból głowy, zawroty głowy, drętwienie lub osłabienie ręki albo nogi czy kłopot z mówieniem przy wysokim ciśnieniu wymagają wezwania pogotowia.
+
+Wytyczne ESC 2024 definiują stan nagły w nadciśnieniu jako ciśnienie 180/110 mmHg lub wyższe połączone z ostrym uszkodzeniem narządów, często z objawami. Polskie wytyczne PTNT/PTK 2024 piszą o wartościach od 180 mmHg skurczowego lub od 110–120 mmHg rozkurczowego.
+
+Wytyczne ESH 2023 dodają ważne zastrzeżenie. Przy udarze, rozwarstwieniu aorty, ostrej niewydolności serca czy ostrym zespole wieńcowym stan nagły może wystąpić także przy umiarkowanym wzroście ciśnienia. Przy objawach alarmowych nie czeka się więc, aż aparat pokaże 180.
+
+Bardzo wysoki wynik bez objawów też wymaga reakcji. Polskie wytyczne nazywają go bezobjawowym znacznie podwyższonym ciśnieniem. Zwykle nie wymaga szpitala, a ciśnienie obniża się stopniowo lekami doustnymi w ciągu 24–48 godzin. Taki wynik oznacza pilny kontakt z lekarzem, bez samodzielnej zmiany dawek.
+
+AHA przyjmuje inny próg: powyżej 180/120 mmHg. Zaleca odczekać minutę, zmierzyć ponownie i przy objawach wezwać pomoc, a bez objawów skontaktować się z lekarzem. W Polsce punktem odniesienia są wytyczne europejskie i PTNT/PTK.
+
+Po 60. roku życia kłopotem bywa też zbyt niskie ciśnienie po wstaniu. Spadek o co najmniej 20 mmHg skurczowego lub 10 mmHg rozkurczowego po wstaniu to hipotonia ortostatyczna. ESC 2024 zaleca ją sprawdzić przed rozpoczęciem lub zwiększeniem leczenia, a polskie wytyczne przypominają, że zwiększa ryzyko upadków i złamań.
+
+ O pilności decydują objawy, a nie sama liczba na ekranie.
+
+## Najczęściej zadawane pytania
+
+### Które ciśnienie tętnicze jest ważniejsze: górne czy dolne?
+
+ Liczą się obie wartości, ale z wiekiem większe znaczenie ma górne, czyli skurczowe. Według ESC 2024 u starszych ryzyko zdarzeń sercowo-naczyniowych zależy bardziej od skurczowego niż od rozkurczowego. AHA pisze, że po 50. roku życia skurczowe więcej mówi o ryzyku chorób serca. Nadciśnienie rozpoznaje się, gdy w gabinecie górne wynosi 140 mmHg lub więcej albo dolne 90 mmHg lub więcej.
 
 ---

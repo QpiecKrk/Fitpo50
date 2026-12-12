@@ -519,3 +519,7 @@ title: "VO2 Max po 50: Dlaczego wydolność jest ważniejsza niż waga? | FitPo5
   title: "Ferrytyna norma po 50: niski, wysoki wynik, kiedy nie brać żelaza | FitPo50"
   section: "Zdrowie"
   summary: "Po 50 ferrytyna bywa częściej wysoka niż niska. Zobacz, jak czytać niski i wysoki wynik, czym różni się od żelaza i kiedy nie brać suplementu na ślepo."
+- url: https://fitpo50.pl/cisnienie-po-60-tabela-wiekowa-mit.html
+  title: "Ciśnienie po 60: czy „tabela wiekowa” to mit? Próg 140/90 | FitPo50"
+  section: "Mity"
+  summary: "Nie ma osobnej normy ciśnienia dla 60-, 70- czy 80-latka. Sprawdź, jaki próg podają wytyczne ESC, ESH i PTNT, skąd wzięły się tabele wiekowe i co zmienia wiek."

@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T14:15:10+01:00",
+  "updated_at": "2026-12-12T07:14:43+01:00",
   "items": [
+    {
+      "slug": "cisnienie-po-60-tabela-wiekowa-mit",
+      "target_url": "https://fitpo50.pl/cisnienie-po-60-tabela-wiekowa-mit.html",
+      "source_urls": [
+        "https://fitpo50.pl/",
+        "https://fitpo50.pl/porady.html",
+        "https://fitpo50.pl/mity.html"
+      ],
+      "sitemap_url": "https://fitpo50.pl/sitemap.xml",
+      "publication_at": "2026-12-12T07:14:43+01:00",
+      "transaction_id": "article-cisnienie-po-60-tabela-wiekowa-mit-1797056063914-16141",
+      "status": "READY_AFTER_PUBLICATION"
+    },
     {
       "slug": "kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50",
       "target_url": "https://fitpo50.pl/kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html",

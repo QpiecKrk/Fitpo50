@@ -1292,16 +1292,16 @@
 
       <section id="najnowszy-artykul" class="card sand latest-article" data-title="najnowszy artykul">
         <picture aria-hidden="true">
-          <source id="latestArticleImageAvifSource" srcset="./assets/komory-hero-2026.avif" type="image/avif">
-          <source srcset="./assets/komory-hero-2026.webp" type="image/webp">
-          <img class="latest-article__bg" id="latestArticleImage" src="./assets/komory-hero-2026.webp" alt="" width="1200" height="654" loading="lazy" decoding="async" aria-hidden="true">
+          <source id="latestArticleImageAvifSource" srcset="./assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.avif" type="image/avif">
+          <source srcset="./assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.webp" type="image/webp">
+          <img class="latest-article__bg" id="latestArticleImage" src="./assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.webp" alt="" width="1200" height="654" loading="lazy" decoding="async" aria-hidden="true">
         </picture>
         <div class="card-body">
           <div class="latest-article__wrap">
             <span class="latest-article__eyebrow">Nowy artykuł</span>
-            <h4 class="latest-article__title" id="latestArticleTitle">Komora hiperbaryczna po 50-tce: efekty, wskazania i ryzyko</h4>
-            <p class="latest-article__excerpt" id="latestArticleExcerpt">Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów.</p>
-            <a class="latest-article__cta" id="latestArticleLink" href="kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html">Przeczytaj pełny przewodnik →</a>
+            <h4 class="latest-article__title" id="latestArticleTitle">Ciśnienie po 60: czy „tabela wiekowa” to mit? Próg 140/90</h4>
+            <p class="latest-article__excerpt" id="latestArticleExcerpt">Nie ma osobnej normy ciśnienia dla 60-, 70- czy 80-latka. Sprawdź, jaki próg podają wytyczne ESC, ESH i PTNT, skąd wzięły się tabele wiekowe i co zmienia wiek.</p>
+            <a class="latest-article__cta" id="latestArticleLink" href="cisnienie-po-60-tabela-wiekowa-mit.html">Przeczytaj pełny przewodnik →</a>
           </div>
         </div>
       </section>
@@ -1644,10 +1644,10 @@
 
     async function loadLatestArticle() {
       const fallback = {
-        title: 'Komora hiperbaryczna po 50-tce: efekty, wskazania i ryzyko',
-        excerpt: 'Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów.',
-        image: './assets/komory-hero-2026.webp',
-        url: 'kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html'
+        title: 'Ciśnienie po 60: czy „tabela wiekowa” to mit? Próg 140/90',
+        excerpt: 'Nie ma osobnej normy ciśnienia dla 60-, 70- czy 80-latka. Sprawdź, jaki próg podają wytyczne ESC, ESH i PTNT, skąd wzięły się tabele wiekowe i co zmienia wiek.',
+        image: './assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.webp',
+        url: 'cisnienie-po-60-tabela-wiekowa-mit.html'
       };
       latestArticleTitle.textContent = fallback.title;
       latestArticleExcerpt.textContent = fallback.excerpt;
@@ -1677,6 +1677,13 @@
       if (!readingRoomGrid) return;
       const fallback = [
         {
+          category: 'Mity',
+          title: 'Ciśnienie po 60: czy „tabela wiekowa” to mit? Próg 140/90',
+          excerpt: 'Nie ma osobnej normy ciśnienia dla 60-, 70- czy 80-latka. Sprawdź, jaki próg podają wytyczne ESC, ESH i PTNT, skąd wzięły się tabele wiekowe i co zmienia wiek.',
+          image: './assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.webp',
+          url: 'cisnienie-po-60-tabela-wiekowa-mit.html'
+        },
+        {
           category: 'Zdrowie',
           title: 'Komora hiperbaryczna po 50-tce: efekty, wskazania i ryzyko',
           excerpt: 'Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów.',
@@ -1689,13 +1696,6 @@
           excerpt: 'Po 50 ferrytyna bywa częściej wysoka niż niska. Zobacz, jak czytać niski i wysoki wynik, czym różni się od żelaza i kiedy nie brać suplementu na ślepo.',
           image: './assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.webp',
           url: 'ferrytyna-norma-po-50.html'
-        },
-        {
-          category: 'Ruch',
-          title: 'Powrót do formy po 50-tce: bezpieczny plan na sześć tygodni',
-          excerpt: 'Powrót do formy po 50: kto zaczyna sam, a kto z lekarzem, 6 prostych ćwiczeń, pierwszy tydzień dzień po dniu, marsz, równowaga, sen i plan na 6 tygodni.',
-          image: './assets/powrot-do-formy-po-50-kompletny-przewodnik-hero-poczatek-drogi-v1.webp',
-          url: 'powrot-do-formy-po-50-kompletny-przewodnik.html'
         }
       ];
       readingRoomGrid.innerHTML = fallback.map(createReadingCard).join('');
