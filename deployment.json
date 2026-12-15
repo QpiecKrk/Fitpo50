@@ -1,70 +1,22 @@
 {
   "version": 4,
-  "release_id": "ceab180c-87c7-4497-a452-5b200ba715a2",
-  "prepared_at": "2026-12-15T23:07:14+01:00",
-  "prepared_from_head": "06eb1d2cad2276764febb3453b3cb6ff47d2d5d5",
-  "publication_state_sha256": "81123e679715d5e82aa58a874093c59cba7fb6c60ea03524acbdcca99194af1d",
-  "public_fingerprint_sha256": "21dd961a2738cd7b295193c6492923fcb366a4f0cb6102675c1aef59399ef7de",
+  "release_id": "1eb4febb-1162-438b-a23a-6737ef94bda7",
+  "prepared_at": "2026-12-15T23:09:20+01:00",
+  "prepared_from_head": "2fd20c662af2d3a30e38ee179c55aa33287148b4",
+  "publication_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "public_fingerprint_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "release_files": [
-    "_site/assets/data/search-index.json",
-    "_site/assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf",
     "_site/deployment.json",
-    "_site/llms-full.txt",
-    "_site/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
-    "_site/sitemap.xml",
-    "assets/data/search-index.json",
-    "assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf",
-    "data/reports/article-preview/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.json",
-    "data/reports/popraw-seo-deployments.json",
-    "deployment.json",
-    "llms-full.txt",
-    "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
-    "sitemap.xml"
+    "data/reports/article-preview/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.md",
+    "deployment.json"
   ],
   "release_file_hashes": {
-    "_site/assets/data/search-index.json": "d1040db9c619d34b523b80fd868061aa974b01faf0fde9e365fd139fe2f25973",
-    "_site/assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff",
-    "_site/llms-full.txt": "a6a2d47724a57c826b4ebfc28755d253a61dcfa388fa5a5b64bf1b35cfebf9f8",
-    "_site/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html": "f701e9c62b1845bbffe850a76bd6f2ba39b7b6cba4488b02fb894713adba9a56",
-    "_site/sitemap.xml": "19fd837ec91636bfa19bc400e9e6cd99817adb221eb0f0497b7b89b9ab470c37",
-    "assets/data/search-index.json": "d1040db9c619d34b523b80fd868061aa974b01faf0fde9e365fd139fe2f25973",
-    "assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff",
-    "data/reports/article-preview/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.json": "4e678c135b788df637135e31b652cec991f65bd68385d39ea5d9cf1b22256468",
-    "data/reports/popraw-seo-deployments.json": "be5241f87c262443f3cba8dc4e309182b016d6a7a42f0bef339a07c92a416a61",
-    "llms-full.txt": "a6a2d47724a57c826b4ebfc28755d253a61dcfa388fa5a5b64bf1b35cfebf9f8",
-    "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html": "f701e9c62b1845bbffe850a76bd6f2ba39b7b6cba4488b02fb894713adba9a56",
-    "sitemap.xml": "19fd837ec91636bfa19bc400e9e6cd99817adb221eb0f0497b7b89b9ab470c37"
+    "data/reports/article-preview/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.md": "5a2ba0603fedb354c47b695886c494b377425fba939c3deac36a0fb69a05c795"
   },
   "change_scope": [
     "articles"
   ],
-  "verification_targets": [
-    {
-      "path": "assets/data/search-index.json",
-      "mode": "sha256",
-      "sha256": "d1040db9c619d34b523b80fd868061aa974b01faf0fde9e365fd139fe2f25973"
-    },
-    {
-      "path": "assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf",
-      "mode": "sha256",
-      "sha256": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff"
-    },
-    {
-      "path": "llms-full.txt",
-      "mode": "sha256",
-      "sha256": "a6a2d47724a57c826b4ebfc28755d253a61dcfa388fa5a5b64bf1b35cfebf9f8"
-    },
-    {
-      "path": "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
-      "mode": "sha256",
-      "sha256": "f701e9c62b1845bbffe850a76bd6f2ba39b7b6cba4488b02fb894713adba9a56"
-    },
-    {
-      "path": "sitemap.xml",
-      "mode": "sha256",
-      "sha256": "19fd837ec91636bfa19bc400e9e6cd99817adb221eb0f0497b7b89b9ab470c37"
-    }
-  ],
+  "verification_targets": [],
   "news": {
     "fallback": {
       "path": "assets/data/news-fallback.json",
@@ -205,126 +157,5 @@
       }
     ]
   },
-  "articles": [
-    {
-      "file": "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
-      "slug": "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile",
-      "url": "https://fitpo50.pl/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
-      "date_modified": "2026-12-15T07:22:33+01:00",
-      "html_sha256": "f701e9c62b1845bbffe850a76bd6f2ba39b7b6cba4488b02fb894713adba9a56",
-      "pdf_path": "assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf",
-      "pdf_sha256": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff",
-      "images": [
-        {
-          "path": "assets/logo-fitpo50.png",
-          "sha256": "f7d2017595c8e5cc1d9a7a28dc38b388dc2d4c3038fb08e572db8855e623214d"
-        },
-        {
-          "path": "assets/logo.jpg",
-          "sha256": "7236c20e37e07cc287e8ac9b7e15b24f0062b6d632488b90186943d3bc4da9e7"
-        },
-        {
-          "path": "assets/markery-krwi-hero.avif",
-          "sha256": "c933925200fc2827ee4c8f7d1c784e64382822ceb2c4c0c12af54f387799e982"
-        },
-        {
-          "path": "assets/markery-krwi-hero.jpg",
-          "sha256": "719d5fddea1cc6c7f6f9681fe8799827ada0d5448a8dbd7a3c621bd40e8439e7"
-        },
-        {
-          "path": "assets/markery-krwi-hero.webp",
-          "sha256": "7a3b9891d20c94ebd9b0f79f1b67ea1d4980f712bc32857b386a34371243b887"
-        },
-        {
-          "path": "assets/sakady-fiksacje.avif",
-          "sha256": "e2ceada7d58b807200a6184ac9793b2fc4f5957fc4f483e9a1e47535c706509e"
-        },
-        {
-          "path": "assets/sakady-fiksacje.jpg",
-          "sha256": "55a80c06720ed6da14560851a68b60c4acfb83ff339915e20a64151ee992fe17"
-        },
-        {
-          "path": "assets/sakady-fiksacje.webp",
-          "sha256": "37b6e390a02d2b1831b9d70be5729773b0cbe890aff2f10330ce525310222e5b"
-        },
-        {
-          "path": "assets/sakady-hero-2026.avif",
-          "sha256": "38038a1e1f03de56b7c06872c5bd81491736d4331fa7aec2fa62709a05ed6ad4"
-        },
-        {
-          "path": "assets/sakady-hero-2026.jpg",
-          "sha256": "276c14f8111ecf61b81f543373fcd6b2e8ffa46e190c220ec957efa13ffbb540"
-        },
-        {
-          "path": "assets/sakady-hero-2026.webp",
-          "sha256": "36f302d754e4ba733b7029d4850f2216db4a78607b7a7288001b1e568f6ea774"
-        },
-        {
-          "path": "assets/sakady-integracja.avif",
-          "sha256": "1dde069fd014456a23228e3b521265c57104274556742d0badff00f4930421fe"
-        },
-        {
-          "path": "assets/sakady-integracja.jpg",
-          "sha256": "56ffe6f3c7645c702ca21f51ad47f0199deeee0d8cfef3f8ceafafb3f52bd8f0"
-        },
-        {
-          "path": "assets/sakady-integracja.webp",
-          "sha256": "80f5e69f609eb5636939acb28b80bd732c294c1cd67d6535f687aa1ddf7926cb"
-        },
-        {
-          "path": "assets/sakady-objawy-alarmowe.avif",
-          "sha256": "3a1c6822c6a321239ebf0fc07a59a4954622f72c7290bb60ee8c851d5ebdb73a"
-        },
-        {
-          "path": "assets/sakady-objawy-alarmowe.jpg",
-          "sha256": "059ffcd55250b89fa6a7cae233aeaa1df13816d4a091aae3bf68ee21280c4304"
-        },
-        {
-          "path": "assets/sakady-objawy-alarmowe.webp",
-          "sha256": "6e04a24590e94b8dc2891af879527ae6c9f63b9889bef79b85f00a2bc3fcde69"
-        },
-        {
-          "path": "assets/sakady-supresja.avif",
-          "sha256": "024e0ccaa8fc97ec04d2a3b24036e24a57caf4a92bda8cc930004eed50e11ed5"
-        },
-        {
-          "path": "assets/sakady-supresja.jpg",
-          "sha256": "610af316b0ecd5ac7f0b65e2bba8e55b14f224dd84e3b63af556d554aa944638"
-        },
-        {
-          "path": "assets/sakady-supresja.webp",
-          "sha256": "bb14a406b84884295f6d10ef0829e02165ef4e0003ed1fe2a8f9aca08e61c43a"
-        },
-        {
-          "path": "assets/upf-mozg-chips-hero.avif",
-          "sha256": "0ce3782b77c3ee57a9dc3b9fdfbc9141d7d6611dfd6c8fd37cf804f0e2ab85cb"
-        },
-        {
-          "path": "assets/upf-mozg-chips-hero.jpg",
-          "sha256": "c4316203650577e24df2e0e756814a4b35b65005638b270521315fd8c0e37fd3"
-        },
-        {
-          "path": "assets/upf-mozg-chips-hero.webp",
-          "sha256": "26f596ad7f545e200198da851ca220743aee3f33f60e899b418b33c8b5b0e654"
-        },
-        {
-          "path": "assets/waga-smart-hero.avif",
-          "sha256": "61130f37c5e39713fb3809588dfc989e64a8b245b0d9d089fff9af9a2d3401e5"
-        },
-        {
-          "path": "assets/waga-smart-hero.jpg",
-          "sha256": "4b7210e61db0554b2a86d826f2f191b727f121c7edd5b77a7af0f2c0ce665cd5"
-        },
-        {
-          "path": "assets/waga-smart-hero.webp",
-          "sha256": "857673840d026eccc5420aecb774a808f0648e0773b5a6e204f51a84188530d1"
-        }
-      ],
-      "listing_paths": [
-        "porady.html",
-        "ciekawe.html",
-        "assets/data/search-index.json"
-      ]
-    }
-  ]
+  "articles": []
 }

@@ -4,7 +4,7 @@
 - Technical: **TECHNICAL_PASS**
 - Visual: **VISUAL_REVIEW_VERIFIED**
 - Slug: sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile
-- Reviewed by: Codex
-- Review method: Ręczna kontrola lokalnych obrazów, pełnych zrzutów desktop/mobile i każdej strony PDF.
+- Reviewed by: Codex (GPT-6)
+- Review method: oględziny desktop.png, mobile.png i stron PDF ze stagingu
 - Obrazy: 5
-- PDF: 4 stron
+- PDF: 5 stron
