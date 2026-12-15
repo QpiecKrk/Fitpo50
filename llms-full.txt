@@ -2,7 +2,7 @@
 
 source: https://fitpo50.pl/
 language: pl-PL
-generated_at: 2026-12-12T08:30:00.000Z
+generated_at: 2026-12-15T06:22:33.000Z
 articles_count: 123
 
 ## Otyłość sarkopeniczna: mięśnie, tłuszcz i diagnoza
@@ -3632,9 +3632,9 @@ Nie. NOVA obejmuje szeroką grupę produktów. Liczy się konkretny skład, rola
 
 ---
 
-## Sakady i supresja sakadyczna: jak widzi mózg
+## Sakady: co to jest? Szybkie ruchy oczu i supresja
 URL: https://fitpo50.pl/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html
-Opis: Sakady szybko przenoszą wzrok, a supresja sakadyczna ogranicza część informacji podczas ruchu oczu. Poznaj mechanizm oraz objawy wymagające pilnej kontroli.
+Opis: Sakady (sakkady) to bardzo szybkie ruchy oczu przenoszące spojrzenie. Wyjaśniamy, czym jest supresja sakadyczna i które objawy wymagają pilnej kontroli.
 
 ## Szybka odpowiedź
 
@@ -8455,6 +8455,7 @@ Zacznij od artykułu odpowiadającego Twojemu głównemu pytaniu. Tekst o trenin
  Wydolność VO2max po 50 kondycja czytaj →
  Tłuszcz trzewny ryzyko czytaj →
  Badania po 50 kontrola czytaj →
+ Ciśnienie po 60: czy tabela wiekowa to mit? mit / wiek czytaj →
 
 ### W praktyce
 

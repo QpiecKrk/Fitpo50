@@ -1,88 +1,68 @@
 {
   "version": 4,
-  "release_id": "5f7a866b-dd78-4cd5-a22f-ef14d3b6a48b",
-  "prepared_at": "2026-12-12T08:42:50+01:00",
-  "prepared_from_head": "dcc2f3a5ac31235c4f2c3223843b41e947627a7b",
-  "publication_state_sha256": "25493e61c2ba1e07e1146c23c5fd2ec8f4e339339a9af63298dfbbb2dfcb66d2",
-  "public_fingerprint_sha256": "3c90f5790e424ccce76931d553007f05c207576f8c58a938edb7be37cd426939",
+  "release_id": "ceab180c-87c7-4497-a452-5b200ba715a2",
+  "prepared_at": "2026-12-15T23:07:14+01:00",
+  "prepared_from_head": "06eb1d2cad2276764febb3453b3cb6ff47d2d5d5",
+  "publication_state_sha256": "81123e679715d5e82aa58a874093c59cba7fb6c60ea03524acbdcca99194af1d",
+  "public_fingerprint_sha256": "21dd961a2738cd7b295193c6492923fcb366a4f0cb6102675c1aef59399ef7de",
   "release_files": [
-    "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.avif",
-    "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.jpg",
-    "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.webp",
-    "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.avif",
-    "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.jpg",
-    "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.webp",
-    "_site/assets/pdf/cisnienie-po-60-tabela-wiekowa-mit.pdf",
-    "_site/cisnienie-po-60-tabela-wiekowa-mit.html",
+    "_site/assets/data/search-index.json",
+    "_site/assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf",
     "_site/deployment.json",
-    "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.avif",
-    "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.jpg",
-    "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.webp",
-    "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.avif",
-    "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.jpg",
-    "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.webp",
-    "assets/pdf/cisnienie-po-60-tabela-wiekowa-mit.pdf",
-    "cisnienie-po-60-tabela-wiekowa-mit.html",
-    "deployment.json"
+    "_site/llms-full.txt",
+    "_site/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
+    "_site/sitemap.xml",
+    "assets/data/search-index.json",
+    "assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf",
+    "data/reports/article-preview/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.json",
+    "data/reports/popraw-seo-deployments.json",
+    "deployment.json",
+    "llms-full.txt",
+    "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
+    "sitemap.xml"
   ],
   "release_file_hashes": {
-    "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.avif": null,
-    "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.jpg": null,
-    "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.webp": null,
-    "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.avif": "d7a5237513b646f6fd055ab5cfef1120709c9bf104608aa29d6988edf64b5df7",
-    "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.jpg": "3f292a5598737ca61a33450f9c4a0fbe5040a2196b67af3edad60a5860a8bc66",
-    "_site/assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.webp": "2a5cc0a16534dcb04e817ab561d071f0faba5a2de6611fc76936f38b6c3cbbc0",
-    "_site/assets/pdf/cisnienie-po-60-tabela-wiekowa-mit.pdf": "26e62d836bdf2dd895fed6b442fa9d81f492a5c3895091f4f0c6f952cb7897e4",
-    "_site/cisnienie-po-60-tabela-wiekowa-mit.html": "b73c5da528f2ce0bd154967875805abecbfadea708bff5f0c8f690158e10e0dd",
-    "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.avif": null,
-    "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.jpg": null,
-    "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.webp": null,
-    "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.avif": "d7a5237513b646f6fd055ab5cfef1120709c9bf104608aa29d6988edf64b5df7",
-    "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.jpg": "3f292a5598737ca61a33450f9c4a0fbe5040a2196b67af3edad60a5860a8bc66",
-    "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.webp": "2a5cc0a16534dcb04e817ab561d071f0faba5a2de6611fc76936f38b6c3cbbc0",
-    "assets/pdf/cisnienie-po-60-tabela-wiekowa-mit.pdf": "26e62d836bdf2dd895fed6b442fa9d81f492a5c3895091f4f0c6f952cb7897e4",
-    "cisnienie-po-60-tabela-wiekowa-mit.html": "4e02ba6cefd5021d43bba5ba4acadb20a8d309f012432c4624493792ea386535"
+    "_site/assets/data/search-index.json": "d1040db9c619d34b523b80fd868061aa974b01faf0fde9e365fd139fe2f25973",
+    "_site/assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff",
+    "_site/llms-full.txt": "a6a2d47724a57c826b4ebfc28755d253a61dcfa388fa5a5b64bf1b35cfebf9f8",
+    "_site/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html": "f701e9c62b1845bbffe850a76bd6f2ba39b7b6cba4488b02fb894713adba9a56",
+    "_site/sitemap.xml": "19fd837ec91636bfa19bc400e9e6cd99817adb221eb0f0497b7b89b9ab470c37",
+    "assets/data/search-index.json": "d1040db9c619d34b523b80fd868061aa974b01faf0fde9e365fd139fe2f25973",
+    "assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff",
+    "data/reports/article-preview/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.json": "4e678c135b788df637135e31b652cec991f65bd68385d39ea5d9cf1b22256468",
+    "data/reports/popraw-seo-deployments.json": "be5241f87c262443f3cba8dc4e309182b016d6a7a42f0bef339a07c92a416a61",
+    "llms-full.txt": "a6a2d47724a57c826b4ebfc28755d253a61dcfa388fa5a5b64bf1b35cfebf9f8",
+    "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html": "f701e9c62b1845bbffe850a76bd6f2ba39b7b6cba4488b02fb894713adba9a56",
+    "sitemap.xml": "19fd837ec91636bfa19bc400e9e6cd99817adb221eb0f0497b7b89b9ab470c37"
   },
   "change_scope": [
     "articles"
   ],
   "verification_targets": [
     {
-      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.avif",
-      "mode": "absent"
-    },
-    {
-      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.jpg",
-      "mode": "absent"
-    },
-    {
-      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v1.webp",
-      "mode": "absent"
-    },
-    {
-      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.avif",
+      "path": "assets/data/search-index.json",
       "mode": "sha256",
-      "sha256": "d7a5237513b646f6fd055ab5cfef1120709c9bf104608aa29d6988edf64b5df7"
+      "sha256": "d1040db9c619d34b523b80fd868061aa974b01faf0fde9e365fd139fe2f25973"
     },
     {
-      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.jpg",
+      "path": "assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf",
       "mode": "sha256",
-      "sha256": "3f292a5598737ca61a33450f9c4a0fbe5040a2196b67af3edad60a5860a8bc66"
+      "sha256": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff"
     },
     {
-      "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.webp",
+      "path": "llms-full.txt",
       "mode": "sha256",
-      "sha256": "2a5cc0a16534dcb04e817ab561d071f0faba5a2de6611fc76936f38b6c3cbbc0"
+      "sha256": "a6a2d47724a57c826b4ebfc28755d253a61dcfa388fa5a5b64bf1b35cfebf9f8"
     },
     {
-      "path": "assets/pdf/cisnienie-po-60-tabela-wiekowa-mit.pdf",
+      "path": "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
       "mode": "sha256",
-      "sha256": "26e62d836bdf2dd895fed6b442fa9d81f492a5c3895091f4f0c6f952cb7897e4"
+      "sha256": "f701e9c62b1845bbffe850a76bd6f2ba39b7b6cba4488b02fb894713adba9a56"
     },
     {
-      "path": "cisnienie-po-60-tabela-wiekowa-mit.html",
+      "path": "sitemap.xml",
       "mode": "sha256",
-      "sha256": "b73c5da528f2ce0bd154967875805abecbfadea708bff5f0c8f690158e10e0dd"
+      "sha256": "19fd837ec91636bfa19bc400e9e6cd99817adb221eb0f0497b7b89b9ab470c37"
     }
   ],
   "news": {
@@ -227,146 +207,14 @@
   },
   "articles": [
     {
-      "file": "cisnienie-po-60-tabela-wiekowa-mit.html",
-      "slug": "cisnienie-po-60-tabela-wiekowa-mit",
-      "url": "https://fitpo50.pl/cisnienie-po-60-tabela-wiekowa-mit.html",
-      "date_modified": "2026-12-12T09:30:00+01:00",
-      "html_sha256": "b73c5da528f2ce0bd154967875805abecbfadea708bff5f0c8f690158e10e0dd",
-      "pdf_path": "assets/pdf/cisnienie-po-60-tabela-wiekowa-mit.pdf",
-      "pdf_sha256": "26e62d836bdf2dd895fed6b442fa9d81f492a5c3895091f4f0c6f952cb7897e4",
+      "file": "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
+      "slug": "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile",
+      "url": "https://fitpo50.pl/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
+      "date_modified": "2026-12-15T07:22:33+01:00",
+      "html_sha256": "f701e9c62b1845bbffe850a76bd6f2ba39b7b6cba4488b02fb894713adba9a56",
+      "pdf_path": "assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf",
+      "pdf_sha256": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff",
       "images": [
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.avif",
-          "sha256": "d7a5237513b646f6fd055ab5cfef1120709c9bf104608aa29d6988edf64b5df7"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.jpg",
-          "sha256": "3f292a5598737ca61a33450f9c4a0fbe5040a2196b67af3edad60a5860a8bc66"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-apteka-pomiar-przy-okienku-v2.webp",
-          "sha256": "2a5cc0a16534dcb04e817ab561d071f0faba5a2de6611fc76936f38b6c3cbbc0"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-basen-sprawdzanie-pulsu-v1.avif",
-          "sha256": "7cc6d25a3f122e2829413fa7424f387b10dcb3599dc19061ca1819218a2b9be3"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-basen-sprawdzanie-pulsu-v1.jpg",
-          "sha256": "7651f389ec9542ae79e5948c11802fa4036bc86d78c23b44566860ed2a5878a7"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-basen-sprawdzanie-pulsu-v1.webp",
-          "sha256": "53c0c47a9f0dad58434f48e543009d82fb505de8cb57d73ad7c09c019538abac"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-biuro-pomiar-calodobowy-v1.avif",
-          "sha256": "00a6d005906beb8205e548cd84d5f1a209ad3868c68cddf951e7f2832da63ae0"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-biuro-pomiar-calodobowy-v1.jpg",
-          "sha256": "e9f4946e82ac036abce59cf5e4f561b6652935f6fad9869e3508f376679982a6"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-biuro-pomiar-calodobowy-v1.webp",
-          "sha256": "a13fdcb34920aac85c25fa33656d0d0ca648d810d786da5f68b56deed8a1fc86"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-dwie-kobiety-zimowy-spacer-w-parku-v1.avif",
-          "sha256": "44831cae8c0145d669873b2d2cc4c9680890b175b953f879f5c5fc49a5e123b3"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-dwie-kobiety-zimowy-spacer-w-parku-v1.jpg",
-          "sha256": "c96b34a76aa25fba910a9707034687ad911d4c98a2d193f60ff48d95e731eacd"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-dwie-kobiety-zimowy-spacer-w-parku-v1.webp",
-          "sha256": "6e4debd075157e73180ebc1a63886d20bdcdd915e88655ab3434635fe8f14a32"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-gabinet-rozmowa-o-celu-leczenia-v1.avif",
-          "sha256": "81cd1ada002fb5d0d8dad2922950eac15cc61f2368ac641b518866636669c466"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-gabinet-rozmowa-o-celu-leczenia-v1.jpg",
-          "sha256": "dd6cfa77b69e5b788eaeed67dd07987526b92552ed45709053ec7a63f4c2c10e"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-gabinet-rozmowa-o-celu-leczenia-v1.webp",
-          "sha256": "7160456c5aa13cc487b6f16f0e5de907e465cdb7efb39d8010f5eae55fe4a70d"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.avif",
-          "sha256": "a11a9850791c6470dc9963838d063fe0a8f0af5a300793fd7f74ac652f00ac00"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.jpg",
-          "sha256": "9df176698cf65db215153ab31a5a9b8283a2a11a429d6cc4563e99c01427dd56"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.webp",
-          "sha256": "9db535ed43156a372ec94fb348f468bf1553adfdf6fd1059865b3ee2ec734fde"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-kawiarnia-tabela-z-internetu-v1.avif",
-          "sha256": "1e5ea34f3bf56ec1068164c980d11b5ba33908e70c2d67bab3bae6c7677e6282"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-kawiarnia-tabela-z-internetu-v1.jpg",
-          "sha256": "e157b4a7271d91a29f9c0cf181053c4367f3aec384f2ce5534fdc75ffa6c1704"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-kawiarnia-tabela-z-internetu-v1.webp",
-          "sha256": "91ed47ffc353e6a09bab9863e77afbea986a100831e3c82c39ce18b84bc75b87"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-kuchnia-para-dzienniczek-pomiarow-v1.avif",
-          "sha256": "de5c0850c387ff7effdedfb9745705ee53001d96dcec44010dac6a4251fd76a5"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-kuchnia-para-dzienniczek-pomiarow-v1.jpg",
-          "sha256": "a25e5fd6fe16ed354e74d4ba547185b37f147e1012f3dc913ef6497f83bc3923"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-kuchnia-para-dzienniczek-pomiarow-v1.webp",
-          "sha256": "211e72e33a07f8acde34228e4667ee0c62af3e0f2cccb68b82ebd7d144f9c585"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-przedpokoj-telefon-po-pomoc-v1.avif",
-          "sha256": "30d08553d1771eb37387ff0dcc7e64499fd80678b352665e25c1c95715d6953d"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-przedpokoj-telefon-po-pomoc-v1.jpg",
-          "sha256": "e9971be10d8612b8eccd7bf8b83c88244b31d9af6d08837e06d480ad88806ee1"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-przedpokoj-telefon-po-pomoc-v1.webp",
-          "sha256": "779bc0b4620efd1b235e9936c1b485369fd028b3bcb1af97e5d641be0a1a959e"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-szlak-zimowy-spacer-z-kijkami-v1.avif",
-          "sha256": "a7f2ed84802645827fe37e7417508db2a63234139a15ae3285affea08c9087b0"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-szlak-zimowy-spacer-z-kijkami-v1.jpg",
-          "sha256": "c741a7676c2a2ba32ffec0814a4034c0840692e190f8d5680a69a1adfac836c6"
-        },
-        {
-          "path": "assets/cisnienie-po-60-tabela-wiekowa-mit-szlak-zimowy-spacer-z-kijkami-v1.webp",
-          "sha256": "2dcbea7af695df35cd0976a9266ee1a82e2712d7d665ef013f1120fef83b408e"
-        },
-        {
-          "path": "assets/ile-blonnika-dziennie-po-50-hero-wspolny-stol-v1.avif",
-          "sha256": "63dc1ed67df52ff5dcc0140046c917bb1a2501506929e64ea0dcd9e0e52c388e"
-        },
-        {
-          "path": "assets/ile-blonnika-dziennie-po-50-hero-wspolny-stol-v1.jpg",
-          "sha256": "c80fbb16ffe9953d624d6aa75f24cbf11fbb88e7cf297961d9bb2c66bb246ecf"
-        },
-        {
-          "path": "assets/ile-blonnika-dziennie-po-50-hero-wspolny-stol-v1.webp",
-          "sha256": "2d28b322db5d94a106c7efbc3c2d4038907bc8ddab5f9c8cc6966bd4107d040d"
-        },
         {
           "path": "assets/logo-fitpo50.png",
           "sha256": "f7d2017595c8e5cc1d9a7a28dc38b388dc2d4c3038fb08e572db8855e623214d"
@@ -376,34 +224,105 @@
           "sha256": "7236c20e37e07cc287e8ac9b7e15b24f0062b6d632488b90186943d3bc4da9e7"
         },
         {
-          "path": "assets/nadcisnienie-elastycznosc-naczyn-hero-v2.avif",
-          "sha256": "5f33c50795b7dae1908747498dd4218606e481e88d8d4b1115c82a296b455d3c"
+          "path": "assets/markery-krwi-hero.avif",
+          "sha256": "c933925200fc2827ee4c8f7d1c784e64382822ceb2c4c0c12af54f387799e982"
         },
         {
-          "path": "assets/nadcisnienie-elastycznosc-naczyn-hero-v2.jpg",
-          "sha256": "a56b5dafd7342869a5cefc7104a4e9332c2cfe6accc30e03779ceb90143cde83"
+          "path": "assets/markery-krwi-hero.jpg",
+          "sha256": "719d5fddea1cc6c7f6f9681fe8799827ada0d5448a8dbd7a3c621bd40e8439e7"
         },
         {
-          "path": "assets/nadcisnienie-elastycznosc-naczyn-hero-v2.webp",
-          "sha256": "1696ca5b8565e1915b2cb5b05a5af19c10030228371ace99706033c44c25f5fc"
+          "path": "assets/markery-krwi-hero.webp",
+          "sha256": "7a3b9891d20c94ebd9b0f79f1b67ea1d4980f712bc32857b386a34371243b887"
         },
         {
-          "path": "assets/trening-silowy-cisnienie-po-50-hero.avif",
-          "sha256": "233fc548e89a2dd959cfc77264a99f4f16b1502317d7d750d553e9bf8ac3bc9d"
+          "path": "assets/sakady-fiksacje.avif",
+          "sha256": "e2ceada7d58b807200a6184ac9793b2fc4f5957fc4f483e9a1e47535c706509e"
         },
         {
-          "path": "assets/trening-silowy-cisnienie-po-50-hero.jpg",
-          "sha256": "68b755675c6489edc3dd3b1cc84a5f775aab82674d76427c267991e28ca83ebf"
+          "path": "assets/sakady-fiksacje.jpg",
+          "sha256": "55a80c06720ed6da14560851a68b60c4acfb83ff339915e20a64151ee992fe17"
         },
         {
-          "path": "assets/trening-silowy-cisnienie-po-50-hero.webp",
-          "sha256": "40cd3853760aa9260089d6db01487e1910f238b35c79c4e93423d83cb5d4dd47"
+          "path": "assets/sakady-fiksacje.webp",
+          "sha256": "37b6e390a02d2b1831b9d70be5729773b0cbe890aff2f10330ce525310222e5b"
+        },
+        {
+          "path": "assets/sakady-hero-2026.avif",
+          "sha256": "38038a1e1f03de56b7c06872c5bd81491736d4331fa7aec2fa62709a05ed6ad4"
+        },
+        {
+          "path": "assets/sakady-hero-2026.jpg",
+          "sha256": "276c14f8111ecf61b81f543373fcd6b2e8ffa46e190c220ec957efa13ffbb540"
+        },
+        {
+          "path": "assets/sakady-hero-2026.webp",
+          "sha256": "36f302d754e4ba733b7029d4850f2216db4a78607b7a7288001b1e568f6ea774"
+        },
+        {
+          "path": "assets/sakady-integracja.avif",
+          "sha256": "1dde069fd014456a23228e3b521265c57104274556742d0badff00f4930421fe"
+        },
+        {
+          "path": "assets/sakady-integracja.jpg",
+          "sha256": "56ffe6f3c7645c702ca21f51ad47f0199deeee0d8cfef3f8ceafafb3f52bd8f0"
+        },
+        {
+          "path": "assets/sakady-integracja.webp",
+          "sha256": "80f5e69f609eb5636939acb28b80bd732c294c1cd67d6535f687aa1ddf7926cb"
+        },
+        {
+          "path": "assets/sakady-objawy-alarmowe.avif",
+          "sha256": "3a1c6822c6a321239ebf0fc07a59a4954622f72c7290bb60ee8c851d5ebdb73a"
+        },
+        {
+          "path": "assets/sakady-objawy-alarmowe.jpg",
+          "sha256": "059ffcd55250b89fa6a7cae233aeaa1df13816d4a091aae3bf68ee21280c4304"
+        },
+        {
+          "path": "assets/sakady-objawy-alarmowe.webp",
+          "sha256": "6e04a24590e94b8dc2891af879527ae6c9f63b9889bef79b85f00a2bc3fcde69"
+        },
+        {
+          "path": "assets/sakady-supresja.avif",
+          "sha256": "024e0ccaa8fc97ec04d2a3b24036e24a57caf4a92bda8cc930004eed50e11ed5"
+        },
+        {
+          "path": "assets/sakady-supresja.jpg",
+          "sha256": "610af316b0ecd5ac7f0b65e2bba8e55b14f224dd84e3b63af556d554aa944638"
+        },
+        {
+          "path": "assets/sakady-supresja.webp",
+          "sha256": "bb14a406b84884295f6d10ef0829e02165ef4e0003ed1fe2a8f9aca08e61c43a"
+        },
+        {
+          "path": "assets/upf-mozg-chips-hero.avif",
+          "sha256": "0ce3782b77c3ee57a9dc3b9fdfbc9141d7d6611dfd6c8fd37cf804f0e2ab85cb"
+        },
+        {
+          "path": "assets/upf-mozg-chips-hero.jpg",
+          "sha256": "c4316203650577e24df2e0e756814a4b35b65005638b270521315fd8c0e37fd3"
+        },
+        {
+          "path": "assets/upf-mozg-chips-hero.webp",
+          "sha256": "26f596ad7f545e200198da851ca220743aee3f33f60e899b418b33c8b5b0e654"
+        },
+        {
+          "path": "assets/waga-smart-hero.avif",
+          "sha256": "61130f37c5e39713fb3809588dfc989e64a8b245b0d9d089fff9af9a2d3401e5"
+        },
+        {
+          "path": "assets/waga-smart-hero.jpg",
+          "sha256": "4b7210e61db0554b2a86d826f2f191b727f121c7edd5b77a7af0f2c0ce665cd5"
+        },
+        {
+          "path": "assets/waga-smart-hero.webp",
+          "sha256": "857673840d026eccc5420aecb774a808f0648e0773b5a6e204f51a84188530d1"
         }
       ],
       "listing_paths": [
-        "index.html",
         "porady.html",
-        "mity.html",
+        "ciekawe.html",
         "assets/data/search-index.json"
       ]
     }

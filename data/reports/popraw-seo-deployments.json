@@ -1,27 +1,33 @@
 {
   "version": 2,
-  "generated_at": "2026-12-09T20:52:52+01:00",
+  "generated_at": "2026-12-15T07:22:33+01:00",
   "status": "COMMITTED_LOCALLY_AWAITING_LIVE_DEPLOYMENT",
   "source_report_generated_at": "",
   "approved_ids": [
-    "NAPRAWA 1"
+    "BOOST 1"
   ],
   "targets": [
     {
-      "id": "NAPRAWA 1",
-      "file": "ferrytyna-norma-po-50.html",
-      "url": "https://fitpo50.pl/ferrytyna-norma-po-50.html",
+      "id": "BOOST 1",
+      "file": "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
+      "url": "https://fitpo50.pl/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
       "target_changed": true,
-      "date_modified": "2026-12-09T20:52:52+01:00",
+      "date_modified": "2026-12-15T07:22:33+01:00",
       "content_needles": [
-        "a czarne stolce, chudnięcie i trudność w połykaniu, a także ból brzucha przy niskiej ferrytynie lub anemii, wymagają szybkiej wizyty",
-        "<p>Do lekarza trzeba się zgłosić szybko, gdy pojawiają się czarne lub krwawe stolce, chudnięcie bez wyraźnej przyczyny albo trudność w połykaniu. Szybkiej wizyty wymaga też ból brzucha, gdy towarzyszy mu anemia albo niska ferrytyna. To sygnały alarmowe ze strony przewodu pokarmowego, których nie tłumaczy się samemu suplementem.</p>"
+        "<title>Sakady: co to jest? Szybkie ruchy oczu i supresja | FitPo50</title>",
+        "property=\"og:title\" content=\"Sakady: co to jest? Szybkie ruchy oczu i supresja\"",
+        "name=\"twitter:title\" content=\"Sakady: co to jest? Szybkie ruchy oczu i supresja\"",
+        "name=\"description\" content=\"Sakady (sakkady) to bardzo szybkie ruchy oczu przenoszące spojrzenie. Wyjaśniamy, czym jest supresja sakadyczna i które objawy wymagają pilnej kontroli.\"",
+        "property=\"og:description\" content=\"Sakady (sakkady) to bardzo szybkie ruchy oczu przenoszące spojrzenie. Wyjaśniamy, czym jest supresja sakadyczna i które objawy wymagają pilnej kontroli.\"",
+        "name=\"twitter:description\" content=\"Sakady (sakkady) to bardzo szybkie ruchy oczu przenoszące spojrzenie. Wyjaśniamy, czym jest supresja sakadyczna i które objawy wymagają pilnej kontroli.\"",
+        "\"description\": \"Sakady (sakkady) to bardzo szybkie ruchy oczu przenoszące spojrzenie. Wyjaśniamy, czym jest supresja sakadyczna i które objawy wymagają pilnej kontroli.\"",
+        "<link rel=\"preload\" as=\"image\" href=\"./assets/sakady-hero-2026.webp\" fetchpriority=\"high\"/>"
       ],
-      "expected_html_sha256": "265b6f646f87634aced3efc687a0e3426affcf38550842bf23a5c71c1ce27f35",
-      "pdf_url": "https://fitpo50.pl/assets/pdf/ferrytyna-norma-po-50.pdf",
+      "expected_html_sha256": "87817f8c91ae9a8d3e76ae9492088d9a2714e5bfcc841e1042d843bea4381c51",
+      "pdf_url": "https://fitpo50.pl/assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf",
       "source_pages_for_recrawl": [],
       "source_pages": [],
-      "expected_pdf_sha256": "f48fb11eb8383a44a494ceea287b9a5d3e87f4d2fd5c2fa1733d6788bc429ab0"
+      "expected_pdf_sha256": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff"
     }
   ],
   "deployments": [
@@ -405,6 +411,39 @@
           "source_pages_for_recrawl": [],
           "source_pages": [],
           "expected_pdf_sha256": "f48fb11eb8383a44a494ceea287b9a5d3e87f4d2fd5c2fa1733d6788bc429ab0"
+        }
+      ]
+    },
+    {
+      "version": 1,
+      "generated_at": "2026-12-15T07:22:33+01:00",
+      "status": "COMMITTED_LOCALLY_AWAITING_LIVE_DEPLOYMENT",
+      "source_report_generated_at": "",
+      "approved_ids": [
+        "BOOST 1"
+      ],
+      "targets": [
+        {
+          "id": "BOOST 1",
+          "file": "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
+          "url": "https://fitpo50.pl/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
+          "target_changed": true,
+          "date_modified": "2026-12-15T07:22:33+01:00",
+          "content_needles": [
+            "<title>Sakady: co to jest? Szybkie ruchy oczu i supresja | FitPo50</title>",
+            "property=\"og:title\" content=\"Sakady: co to jest? Szybkie ruchy oczu i supresja\"",
+            "name=\"twitter:title\" content=\"Sakady: co to jest? Szybkie ruchy oczu i supresja\"",
+            "name=\"description\" content=\"Sakady (sakkady) to bardzo szybkie ruchy oczu przenoszące spojrzenie. Wyjaśniamy, czym jest supresja sakadyczna i które objawy wymagają pilnej kontroli.\"",
+            "property=\"og:description\" content=\"Sakady (sakkady) to bardzo szybkie ruchy oczu przenoszące spojrzenie. Wyjaśniamy, czym jest supresja sakadyczna i które objawy wymagają pilnej kontroli.\"",
+            "name=\"twitter:description\" content=\"Sakady (sakkady) to bardzo szybkie ruchy oczu przenoszące spojrzenie. Wyjaśniamy, czym jest supresja sakadyczna i które objawy wymagają pilnej kontroli.\"",
+            "\"description\": \"Sakady (sakkady) to bardzo szybkie ruchy oczu przenoszące spojrzenie. Wyjaśniamy, czym jest supresja sakadyczna i które objawy wymagają pilnej kontroli.\"",
+            "<link rel=\"preload\" as=\"image\" href=\"./assets/sakady-hero-2026.webp\" fetchpriority=\"high\"/>"
+          ],
+          "expected_html_sha256": "87817f8c91ae9a8d3e76ae9492088d9a2714e5bfcc841e1042d843bea4381c51",
+          "pdf_url": "https://fitpo50.pl/assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf",
+          "source_pages_for_recrawl": [],
+          "source_pages": [],
+          "expected_pdf_sha256": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff"
         }
       ]
     }

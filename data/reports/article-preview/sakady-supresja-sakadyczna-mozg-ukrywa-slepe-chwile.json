@@ -1,16 +1,16 @@
 {
   "version": 3,
   "status": "PREVIEW_READY",
-  "generated_at": "2026-10-03T14:03:26.542Z",
-  "reviewed_at": "2026-10-03T14:31:11.565Z",
+  "generated_at": "2026-12-15T07:22:39+01:00",
+  "reviewed_at": "2026-12-15T10:49:29+01:00",
   "slug": "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile",
-  "html_sha256": "befdf4a66a097ae2bdbf21ce119515c2509e3d62af3828ee39b39a761cf3c4a6",
-  "site_html_sha256": "befdf4a66a097ae2bdbf21ce119515c2509e3d62af3828ee39b39a761cf3c4a6",
-  "pdf_sha256": "640acb192f146f0551054626150dc77372b2f06e999528325506dadd92bb678f",
-  "site_pdf_sha256": "640acb192f146f0551054626150dc77372b2f06e999528325506dadd92bb678f",
+  "html_sha256": "f701e9c62b1845bbffe850a76bd6f2ba39b7b6cba4488b02fb894713adba9a56",
+  "site_html_sha256": "f701e9c62b1845bbffe850a76bd6f2ba39b7b6cba4488b02fb894713adba9a56",
+  "pdf_sha256": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff",
+  "site_pdf_sha256": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff",
   "technical_review": {
     "status": "TECHNICAL_PASS",
-    "completed_at": "2026-10-03T14:03:26.542Z",
+    "completed_at": "2026-12-15T07:22:39+01:00",
     "errors": []
   },
   "html": {
@@ -19,23 +19,23 @@
   "artifacts": {
     "html_source": {
       "file": "sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
-      "sha256": "befdf4a66a097ae2bdbf21ce119515c2509e3d62af3828ee39b39a761cf3c4a6",
-      "bytes": 27877
+      "sha256": "f701e9c62b1845bbffe850a76bd6f2ba39b7b6cba4488b02fb894713adba9a56",
+      "bytes": 27690
     },
     "html_site": {
       "file": "_site/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.html",
-      "sha256": "befdf4a66a097ae2bdbf21ce119515c2509e3d62af3828ee39b39a761cf3c4a6",
-      "bytes": 27877
+      "sha256": "f701e9c62b1845bbffe850a76bd6f2ba39b7b6cba4488b02fb894713adba9a56",
+      "bytes": 27690
     },
     "pdf_source": {
       "file": "assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf",
-      "sha256": "640acb192f146f0551054626150dc77372b2f06e999528325506dadd92bb678f",
-      "bytes": 378626
+      "sha256": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff",
+      "bytes": 346962
     },
     "pdf_site": {
       "file": "_site/assets/pdf/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile.pdf",
-      "sha256": "640acb192f146f0551054626150dc77372b2f06e999528325506dadd92bb678f",
-      "bytes": 378626
+      "sha256": "889df175f1d65248d9be785f1abdb4ad01b48d084633d9ff12d9acd2f03d94ff",
+      "bytes": 346962
     }
   },
   "views": {
@@ -46,7 +46,7 @@
         "height": 1000
       },
       "screenshot_file": ".tmp/article-preview/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile/desktop.png",
-      "screenshot_sha256": "eab8c988d448cff14fb916a9689d1cb046da69a47e5ca668d0960154ba717772",
+      "screenshot_sha256": "6b15699ed5ec43811a46a4aa687672a228ac25d313d723fbee809f3702a2e5c2",
       "errors": []
     },
     "mobile": {
@@ -56,7 +56,7 @@
         "height": 844
       },
       "screenshot_file": ".tmp/article-preview/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile/mobile.png",
-      "screenshot_sha256": "c8d234d593d4647a90ad85d0531c27b27d0ee989d328dd956ae54e92266f410c",
+      "screenshot_sha256": "6513f31e33391938447702bdff6e95b84d650965814472aeeaaba9b43d5ba53c",
       "errors": []
     }
   },
@@ -217,22 +217,25 @@
       "inventory_sha256": "e27002a7076bc7fa38f89c8c702101ba39055d369b01ac893d804a3e40116c09"
     }
   ],
+  "seo_inheritance": {
+    "status": "review_required"
+  },
   "pdf": {
-    "pages": 4,
+    "pages": 5,
     "text_coverage": 1,
-    "rendered_pages": 4,
+    "rendered_pages": 5,
     "page_reviews": [
       {
         "page": 1,
         "file": ".tmp/article-preview/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile/pdf-pages/page-1.png",
-        "sha256": "a3766966c4fa78a33323366c3ca029955de0986a6550c28005e40b4c64923633",
-        "bytes": 551712,
+        "sha256": "af2be56be7d19a518ee41cb0703e7b036751df92feb891f4cb5670ecbaf7d7d0",
+        "bytes": 555262,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
           "x": 62,
           "y": 59,
-          "width": 1037,
+          "width": 1051,
           "height": 1591
         },
         "technical_status": "PASS",
@@ -241,14 +244,14 @@
       {
         "page": 2,
         "file": ".tmp/article-preview/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile/pdf-pages/page-2.png",
-        "sha256": "bc5f3b032d599f5b1bb63723c77adc0bdaf940a1aaa23c92b28680a295906fe6",
-        "bytes": 648791,
+        "sha256": "6d932b4b9ec983f7589e66a7ab8d61ee3b9ef2d2d0120e18f203a4e475aad246",
+        "bytes": 652670,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
           "x": 62,
           "y": 56,
-          "width": 1057,
+          "width": 1061,
           "height": 1594
         },
         "technical_status": "PASS",
@@ -257,15 +260,15 @@
       {
         "page": 3,
         "file": ".tmp/article-preview/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile/pdf-pages/page-3.png",
-        "sha256": "f1e3c53f631b6671b594a75b9ddc4103be64e9a97b8b3c31fb40e8c4f1dda663",
-        "bytes": 801606,
+        "sha256": "090f6725138b661edafba9eb51a25f3b5a1bbf7070618924788fb19219d5cee9",
+        "bytes": 785970,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
           "x": 62,
-          "y": 58,
-          "width": 1056,
-          "height": 1592
+          "y": 57,
+          "width": 1063,
+          "height": 1593
         },
         "technical_status": "PASS",
         "errors": []
@@ -273,15 +276,31 @@
       {
         "page": 4,
         "file": ".tmp/article-preview/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile/pdf-pages/page-4.png",
-        "sha256": "7b00e4df32ec92ff7533c5440908a47c0f036862a6942109e130de17a63737b1",
-        "bytes": 214024,
+        "sha256": "806221517d44a420b5e846209d1a29202c72e85d41e4aa1bd03a6481768f8a89",
+        "bytes": 186948,
         "width": 1191,
         "height": 1684,
         "content_bounds": {
           "x": 56,
-          "y": 62,
+          "y": 57,
           "width": 1078,
-          "height": 1588
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 5,
+        "file": ".tmp/article-preview/sakady-supresja-sakadyczna-mozg-ukrywa-slepe-chwile/pdf-pages/page-5.png",
+        "sha256": "2c52ac6ecf55f8538d84401486f0c5b37b97c079379e48199ffac8ceee29a8ec",
+        "bytes": 71060,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 61,
+          "y": 51,
+          "width": 988,
+          "height": 1599
         },
         "technical_status": "PASS",
         "errors": []
@@ -290,19 +309,19 @@
   },
   "visual_review": {
     "status": "VISUAL_REVIEW_VERIFIED",
-    "reviewed_by": "Codex",
-    "reviewed_at": "2026-10-03T14:31:11.565Z",
-    "review_method": "Ręczna kontrola lokalnych obrazów, pełnych zrzutów desktop/mobile i każdej strony PDF.",
+    "reviewed_by": "Codex (GPT-6)",
+    "reviewed_at": "2026-12-15T10:49:29+01:00",
+    "review_method": "oględziny desktop.png, mobile.png i stron PDF ze stagingu",
     "views": {
       "desktop": {
         "status": "VERIFIED",
-        "artifact_sha256": "eab8c988d448cff14fb916a9689d1cb046da69a47e5ca668d0960154ba717772",
-        "note": "Pełny widok desktop sprawdzony: brak przepełnień, kolizji, obcięć i uszkodzonych obrazów."
+        "artifact_sha256": "6b15699ed5ec43811a46a4aa687672a228ac25d313d723fbee809f3702a2e5c2",
+        "note": "1440 px: hero, nagłówek i pełny układ są czytelne; baner CMP to standardowa nakładka bez pustych bloków."
       },
       "mobile": {
         "status": "VERIFIED",
-        "artifact_sha256": "c8d234d593d4647a90ad85d0531c27b27d0ee989d328dd956ae54e92266f410c",
-        "note": "Pełny widok mobile sprawdzony: tekst, tabele, obrazy i nawigacja mieszczą się poprawnie."
+        "artifact_sha256": "6513f31e33391938447702bdff6e95b84d650965814472aeeaaba9b43d5ba53c",
+        "note": "390 px: nagłówek i sekcje mieszczą się; baner CMP jest nakładką, tabela przewija się poziomo w article-table-wrap."
       }
     },
     "images": [
@@ -319,7 +338,8 @@
         "note": "Obraz sakady-hero-2026.jpg obejrzany w pełnym rozmiarze; temat, podpis i kontekst sekcji są zgodne.",
         "reviewed_by": "Codex",
         "reviewed_at": "2026-10-03T14:31:11.565Z",
-        "review_method": "Ręczna kontrola lokalnych obrazów, pełnych zrzutów desktop/mobile i każdej strony PDF."
+        "review_method": "Ręczna kontrola lokalnych obrazów, pełnych zrzutów desktop/mobile i każdej strony PDF.",
+        "reused_from_report_generated_at": "2026-10-03T14:03:26.542Z"
       },
       {
         "placement": "content:2:czym-sa-sakady-i-fiksacje",
@@ -334,7 +354,8 @@
         "note": "Obraz sakady-fiksacje.jpg obejrzany w pełnym rozmiarze; temat, podpis i kontekst sekcji są zgodne.",
         "reviewed_by": "Codex",
         "reviewed_at": "2026-10-03T14:31:11.565Z",
-        "review_method": "Ręczna kontrola lokalnych obrazów, pełnych zrzutów desktop/mobile i każdej strony PDF."
+        "review_method": "Ręczna kontrola lokalnych obrazów, pełnych zrzutów desktop/mobile i każdej strony PDF.",
+        "reused_from_report_generated_at": "2026-10-03T14:03:26.542Z"
       },
       {
         "placement": "content:3:na-czym-polega-supresja-sakadyczna",
@@ -349,7 +370,8 @@
         "note": "Obraz sakady-supresja.jpg obejrzany w pełnym rozmiarze; temat, podpis i kontekst sekcji są zgodne.",
         "reviewed_by": "Codex",
         "reviewed_at": "2026-10-03T14:31:11.565Z",
-        "review_method": "Ręczna kontrola lokalnych obrazów, pełnych zrzutów desktop/mobile i każdej strony PDF."
+        "review_method": "Ręczna kontrola lokalnych obrazów, pełnych zrzutów desktop/mobile i każdej strony PDF.",
+        "reused_from_report_generated_at": "2026-10-03T14:03:26.542Z"
       },
       {
         "placement": "content:4:czy-mozg-uzupelnia-brakujace-chwile",
@@ -364,7 +386,8 @@
         "note": "Obraz sakady-integracja.jpg obejrzany w pełnym rozmiarze; temat, podpis i kontekst sekcji są zgodne.",
         "reviewed_by": "Codex",
         "reviewed_at": "2026-10-03T14:31:11.565Z",
-        "review_method": "Ręczna kontrola lokalnych obrazów, pełnych zrzutów desktop/mobile i każdej strony PDF."
+        "review_method": "Ręczna kontrola lokalnych obrazów, pełnych zrzutów desktop/mobile i każdej strony PDF.",
+        "reused_from_report_generated_at": "2026-10-03T14:03:26.542Z"
       },
       {
         "placement": "content:5:ktore-objawy-nie-pasuja-do-zwyklych-sakad",
@@ -379,40 +402,47 @@
         "note": "Obraz sakady-objawy-alarmowe.jpg obejrzany w pełnym rozmiarze; temat, podpis i kontekst sekcji są zgodne.",
         "reviewed_by": "Codex",
         "reviewed_at": "2026-10-03T14:31:11.565Z",
-        "review_method": "Ręczna kontrola lokalnych obrazów, pełnych zrzutów desktop/mobile i każdej strony PDF."
+        "review_method": "Ręczna kontrola lokalnych obrazów, pełnych zrzutów desktop/mobile i każdej strony PDF.",
+        "reused_from_report_generated_at": "2026-10-03T14:03:26.542Z"
       }
     ],
     "pdf_pages": [
       {
         "page": 1,
         "status": "VERIFIED",
-        "artifact_sha256": "a3766966c4fa78a33323366c3ca029955de0986a6550c28005e40b4c64923633",
-        "note": "Strona PDF 1 sprawdzona wizualnie: układ jest czytelny, bez obcięć, nakładania i pustych bloków."
+        "artifact_sha256": "af2be56be7d19a518ee41cb0703e7b036751df92feb891f4cb5670ecbaf7d7d0",
+        "note": "PDF strona 1/5: tytuł, hero i tekst są czytelne; ilustracja oraz odstępy nie są ucięte."
       },
       {
         "page": 2,
         "status": "VERIFIED",
-        "artifact_sha256": "bc5f3b032d599f5b1bb63723c77adc0bdaf940a1aaa23c92b28680a295906fe6",
-        "note": "Strona PDF 2 sprawdzona wizualnie: układ jest czytelny, bez obcięć, nakładania i pustych bloków."
+        "artifact_sha256": "6d932b4b9ec983f7589e66a7ab8d61ee3b9ef2d2d0120e18f203a4e475aad246",
+        "note": "PDF strona 2/5: tekst i ilustracje mieszczą się na stronie; podpisy oraz linki są czytelne."
       },
       {
         "page": 3,
         "status": "VERIFIED",
-        "artifact_sha256": "f1e3c53f631b6671b594a75b9ddc4103be64e9a97b8b3c31fb40e8c4f1dda663",
-        "note": "Strona PDF 3 sprawdzona wizualnie: układ jest czytelny, bez obcięć, nakładania i pustych bloków."
+        "artifact_sha256": "090f6725138b661edafba9eb51a25f3b5a1bbf7070618924788fb19219d5cee9",
+        "note": "PDF strona 3/5: nagłówki, akapity i ilustracje są czytelne; elementy mieszczą się na stronie."
       },
       {
         "page": 4,
         "status": "VERIFIED",
-        "artifact_sha256": "7b00e4df32ec92ff7533c5440908a47c0f036862a6942109e130de17a63737b1",
-        "note": "Strona PDF 4 sprawdzona wizualnie: układ jest czytelny, bez obcięć, nakładania i pustych bloków."
+        "artifact_sha256": "806221517d44a420b5e846209d1a29202c72e85d41e4aa1bd03a6481768f8a89",
+        "note": "PDF strona 4/5: tabela ma komplet kolumn, FAQ mieści się w marginesach, bez nakładania treści."
+      },
+      {
+        "page": 5,
+        "status": "VERIFIED",
+        "artifact_sha256": "2c52ac6ecf55f8538d84401486f0c5b37b97c079379e48199ffac8ceee29a8ec",
+        "note": "PDF strona 5/5: lista źródeł i daty są czytelne, bez uciętych wierszy lub nakładania."
       }
     ],
     "errors": []
   },
   "timing": {
-    "technical_ms": 5482,
-    "review_wait_ms": 1665023
+    "technical_ms": 5234,
+    "review_wait_ms": 12410000
   },
   "errors": []
 }
