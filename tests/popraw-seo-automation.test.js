@@ -11,6 +11,7 @@ const {
   validatePatchManifest,
 } = require('../scripts/lib/popraw-seo-approved-patches');
 const { verifyLiveResponses } = require('../scripts/lib/popraw-seo-live-verifier');
+const { buildGscAfterChangeQueue, buildSeoWorkHistory } = require('../scripts/growth-tool');
 
 const ROOT = path.resolve(__dirname, '..');
 
@@ -138,6 +139,35 @@ test('patch SEO synchronizes the visible byline update date with dateModified', 
   };
   const patched = buildPatchedFiles(manifest, manifest.items, root, '2026-11-20T12:00:00+01:00');
   assert.match(patched.contents.get('a.html'), /<p>Aktualizacja: 20\.11\.2026<\/p>/);
+});
+
+test('patch SEO changes only title/meta without shifting article dates and reports the actual date', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'seo-meta-only-'));
+  const original = articleHtml()
+    .replace('<head>', '<head><title>Stary tytuł</title><meta name="description" content="Stary opis.">')
+    .replace('<article class="article-content">', '<article class="article-content"><div class="article-byline"><p>Aktualizacja: 01.08.2026</p></div>');
+  fs.writeFileSync(path.join(root, 'a.html'), original);
+  const manifest = {
+    version: 1,
+    status: 'AWAITING_USER_APPROVAL',
+    source_hashes: { 'a.html': sha256(Buffer.from(original)) },
+    items: [{ id: 'BOOST 1', file: 'a.html', operations: [{
+      type: 'replace_exact',
+      before: '<title>Stary tytuł</title>',
+      after: '<title>Nowy tytuł</title>',
+      reason: 'Dopasowanie tytułu do zapytania widocznego w GSC.',
+      basis: [{ type: 'GSC_QUERY', value: 'zapytanie o tytuł: 80 wyświetleń' }, { type: 'SOURCE', value: 'https://example.org/research' }],
+    }] }],
+  };
+  const iso = '2026-11-20T12:00:00+01:00';
+  const patched = buildPatchedFiles(manifest, manifest.items, root, iso);
+  const html = patched.contents.get('a.html');
+  assert.match(html, /<title>Nowy tytuł<\/title>/);
+  assert.equal((html.match(/2026-08-01T08:00:00\+02:00/g) || []).length, 2);
+  assert.match(html, /Aktualizacja: 01\.08\.2026/);
+  assert.doesNotMatch(html, /2026-11-20T12:00:00\+01:00/);
+  const deployment = buildDeploymentManifest({ manifest, items: manifest.items, contents: patched.contents, targetFiles: patched.targetFiles, iso });
+  assert.equal(deployment.targets[0].date_modified, '2026-08-01T08:00:00+02:00');
 });
 
 function validManifest(root) {
@@ -315,7 +345,7 @@ test('a source article receiving a link also gets dateModified and PDF/live obli
   assert.equal(deployment.targets[0].source_pages[0].pdf_url, 'https://fitpo50.pl/assets/pdf/source.pdf');
 });
 
-test('source-only internal-link patch keeps the target unchanged and records exact file scope', () => {
+test('source-only wrapper around existing link text keeps dateModified and records exact file scope', () => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'fitpo50-seo-source-only-'));
   const target = articleHtml().replaceAll('a.html', 'target.html');
   const source = articleHtml().replaceAll('a.html', 'source.html').replace('Stary konkretny akapit.', 'Akapit strony źródłowej.');
@@ -336,7 +366,7 @@ test('source-only internal-link patch keeps the target unchanged and records exa
         file: 'source.html',
         target_file: 'target.html',
         before: '<p>Akapit strony źródłowej.</p>',
-        after: '<p>Akapit strony źródłowej prowadzi do <a href="target.html">konkretnego artykułu.</a></p>',
+        after: '<p>Akapit strony <a href="target.html">źródłowej.</a></p>',
         reason: 'Naturalne linkowanie ze wskazanej strony źródłowej do celu.',
         basis: [
           { type: 'INTERNAL_LINK_MAP', value: 'source.html wspiera właściciela intencji target.html' },
@@ -352,10 +382,12 @@ test('source-only internal-link patch keeps the target unchanged and records exa
   assert.deepEqual(patched.changedFiles, ['source.html']);
   assert.deepEqual(patched.articleFiles, ['source.html']);
   assert.equal(patched.contents.get('target.html'), target);
-  assert.match(patched.contents.get('source.html'), /2026-08-25T12:00:00\+02:00/);
+  assert.equal((patched.contents.get('source.html').match(/2026-08-01T08:00:00\+02:00/g) || []).length, 2);
+  assert.doesNotMatch(patched.contents.get('source.html'), /2026-08-25T12:00:00\+02:00/);
   const deployment = buildDeploymentManifest({ manifest, items: validation.items, contents: patched.contents, targetFiles: patched.targetFiles, iso: '2026-08-25T12:00:00+02:00' });
   assert.equal(deployment.targets[0].file, 'target.html');
   assert.equal(deployment.targets[0].source_pages[0].file, 'source.html');
+  assert.equal(deployment.targets[0].source_pages[0].date_modified, '2026-08-01T08:00:00+02:00');
   const manifestPath = path.join(root, 'source-only.json');
   fs.writeFileSync(manifestPath, JSON.stringify(manifest));
   const beforeSource = fs.readFileSync(path.join(root, 'source.html'), 'utf8');
@@ -363,6 +395,120 @@ test('source-only internal-link patch keeps the target unchanged and records exa
   assert.equal(dryRun.status, 0, dryRun.stderr || dryRun.stdout);
   assert.match(dryRun.stdout, /DRY-RUN PASS/);
   assert.equal(fs.readFileSync(path.join(root, 'source.html'), 'utf8'), beforeSource);
+});
+
+test('title-only SEO change creates a growth event and GSC queue item; missing fingerprint only initializes history', () => {
+  const atBaseline = '2026-08-24T12:00:00+02:00';
+  const atTitleChange = '2026-08-25T12:00:00+02:00';
+  const baseArticle = {
+    file: 'a.html', url: 'https://fitpo50.pl/a.html', date_modified: '2026-08-01T08:00:00+02:00',
+    title: 'Pierwotny tytuł', meta_description: 'Pierwotny opis.', gsc: { clicks: 1, impressions: 40, ctr: 2.5, position: 12 },
+  };
+  const baseline = buildSeoWorkHistory([baseArticle], atBaseline, null, 28);
+  const changedArticle = { ...baseArticle, title: 'Nowy tytuł' };
+  const changed = buildSeoWorkHistory([changedArticle], atTitleChange, baseline, 28);
+  const item = changed.urls[0];
+  assert.equal(item.change_detected_this_run, true);
+  assert.equal(item.change_events.at(-1).status, 'DEPLOYMENT_CHANGE_DETECTED');
+  assert.equal(item.date_modified, baseArticle.date_modified);
+  assert.equal(item.age_days, 0);
+  assert.match(item.checkpoints.day_7, /^2026-09-01/);
+  const queue = buildGscAfterChangeQueue({ boost: [{ id: 'BOOST 1', file: 'a.html', url: baseArticle.url, gsc_submit_after_change: [baseArticle.url] }] }, changed, null, () => ({ status: 'COMMITTED_LOCALLY', checks: { all: true } }));
+  assert.equal(queue.status, 'AWAITING_LIVE_DEPLOYMENT');
+  assert.deepEqual(queue.items[0].planned_submit_urls, [baseArticle.url]);
+
+  const unchanged = buildSeoWorkHistory([changedArticle], '2026-08-26T12:00:00+02:00', changed, 28);
+  assert.equal(unchanged.urls[0].change_detected_this_run, false);
+  assert.equal(unchanged.urls[0].change_events.filter((event) => event.status === 'DEPLOYMENT_CHANGE_DETECTED').length, 1);
+
+  const legacy = { urls: [{ file: 'a.html', date_modified: baseArticle.date_modified, baseline: { impressions: 10 }, snapshots: [], change_events: [] }] };
+  const initialized = buildSeoWorkHistory([changedArticle], atTitleChange, legacy, 28);
+  assert.equal(initialized.urls[0].change_detected_this_run, false);
+  assert.equal(initialized.urls[0].seo_fingerprint.length, 64);
+  assert.deepEqual(initialized.urls[0].change_events, []);
+});
+
+test('historical date rollback with unchanged SEO fingerprint preserves growth baseline; a forward date still creates an event', () => {
+  const article = {
+    file: 'a.html', url: 'https://fitpo50.pl/a.html', date_modified: '2026-08-01T08:00:00+02:00',
+    title: 'Tytuł', meta_description: 'Opis.', gsc: { clicks: 2, impressions: 50, ctr: 4, position: 11 },
+  };
+  const generatedAt = '2026-08-24T12:00:00+02:00';
+  const baseline = buildSeoWorkHistory([article], generatedAt, null, 28).urls[0];
+  const corrected = buildSeoWorkHistory(
+    [{ ...article, date_modified: '2026-07-20T08:00:00+02:00' }],
+    '2026-08-25T12:00:00+02:00',
+    { urls: [baseline] },
+    28,
+  ).urls[0];
+
+  assert.equal(corrected.change_detected_this_run, false);
+  assert.equal(corrected.date_modified, '2026-07-20T08:00:00+02:00');
+  assert.equal(corrected.tracking_date_modified, article.date_modified);
+  assert.deepEqual(corrected.baseline, baseline.baseline);
+  assert.deepEqual(corrected.checkpoints, baseline.checkpoints);
+  assert.equal(corrected.change_events.filter((event) => event.status === 'DEPLOYMENT_CHANGE_DETECTED').length, 0);
+
+  const afterCorrection = buildSeoWorkHistory(
+    [{ ...article, date_modified: '2026-07-20T08:00:00+02:00' }],
+    '2026-08-26T12:00:00+02:00',
+    { urls: [corrected] },
+    28,
+  ).urls[0];
+  assert.equal(afterCorrection.change_detected_this_run, false);
+  assert.equal(afterCorrection.tracking_date_modified, article.date_modified);
+  assert.equal(afterCorrection.age_days, corrected.age_days + 1);
+  assert.deepEqual(afterCorrection.baseline, baseline.baseline);
+  assert.deepEqual(afterCorrection.checkpoints, baseline.checkpoints);
+
+  const forward = buildSeoWorkHistory(
+    [{ ...article, date_modified: '2026-08-10T08:00:00+02:00' }],
+    '2026-08-25T12:00:00+02:00',
+    { urls: [baseline] },
+    28,
+  ).urls[0];
+  assert.equal(forward.change_detected_this_run, true);
+  assert.equal(forward.change_events.at(-1).status, 'DEPLOYMENT_CHANGE_DETECTED');
+});
+
+test('legacy growth history without fingerprint preserves unchanged and corrected waves while detecting forward dates', () => {
+  const baseline = { clicks: 4, impressions: 90, ctr: 4.4, position: 9.2 };
+  const snapshot = { generated_at: '2026-11-20T07:54:44+01:00', gsc: baseline };
+  const checkpoints = { day_7: '2026-10-06', day_14: '2026-10-13', day_28: '2026-10-27' };
+  const previous = {
+    file: 'a.html', url: 'https://fitpo50.pl/a.html', date_modified: '2026-09-29T18:45:00+02:00',
+    baseline, current: baseline, snapshots: [snapshot], checkpoints, change_events: [],
+  };
+  const article = {
+    file: 'a.html', url: previous.url, date_modified: previous.date_modified,
+    title: 'Tytuł', meta_description: 'Opis.', gsc: { clicks: 8, impressions: 120, ctr: 6.7, position: 8.1 },
+  };
+  const run = (item, history, at) => buildSeoWorkHistory([item], at, history, 28).urls[0];
+
+  const unchanged = run(article, { generated_at: '2026-11-20T07:54:44+01:00', urls: [previous] }, '2026-11-21T12:00:00+01:00');
+  assert.equal(unchanged.change_detected_this_run, false);
+  assert.deepEqual(unchanged.baseline, baseline);
+  assert.equal(unchanged.tracking_date_modified, previous.date_modified);
+  assert.deepEqual(unchanged.snapshots[0], snapshot);
+  assert.equal(unchanged.seo_fingerprint.length, 64);
+
+  const correctedArticle = { ...article, date_modified: '2026-08-24T18:00:00+02:00' };
+  const corrected = run(correctedArticle, { generated_at: '2026-11-20T07:54:44+01:00', urls: [previous] }, '2026-11-21T12:00:00+01:00');
+  assert.equal(corrected.change_detected_this_run, false);
+  assert.deepEqual(corrected.baseline, baseline);
+  assert.deepEqual(corrected.checkpoints, checkpoints);
+  assert.equal(corrected.tracking_date_modified, previous.date_modified);
+  assert.deepEqual(corrected.snapshots[0], snapshot);
+  const correctedAgain = run(correctedArticle, { urls: [corrected] }, '2026-11-22T12:00:00+01:00');
+  assert.equal(correctedAgain.change_detected_this_run, false);
+  assert.deepEqual(correctedAgain.baseline, baseline);
+  assert.deepEqual(correctedAgain.checkpoints, checkpoints);
+  assert.equal(correctedAgain.tracking_date_modified, previous.date_modified);
+
+  const forwardArticle = { ...article, date_modified: '2026-10-05T18:00:00+02:00' };
+  const forward = run(forwardArticle, { urls: [previous] }, '2026-11-21T12:00:00+01:00');
+  assert.equal(forward.change_detected_this_run, true);
+  assert.equal(forward.change_events.at(-1).status, 'DEPLOYMENT_CHANGE_DETECTED');
 });
 
 test('source-page link-only patch accepts an explicit internal map without SOURCE basis', () => {

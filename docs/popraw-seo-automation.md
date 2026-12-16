@@ -7,7 +7,7 @@ Użytkownik podaje tylko `popraw-seo`, a po raporcie zatwierdza konkretne ID. Ni
 1. przegląd redakcyjny zakresu zmian oraz przygotowanie konkretnych tekstów i `data/reports/popraw-seo-patches.json`,
 2. kontrola SHA-256 wszystkich plików oraz dry-run,
 3. atomowe `popraw-seo:apply`,
-4. `dateModified`, PDF, `_site`, sitemap i pełne walidatory,
+4. PDF, `_site`, sitemap i pełne walidatory; `dateModified`, widoczna data „Aktualizacja” oraz sitemap `lastmod` zmieniają się tylko przy istotnej zmianie tekstu zgodnie z [ARTICLE_STANDARD](../ARTICLE_STANDARD.md#pełna-walidacja-po-popraw-seo). Owinięcie istniejącego tekstu linkiem na stronie źródłowej zachowuje datę; nowe zdanie „Zobacz także” z linkiem zmienia tekst i datę,
 5. raport lokalnego wyniku i oczekiwanie na osobne „tak” użytkownika w czacie,
 6. po tym „tak”: commit, `git push` i monitorowanie automatycznego workflow produkcyjnego,
 7. IndexNow wyłącznie po osobnym „tak” użytkownika; lista 1–3 URL-i do GSC dopiero po `LIVE_DEPLOYED_AND_VALIDATED`.

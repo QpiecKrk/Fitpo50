@@ -222,7 +222,8 @@ Artykuł nie przechodzi, jeśli:
 - HTML source i `_site` oraz PDF source i `_site` muszą być identyczne 1:1. Kanoniczny raport `data/reports/article-preview/<slug>.json|md` zapisuje `TECHNICAL_PASS`; standardowy artykuł nie czeka na osobny `VISUAL_REVIEW_VERIFIED`. Rendery pozostają prywatne w zarządzanym stagingu i nie trafiają do Git ani `_site`.
 - Walidatory HTML nie mogą zależeć od kolejności atrybutów w poprawnym znaczniku. Meta, linki, nagłówki, wrappery tabel i pozostałe kontrakty rozpoznają atrybuty po nazwie i wartości.
 - Poprawki `popraw-seo` po akceptacji mogą być wdrażane wyłącznie przez manifest dokładnych operacji `replace_exact` z SHA-256 wersji wejściowej i udokumentowaną podstawą. Automat nie generuje tekstu podczas aplikacji i nie używa generycznych łączników.
-- Każdy zmieniony artykuł — target oraz strona źródłowa z nowym linkiem — otrzymuje nowe `dateModified`, PDF, mirror, sitemap lastmod, render desktop/mobile/PDF i walidację.
+- `dateModified`, widoczna data „Aktualizacja” i sitemap `lastmod` zmieniają się tylko przy istotnej zmianie tekstu: treści, nagłówków, tabel, FAQ, źródeł, liczb, nowego zdania z linkiem lub przepisanej treści podpisu zdjęcia. Owijanie istniejących słów linkiem — także na stronie źródłowej — nie zmienia daty; nowe zdanie „Zobacz także” z linkiem jest nowym tekstem. Daty nie zmieniają zmiany byline, dodanie/usunięcie/przywrócenie `<figure>`, zmiana `alt`, preloadu lub assetu, PDF, mirrora, samych meta/og/title/description, technicznego schematu, nawigacji ani stopki.
+- Przy każdej aktualizacji targetu i strony źródłowej nadal wykonuj wymagane kontrole HTML, PDF, `_site`, sitemap oraz rendery desktop/mobile/PDF; aktualizuj `dateModified` tylko według reguły istotnej zmiany treści powyżej.
 - Lokalny PASS nie potwierdza produkcji. Komenda `publikuj` sprawdza jeden URL artykułu i wymaga zgodności SHA-256 produkcyjnego HTML z lokalnym `_site`; IndexNow pozostaje osobnym krokiem.
 - Promocja do repo jest transakcyjna: przed zapisem system sprawdza, czy żaden plik docelowy nie zmienił się podczas stagingu, kopiuje wyłącznie dozwolone artefakty i przy błędzie przywraca wcześniejsze wersje.
 
@@ -239,7 +240,7 @@ Artykuł nie przechodzi, jeśli:
 
 ## Pełna walidacja po `popraw-seo`
 
-- Każda aktualizacja i `popraw-seo` przechodzą wszystkie bramki automatyczne jak nowy artykuł: HTML, PDF, render desktop/mobile, `_site`, sitemap i `dateModified`.
+- Każda aktualizacja i `popraw-seo` przechodzą wszystkie bramki automatyczne jak nowy artykuł: HTML, PDF, render desktop/mobile i `_site`; sitemap jest sprawdzana zawsze, a `dateModified`, widoczna data „Aktualizacja” i `lastmod` są zmieniane wyłącznie przy istotnej zmianie treści.
 - Przegląd redakcyjny obejmuje zmienione fragmenty tekstu; potrzebna kontrola wizualna obejmuje zmienione obrazy i komponenty układu. Manifest dokumentuje przegląd tekstu przez `reason` i `basis` każdej operacji.
 - Obraz o niezmienionym placement i nazwach oraz identycznym SHA-256 wszystkich wariantów dziedziczy wcześniejszy status; raport zapisuje źródło i hashe. Nowy lub zmieniony obraz wymaga pełnego przeglądu. Tekstowy patch bez zmian układu i obrazów może przejść po `TECHNICAL_PASS`; zmiana obrazu, tabeli, szablonu albo nietypowego komponentu wymaga kontroli wizualnej. Centra zachowują swój kontrakt.
 - `napraw paczkę N` zachowuje pełny zakres. Sam PASS HTML nie wystarcza, a brak wymaganej kontroli blokuje promocję.

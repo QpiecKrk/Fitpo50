@@ -4,6 +4,7 @@ const path = require('path');
 const { pageKind } = require('./publication-page-kind');
 const { validateFaqResearch } = require('./article-evidence');
 const { warsawIso } = require('./time');
+const { extractMetaModified, hasSubstantiveChange } = require('../date-modified-guard');
 
 const ALLOWED_BASIS = new Set(['GSC_QUERY', 'SOURCE', 'ARTICLE_FACT', 'SAFETY_RULE', 'INTERNAL_LINK_MAP']);
 const GENERIC_PATTERNS = [
@@ -269,8 +270,9 @@ function buildPatchedFiles(manifest, items, root, iso) {
     if (pageKind(source) !== 'unsupported') articleFiles.add(file);
   }
   changedFiles.forEach((file) => {
+    const source = fs.readFileSync(path.join(root, file), 'utf8');
     const current = contents.has(file) ? contents.get(file) : fs.readFileSync(path.join(root, file), 'utf8');
-    contents.set(file, updateModified(current, iso, file));
+    if (hasSubstantiveChange(source, current)) contents.set(file, updateModified(current, iso, file));
   });
   return {
     contents,
@@ -312,7 +314,7 @@ function buildDeploymentManifest({ manifest, items, contents, targetFiles, iso }
         file,
         url: `https://fitpo50.pl/${file}`,
         target_changed: item.operations.some((operation) => safeRelativeFile(operation.file || file) === file),
-        date_modified: iso,
+        date_modified: extractMetaModified(String(contents.get(file) || '')) || iso,
         content_needles: needles,
         expected_html_sha256: sha256(Buffer.from(contents.get(file), 'utf8')),
         pdf_url: `https://fitpo50.pl/assets/pdf/${file.replace(/\.html$/, '.pdf')}`,
@@ -320,7 +322,7 @@ function buildDeploymentManifest({ manifest, items, contents, targetFiles, iso }
         source_pages: supportArticleFiles.map((support) => ({
           file: support,
           url: `https://fitpo50.pl/${support}`,
-          date_modified: iso,
+          date_modified: extractMetaModified(String(contents.get(support) || '')) || iso,
           expected_html_sha256: contents.has(support) ? sha256(Buffer.from(contents.get(support), 'utf8')) : '',
           pdf_url: `https://fitpo50.pl/assets/pdf/${support.replace(/\.html$/, '.pdf')}`,
           content_needles: item.operations

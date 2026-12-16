@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 const fs = require('fs');
+const crypto = require('crypto');
 const { atomicWriteFileSync } = require('./lib/atomic-file');
 const os = require('os');
 const path = require('path');
@@ -2154,10 +2155,37 @@ function buildSeoWorkHistory(articles, generatedAt, previousHistory, sourceWindo
   const snapshotDay = generatedDate.toISOString().slice(0, 10);
   const urls = (articles || [])
     .map((article) => {
-      const ageDays = ageDaysFrom(article.date_modified, generatedAt);
-      const modified = parseDate(article.date_modified);
       const previous = previousByFile.get(article.file);
-      const sameWave = previous?.date_modified === article.date_modified;
+      const seoFingerprint = crypto.createHash('sha256')
+        .update(JSON.stringify([String(article.title || ''), String(article.meta_description || '')]))
+        .digest('hex');
+      const previousFingerprint = String(previous?.seo_fingerprint || '');
+      const comparableFingerprint = /^[a-f0-9]{64}$/i.test(previousFingerprint);
+      const dateChanged = Boolean(previous && previous.date_modified !== article.date_modified);
+      const fingerprintChanged = Boolean(previous && comparableFingerprint && previousFingerprint !== seoFingerprint);
+      const currentModifiedDate = parseDate(article.date_modified);
+      const previousModifiedDate = parseDate(previous?.date_modified);
+      const historicalDateCorrection = Boolean(previous && dateChanged
+        && (!comparableFingerprint || !fingerprintChanged) && currentModifiedDate && previousModifiedDate
+        && currentModifiedDate < previousModifiedDate);
+      const legacySameDate = Boolean(previous && !comparableFingerprint && !dateChanged);
+      const fingerprintOnlyChange = fingerprintChanged && !dateChanged;
+      const changeDetected = (dateChanged && !historicalDateCorrection) || fingerprintChanged;
+      const sameWave = Boolean(previous
+        && (legacySameDate
+          || historicalDateCorrection
+          || (previous.date_modified === article.date_modified
+            && comparableFingerprint
+            && previousFingerprint === seoFingerprint)));
+      const trackingDate = fingerprintOnlyChange
+        ? generatedAt
+        : (historicalDateCorrection
+          ? (previous.tracking_date_modified || previous.date_modified)
+          : (sameWave && previous.tracking_date_modified
+            ? previous.tracking_date_modified
+            : article.date_modified));
+      const ageDays = ageDaysFrom(trackingDate, generatedAt);
+      const modified = parseDate(trackingDate);
       const current = gscMetrics(article);
       const baseline = sameWave ? previous.baseline : current;
       const previousSnapshots = sameWave
@@ -2167,14 +2195,16 @@ function buildSeoWorkHistory(articles, generatedAt, previousHistory, sourceWindo
         : [];
       const snapshots = previousSnapshots.filter((snapshot) => String(snapshot.generated_at || '').slice(0, 10) !== snapshotDay);
       snapshots.push({ generated_at: generatedAt, source_window_days: sourceWindowDays, gsc: current });
-      const checkpoints = buildKpiCheckpoints(article.date_modified);
+      const checkpoints = historicalDateCorrection && previous.checkpoints
+        ? previous.checkpoints
+        : buildKpiCheckpoints(trackingDate);
       const previousEvents = Array.isArray(previous?.change_events) ? previous.change_events : [];
-      const changeDetected = Boolean(previous && previous.date_modified !== article.date_modified);
       const changeEvents = [...previousEvents];
       if (!previous) {
         changeEvents.push({
           detected_at: generatedAt,
           date_modified: article.date_modified || 'MISSING',
+          seo_fingerprint: seoFingerprint,
           baseline: current,
           status: 'OBSERVED_BASELINE',
         });
@@ -2183,6 +2213,8 @@ function buildSeoWorkHistory(articles, generatedAt, previousHistory, sourceWindo
           detected_at: generatedAt,
           previous_date_modified: previous.date_modified || 'MISSING',
           date_modified: article.date_modified || 'MISSING',
+          previous_seo_fingerprint: comparableFingerprint ? previousFingerprint : null,
+          seo_fingerprint: seoFingerprint,
           baseline: current,
           status: 'DEPLOYMENT_CHANGE_DETECTED',
         });
@@ -2191,6 +2223,8 @@ function buildSeoWorkHistory(articles, generatedAt, previousHistory, sourceWindo
         file: article.file,
         url: article.url,
         date_modified: article.date_modified || 'MISSING',
+        tracking_date_modified: trackingDate || 'MISSING',
+        seo_fingerprint: seoFingerprint,
         age_days: ageDays,
         baseline,
         current,
@@ -2634,7 +2668,8 @@ function buildUnifiedInsights() {
         ...(articleByFile.get(file) || {}),
         file,
         url: item.url || `${SITE_ORIGIN}/${file}`,
-        date_modified: item.date_modified || articleByFile.get(file)?.date_modified || '',
+        // The priority map may predate a local metadata correction; the current HTML is authoritative.
+        date_modified: articleByFile.get(file)?.date_modified || item.date_modified || '',
         gsc: item.gsc || {},
       };
     });

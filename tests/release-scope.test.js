@@ -11,10 +11,39 @@ const { taskCommitFiles, preparedArticleTask, statusEntries, main: publish } = r
 const { articleDeploymentEntry, prepareDeploymentMarker, assertPreparedPublicationState, publicFingerprint } = require('../scripts/prepare-deployment-marker');
 const { createManagedTempDir, disposeTempWorkspace } = require('../scripts/lib/temp-workspace');
 const { packageIdentity } = require('../scripts/lib/package-identity');
+const { hasSubstantiveChange, substantiveText } = require('../scripts/date-modified-guard');
 
 const ROOT = path.resolve(__dirname, '..');
 const hash = (data) => crypto.createHash('sha256').update(data).digest('hex');
 const markers = ['_site/deployment.json', 'deployment.json'];
+
+test('date-modified guard compares substantive article text and ignores presentation-only changes', () => {
+  const article = (inside) => `<html><body><article>${inside}</article></body></html>`;
+  const original = article('<p>Wynik badania pokazuje konkretną zależność.</p>');
+  assert.equal(hasSubstantiveChange(original, article('<p>Wynik badania <a href="wynik.html">pokazuje konkretną zależność</a>.</p>')), false);
+  assert.equal(hasSubstantiveChange(original, article('<p>Wynik badania pokazuje konkretną zależność.</p><div class="article-byline"><p>Aktualizacja: 01.01.2026</p></div>')), false);
+  assert.equal(hasSubstantiveChange(article('<p>Wynik badania pokazuje konkretną zależność.</p><div class="article-related-links">Czytaj dalej: poradnik.</div>'), article('<p>Wynik badania pokazuje konkretną zależność.</p>') + '<div class="article-related-links">Czytaj dalej: poradnik.</div>'), false);
+  assert.equal(hasSubstantiveChange(original, article('<p>Wynik badania pokazuje konkretną zależność.</p><figure><img alt="Nowy opis"></figure>')), false);
+  assert.equal(hasSubstantiveChange(article('<p>Wynik badania pokazuje konkretną zależność.</p><figure><img alt="Stary opis"></figure>'), original), false);
+  assert.equal(hasSubstantiveChange(article('<p>Wynik badania pokazuje konkretną zależność.</p><figure><img alt="Stary opis"><figcaption>To samo zdjęcie.</figcaption></figure>'), article('<p>Wynik badania pokazuje konkretną zależność.</p><figure><img alt="Nowy opis"><figcaption>To samo zdjęcie.</figcaption></figure>')), false);
+  assert.equal(hasSubstantiveChange(article('<span class="article-kicker-card__date">Aktualizacja: 23.08.2026</span><!-- PDF_DOWNLOAD_BUTTON_START --><a class="pdf-hero-download">Rozmiar pliku: 160 KB</a><!-- PDF_DOWNLOAD_BUTTON_END -->'), article('<span class="article-kicker-card__date">Aktualizacja: 30.09.2026</span><!-- PDF_DOWNLOAD_BUTTON_START --><a class="pdf-hero-download">Rozmiar pliku: 581 KB</a><!-- PDF_DOWNLOAD_BUTTON_END -->')), false);
+  assert.equal(hasSubstantiveChange(original, article('<p>Wynik badania pokazuje konkretną zależność.</p><figure><img alt="Zdjęcie"><figcaption>Nowy podpis.</figcaption></figure>')), false);
+  assert.equal(hasSubstantiveChange(article('<p>Wynik badania pokazuje konkretną zależność.</p><figure><figcaption>Stary podpis.</figcaption></figure>'), original), false);
+});
+
+test('date-modified guard detects substantive text, rewritten captions and main fallback', () => {
+  const article = (inside) => `<article>${inside}</article>`;
+  const original = article('<p>Wynik badania pokazuje konkretną zależność.</p>');
+  assert.equal(hasSubstantiveChange(original, article('<p>Wynik badania pokazuje konkretną zależność.</p><p>Zobacz także: <a href="inna-strona.html">poradnik</a>.</p>')), true);
+  assert.equal(hasSubstantiveChange(article('<figure><figcaption>Stary podpis zdjęcia.</figcaption></figure>'), article('<figure><figcaption>Nowy podpis zdjęcia.</figcaption></figure>')), true);
+  assert.equal(hasSubstantiveChange(article('<table><tbody><tr><td>12</td></tr></tbody></table>'), article('<table><tbody><tr><td>15</td></tr></tbody></table>')), true);
+  assert.equal(hasSubstantiveChange(article('<section><h2>FAQ</h2><p>Odpowiedź krótka.</p></section>'), article('<section><h2>FAQ</h2><p>Odpowiedź zmieniona.</p></section>')), true);
+  assert.equal(hasSubstantiveChange(article('<ol class="sources-list"><li>Źródło A</li></ol>'), article('<ol class="sources-list"><li>Źródło B</li></ol>')), true);
+  const mainOnly = '<html><body><main><p>Treść strony centrum.</p></main></body></html>';
+  assert.equal(substantiveText(mainOnly), 'Treść strony centrum.');
+  assert.equal(hasSubstantiveChange(mainOnly, '<html><body><main><p>Nowa treść strony centrum.</p></main></body></html>'), true);
+  assert.equal(substantiveText('<body><nav>Menu</nav><main><p>Treść</p></main><footer>Stopka</footer></body>'), 'Treść');
+});
 
 test('release scope: tylko znany workflow należy do pipeline, nieznany pozostaje unknown', () => {
   const result = classifyChangedFiles(['.github/workflows/cwv-nightly.yml']);
