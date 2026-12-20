@@ -23,13 +23,52 @@ function parseArgs(argv) {
   for (let index = 0; index < argv.length; index += 1) {
     const token = argv[index];
     const value = argv[index + 1];
-    if (token === '--base-url' && value) { out.baseUrl = value.replace(/\/$/, ''); index += 1; }
+    if (token === '--reconcile-superseded') out.reconcileSuperseded = true;
+    else if (token === '--base-url' && value) { out.baseUrl = value.replace(/\/$/, ''); index += 1; }
     else if (token === '--commit' && value) { out.commit = value; index += 1; }
     else if (token === '--retries' && value) { out.retries = Math.max(0, Number(value) || 0); index += 1; }
     else if (token === '--delay-ms' && value) { out.delayMs = Math.max(0, Number(value) || 0); index += 1; }
     else if (token === '--timeout-ms' && value) { out.timeoutMs = Math.max(1000, Number(value) || 20000); index += 1; }
   }
   return out;
+}
+
+function reconcileSupersededReport({ prior, oldMarker, currentCommit, remoteCommit, currentMarker, liveMarker, ancestor }) {
+  if (!prior || !['CDN_REFRESH_PENDING', 'DEPLOYED', 'PUSHED'].includes(prior.status)) throw new Error('Raport nie jest oczekującym raportem wdrożenia.');
+  if (!/^[a-f0-9]{40,64}$/i.test(prior.expected_commit || '') || !/^[a-f0-9]{40,64}$/i.test(currentCommit || '')) throw new Error('Brak prawidłowych identyfikatorów wydań.');
+  if (prior.expected_commit === currentCommit || currentCommit !== remoteCommit || !ancestor) throw new Error('Nie potwierdzono, że nowszy commit zastąpił poprzedni na origin/main.');
+  if (!prior.release_id || oldMarker?.release_id !== prior.release_id || !currentMarker?.release_id || currentMarker.release_id === prior.release_id) throw new Error('Markery nie potwierdzają dwóch różnych wydań.');
+  if (JSON.stringify(liveMarker) !== JSON.stringify(currentMarker)) throw new Error('Serwer nie potwierdził obecnego markera.');
+  return { version: 1, status: 'SUPERSEDED_UNVALIDATED', old_commit: prior.expected_commit, old_release_id: prior.release_id, current_commit: currentCommit, current_release_id: currentMarker.release_id, gsc_ready: false, input_cleanup_allowed: false, original: prior };
+}
+
+function saveSupersededReport(file, report) {
+  const contents = `${JSON.stringify(report, null, 2)}\n`;
+  try { fs.writeFileSync(file, contents, { encoding: 'utf8', flag: 'wx' }); }
+  catch (error) {
+    if (error.code !== 'EEXIST' || fs.readFileSync(file, 'utf8') !== contents) throw error;
+  }
+}
+
+async function writeSupersededReport(args, marker) {
+  if (args.baseUrl !== 'https://fitpo50.pl') throw new Error('Zamknięcie raportu wymaga potwierdzenia produkcji fitpo50.pl.');
+  const reportDir = path.join('data', 'reports', 'local');
+  const prior = JSON.parse(fs.readFileSync(path.join(reportDir, 'deployment-live-status.json'), 'utf8'));
+  if (!/^[a-f0-9]{40,64}$/i.test(prior.expected_commit || '')) throw new Error('Nieprawidłowy commit starego raportu.');
+  const currentCommit = git(['rev-parse', 'HEAD']);
+  const remoteCommit = git(['ls-remote', 'origin', 'refs/heads/main']).split(/\s+/)[0] || '';
+  const oldMarker = JSON.parse(git(['show', `${prior.expected_commit}:deployment.json`]));
+  const committedMarker = JSON.parse(git(['show', `${currentCommit}:deployment.json`]));
+  if (JSON.stringify(marker) !== JSON.stringify(committedMarker)) throw new Error('Lokalny marker nie odpowiada commitowi.');
+  const ancestry = spawnSync('git', ['merge-base', '--is-ancestor', prior.expected_commit, currentCommit], { encoding: 'utf8' });
+  if (ancestry.error || (ancestry.status !== 0 && ancestry.status !== 1)) throw new Error('Nie udało się sprawdzić historii wydań.');
+  const response = await fetchOne(`${args.baseUrl}/deployment.json`, args.timeoutMs);
+  if (response.status !== 200) throw new Error(`Nie można odczytać bieżącego markera HTTP ${response.status}.`);
+  if (git(['rev-parse', 'HEAD']) !== currentCommit || git(['ls-remote', 'origin', 'refs/heads/main']).split(/\s+/)[0] !== remoteCommit) throw new Error('Git zmienił się podczas sprawdzania raportu.');
+  const report = reconcileSupersededReport({ prior, oldMarker, currentCommit, remoteCommit, currentMarker: marker, liveMarker: JSON.parse(response.body.toString('utf8')), ancestor: ancestry.status === 0 });
+  const file = path.join(reportDir, `deployment-superseded-${prior.expected_commit}.json`);
+  saveSupersededReport(file, report);
+  console.log(`[${report.status}] Poprzedni raport zachowany; zapisano ${file}.`);
 }
 
 function verificationTargetsForMarker(baseUrl, marker, extraTargets = [], siteRoot = path.resolve('_site')) {
@@ -221,6 +260,7 @@ function sleep(ms) { return new Promise((resolve) => setTimeout(resolve, ms)); }
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const marker = JSON.parse(fs.readFileSync('deployment.json', 'utf8'));
+  if (args.reconcileSuperseded) return writeSupersededReport(args, marker);
   const fingerprint = publicFingerprint(path.join(process.cwd(), '_site'), marker.release_files || null);
   if (marker.public_fingerprint_sha256 !== fingerprint) throw new Error('deployment.json nie odpowiada bieżącemu eksportowi _site. Uruchom npm run deployment:prepare.');
   assertPreparedPublicationState(process.cwd(), marker);
@@ -297,4 +337,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { articleHeroTargets, cacheBustUrl, collect, forEachLimited, isPublicRootHtmlPath, newsUrlsFor, normalizeFinalResult, parseArgs, verificationTargetsForMarker, verifyTargetedRelease };
+module.exports = { articleHeroTargets, cacheBustUrl, collect, forEachLimited, isPublicRootHtmlPath, newsUrlsFor, normalizeFinalResult, parseArgs, reconcileSupersededReport, saveSupersededReport, verificationTargetsForMarker, verifyTargetedRelease };

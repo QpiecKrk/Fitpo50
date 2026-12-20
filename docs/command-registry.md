@@ -32,6 +32,7 @@ Wyjątek dla potwierdzonego błędu push: `publikuj -- --replace-failed-release 
 - Odrębna kontrola przed pushem: `npm run prepush:local`. Dobiera zadania przez istniejący `change-scope.js`; nie uruchamiaj jej dodatkowo przed normalnym hookiem `publikuj`.
 - Pełny eksport i parity: `npm run check:build-export`.
 - Kontrola produkcji bez zgłoszenia URL-i: `npm run deployment:verify`.
+- Domknięcie starszego raportu: `npm run deployment:verify -- --reconcile-superseded` zapisuje osobny raport `SUPERSEDED_UNVALIDATED` tylko po potwierdzeniu następstwa commitów, aktualnego GitHuba i markera na produkcji. Nie zmienia starego raportu, nie oznacza go jako PASS i nie uprawnia do GSC ani usunięcia paczki wejściowej.
 - Odrębne domknięcie wdrożenia: `npm run deployment:finalize` (live i ekspozycja bezpieczeństwa, bez IndexNow). Nie powtarzaj finalizacji już wykonanej przez kontrolowany przebieg publikacji.
 - Zgłoszenie wdrożonego wydania: `npm run indexnow:release` (osobno, dopiero po udanej finalizacji).
 - Zwykły deploy następuje automatycznie z `main`; `hostinger:recovery` dotyczy wyłącznie awarii.

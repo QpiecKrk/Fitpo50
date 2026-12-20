@@ -1,22 +1,27 @@
 {
   "version": 4,
-  "release_id": "79643eef-82e6-48d3-b06d-7a773e032260",
-  "prepared_at": "2026-12-20T09:24:13+01:00",
-  "prepared_from_head": "27ec12e923ec0b2aee7c3989f5ff9066fe3b9192",
+  "release_id": "a546e9fa-0617-4e1a-b6ef-997b1371d04b",
+  "prepared_at": "2026-12-20T09:30:25+01:00",
+  "prepared_from_head": "4da55eeda68234a10abab3153aa7977d6c6006d3",
   "publication_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "public_fingerprint_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "release_files": [
     "_site/deployment.json",
     "deployment.json",
-    "scripts/prepare-deployment-marker.js",
+    "docs/command-registry.md",
+    "docs/deployment-status-contract.md",
+    "scripts/deployment-live-verify.js",
     "tests/deployment-safety.test.js"
   ],
   "release_file_hashes": {
-    "scripts/prepare-deployment-marker.js": "a3229014d0e7d8cd39b2f418556bc2b52aeb6ad645c2a3d1a41a21b292f98d09",
-    "tests/deployment-safety.test.js": "9a942dfcd401143857f4627545183dacaf7431d1f6d5c0fb031f82806c8606bf"
+    "docs/command-registry.md": "142f41b8625f66a7db6e06fe9b81f1704089f04f5858a60c12aa1d89c4cf7c40",
+    "docs/deployment-status-contract.md": "63abdb0f29393e2164af44e363b7b3db4bca9184618aadf734e94adde472db08",
+    "scripts/deployment-live-verify.js": "b4f2c0a3f690e6e4640b0f3f6404365e4536007d26563f40b7ee332656698b75",
+    "tests/deployment-safety.test.js": "d156c4866f5cab96f8366d02df3a63b310e5fa5b295b5626df40dbc45cad2530"
   },
   "change_scope": [
-    "pipeline"
+    "pipeline",
+    "docs"
   ],
   "verification_targets": [],
   "news": {

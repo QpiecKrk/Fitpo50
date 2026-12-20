@@ -6,7 +6,7 @@ const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 const { changedRootArticles, deploymentVerificationTargets, prepareDeploymentMarker } = require('../scripts/prepare-deployment-marker');
 const { verifyDeployment } = require('../scripts/lib/deployment-live-verifier');
-const { cacheBustUrl, forEachLimited, isPublicRootHtmlPath, normalizeFinalResult, parseArgs, verificationTargetsForMarker, verifyTargetedRelease } = require('../scripts/deployment-live-verify');
+const { cacheBustUrl, forEachLimited, isPublicRootHtmlPath, normalizeFinalResult, parseArgs, reconcileSupersededReport, saveSupersededReport, verificationTargetsForMarker, verifyTargetedRelease } = require('../scripts/deployment-live-verify');
 const { ADMIN_SENSITIVE_PATHS, SENSITIVE_PATHS, classifyExposureResponse } = require('../scripts/security-exposure-check');
 
 const ROOT = path.resolve(__dirname, '..');
@@ -17,6 +17,32 @@ function git(cwd, ...args) {
   assert.equal(result.status, 0, result.stderr || result.stdout);
   return String(result.stdout || '').trim();
 }
+
+test('starszy raport zamyka się jako zastąpiony bez zmiany poprzedniego wyniku na PASS', () => {
+  const prior = { status: 'CDN_REFRESH_PENDING', expected_commit: 'a'.repeat(40), release_id: 'old', checks: [{ pass: false }] };
+  const evidence = { prior, oldMarker: { release_id: 'old' }, currentCommit: 'b'.repeat(40), remoteCommit: 'b'.repeat(40), currentMarker: { release_id: 'new' }, liveMarker: { release_id: 'new' }, ancestor: true };
+  const report = reconcileSupersededReport(evidence);
+  assert.equal(report.status, 'SUPERSEDED_UNVALIDATED');
+  assert.equal(report.gsc_ready, false);
+  assert.equal(report.input_cleanup_allowed, false);
+  assert.equal(report.original.status, 'CDN_REFRESH_PENDING');
+  assert.equal(report.original.checks[0].pass, false);
+  for (const change of [{ ancestor: false }, { remoteCommit: 'c'.repeat(40) }, { liveMarker: { release_id: 'old' } }, { oldMarker: { release_id: 'other' } }, { currentMarker: { release_id: 'old' } }]) {
+    assert.throws(() => reconcileSupersededReport({ ...evidence, ...change }));
+  }
+});
+
+test('raport zastąpionego wydania można potwierdzić ponownie bez nadpisywania danych', () => {
+  const root = createManagedTempDir({ prefix: 'fitpo50-superseded-', type: 'superseded-report-test', projectRoot: ROOT });
+  try {
+    const file = path.join(root, 'report.json');
+    const report = { status: 'SUPERSEDED_UNVALIDATED' };
+    saveSupersededReport(file, report);
+    saveSupersededReport(file, report);
+    assert.throws(() => saveSupersededReport(file, { status: 'OTHER' }), /EEXIST/);
+    assert.deepEqual(JSON.parse(fs.readFileSync(file, 'utf8')), report);
+  } finally { disposeTempWorkspace(root, { status: 'COMPLETED' }); }
+});
 
 function deploymentNewsSnapshot() {
   return {

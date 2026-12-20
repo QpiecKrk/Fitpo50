@@ -28,6 +28,7 @@ Lokalny wynik kontroli jest zapisywany w ignorowanym katalogu `data/reports/loca
 - `DEPLOYED` — marker bieżącej paczki jest na serwerze, ale co najmniej jedna kontrola produkcyjna nie przeszła.
 - `LIVE_DEPLOYED_AND_VALIDATED` — commit, marker i wszystkie wymagane kontrole produkcji są zgodne.
 - `NOT_PUSHED` — `origin/main` nie odpowiada oczekiwanemu commitowi.
+- `SUPERSEDED_UNVALIDATED` — osobny zapis potwierdza, że późniejszy commit i jego marker zastąpiły starsze wydanie; pierwotny raport pozostaje bez zmian. Nie oznacza to walidacji starego wydania, zgody na GSC ani na usunięcie paczki wejściowej.
 
 Adresy do GSC wolno przekazać dopiero po `LIVE_DEPLOYED_AND_VALIDATED`.
 
