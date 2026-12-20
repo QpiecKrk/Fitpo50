@@ -306,7 +306,9 @@ function deploymentVerificationTargets(rootDir, changedFiles) {
     if (!relative || ['deployment.json', 'data/news-live.json'].includes(relative)) continue;
     const exported = path.join(rootDir, '_site', relative);
     const source = path.join(rootDir, relative);
+    const minifiedPublicAsset = /^(?:dist\/.*\.js|style\.css|article\.css)$/i.test(relative);
     const isPublic = fs.existsSync(exported)
+      || minifiedPublicAsset
       || relative.startsWith('admin/')
       || isArticlePath(relative)
       || isNewsPath(relative)
@@ -330,7 +332,18 @@ function deploymentVerificationTargets(rootDir, changedFiles) {
       targets.set(relative, { path: relative, mode: 'reachable' });
       continue;
     }
-    const local = fs.existsSync(exported) ? exported : source;
+    let local = fs.existsSync(exported) ? exported : source;
+    // Hostinger wdraża pliki źródłowe; te pliki eksport dodatkowo minifikuje.
+    if (minifiedPublicAsset) {
+      if (!fs.existsSync(source)) throw new Error(`${relative}: brak pliku źródłowego wdrażanego na serwer.`);
+      if (!(changedFiles || []).includes(relative)) {
+        const committed = spawnSync('git', ['show', `HEAD:${relative}`], { cwd: rootDir, encoding: null, maxBuffer: 20 * 1024 * 1024 });
+        if (committed.status !== 0 || !Buffer.from(committed.stdout).equals(fs.readFileSync(source))) {
+          throw new Error(`${relative}: wersja źródłowa jest zmieniona poza zakresem wydania.`);
+        }
+      }
+      local = source;
+    }
     targets.set(relative, { path: relative, mode: 'sha256', sha256: sha256(fs.readFileSync(local)) });
   }
   return [...targets.values()].sort((left, right) => left.path.localeCompare(right.path, 'pl'));

@@ -421,6 +421,65 @@ test('chroniony szablon zachowuje ochronę także ze starym markerem', () => {
   } finally { disposeTempWorkspace(root, { status: 'COMPLETED' }); }
 });
 
+test('cel live dla dist porównuje dokładnie plik wdrażany z katalogu źródłowego', () => {
+  const root = createManagedTempDir({ prefix: 'fitpo50-dist-live-', type: 'dist-live-test', projectRoot: ROOT });
+  try {
+    git(root, 'init', '-q');
+    git(root, 'config', 'user.name', 'Fixture');
+    git(root, 'config', 'user.email', 'fixture@example.test');
+    fs.mkdirSync(path.join(root, 'dist'), { recursive: true });
+    fs.mkdirSync(path.join(root, '_site/dist'), { recursive: true });
+    fs.writeFileSync(path.join(root, 'dist/app.js'), 'source script');
+    fs.writeFileSync(path.join(root, '_site/dist/app.js'), 'export script');
+    git(root, 'add', '--', 'dist/app.js', '_site/dist/app.js');
+    git(root, 'commit', '-qm', 'fixture');
+    const target = deploymentVerificationTargets(root, ['_site/dist/app.js'])[0];
+    const expected = require('node:crypto').createHash('sha256').update('source script').digest('hex');
+    assert.deepEqual(target, { path: 'dist/app.js', mode: 'sha256', sha256: expected });
+    const marker = { release_id: 'dist-test', verification_targets: [target] };
+    const baseUrl = 'https://fitpo50.pl';
+    const responses = new Map([
+      [`${baseUrl}/deployment.json`, { status: 200, body: Buffer.from(`${JSON.stringify(marker, null, 2)}\n`) }],
+      [`${baseUrl}/dist/app.js`, { status: 200, body: Buffer.from('export script') }],
+    ]);
+    const check = () => verifyTargetedRelease({ expectedCommit: 'abc', remoteCommit: 'abc', marker, responses, baseUrl }).status;
+    assert.equal(check(), 'DEPLOYED');
+    responses.set(`${baseUrl}/dist/app.js`, { status: 200, body: Buffer.from('source script') });
+    assert.equal(check(), 'LIVE_DEPLOYED_AND_VALIDATED');
+    fs.writeFileSync(path.join(root, 'dist/app.js'), 'uncommitted source');
+    assert.throws(() => deploymentVerificationTargets(root, ['_site/dist/app.js']), /dist\/app.js.*poza zakresem/);
+    const changed = deploymentVerificationTargets(root, ['dist/app.js', '_site/dist/app.js'])[0];
+    assert.equal(changed.sha256, require('node:crypto').createHash('sha256').update('uncommitted source').digest('hex'));
+  } finally { disposeTempWorkspace(root, { status: 'COMPLETED' }); }
+});
+
+test('cele live CSS odpowiadają źródłu, a zmiany poza wydaniem blokują marker', () => {
+  const root = createManagedTempDir({ prefix: 'fitpo50-css-live-', type: 'css-live-test', projectRoot: ROOT });
+  try {
+    git(root, 'init', '-q');
+    git(root, 'config', 'user.name', 'Fixture');
+    git(root, 'config', 'user.email', 'fixture@example.test');
+    fs.mkdirSync(path.join(root, '_site'), { recursive: true });
+    for (const file of ['style.css', 'article.css']) {
+      fs.writeFileSync(path.join(root, file), `${file} source`);
+      fs.writeFileSync(path.join(root, '_site', file), `${file} exported`);
+    }
+    git(root, 'add', '--', 'style.css', 'article.css', '_site/style.css', '_site/article.css');
+    git(root, 'commit', '-qm', 'fixture');
+    for (const file of ['style.css', 'article.css']) {
+      const target = deploymentVerificationTargets(root, [`_site/${file}`])[0];
+      assert.equal(target.sha256, require('node:crypto').createHash('sha256').update(`${file} source`).digest('hex'));
+      fs.writeFileSync(path.join(root, file), 'uncommitted source');
+      assert.throws(() => deploymentVerificationTargets(root, [`_site/${file}`]), /poza zakresem/);
+      assert.equal(deploymentVerificationTargets(root, [file, `_site/${file}`])[0].sha256, require('node:crypto').createHash('sha256').update('uncommitted source').digest('hex'));
+      fs.unlinkSync(path.join(root, file));
+      assert.throws(() => deploymentVerificationTargets(root, [`_site/${file}`]), /brak pliku źródłowego/);
+      fs.unlinkSync(path.join(root, '_site', file));
+      assert.deepEqual(deploymentVerificationTargets(root, [file, `_site/${file}`]), [{ path: file, mode: 'absent' }]);
+    }
+  } finally { disposeTempWorkspace(root, { status: 'COMPLETED' }); }
+});
+
 test('pula live ogranicza równoległość do ośmiu i wykonuje każde zadanie', async () => {
   let active = 0;
   let peak = 0;
