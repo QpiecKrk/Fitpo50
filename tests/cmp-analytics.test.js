@@ -3,6 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { chromium } = require('playwright');
+const { minify } = require('terser');
 const { withChromium } = require('../scripts/lib/playwright-lifecycle');
 const { createManagedTempDir, disposeTempWorkspace } = require('../scripts/lib/temp-workspace');
 
@@ -18,8 +19,10 @@ test('CMP: zgoda kontroluje Google i pojedynczy page_view', async () => {
   assert.ok(googleScript.length > 1000, 'Pobrany gtag.js jest pusty lub niekompletny');
   process.env.FITPO50_GTAG_TEST_SCRIPT = path.join(dir, 'gtag.js');
   fs.writeFileSync(process.env.FITPO50_GTAG_TEST_SCRIPT, googleScript);
-  assert.deepEqual(fs.readFileSync(path.join(root, 'dist/cmp.js')), fs.readFileSync(path.join(root, '_site/dist/cmp.js')), 'Parytet CMP');
-  assert.ok(fs.statSync(path.join(root, '_site/dist/cmp.js')).mtimeMs + 1 >= fs.statSync(path.join(root, 'dist/cmp.js')).mtimeMs, 'Świeżość CMP');
+  const source = fs.readFileSync(path.join(root, 'dist/cmp.js'), 'utf8');
+  const exported = fs.readFileSync(path.join(root, '_site/dist/cmp.js'), 'utf8');
+  const expected = await minify(source, { compress: true, mangle: true });
+  assert.equal(exported.trimEnd(), expected.code, 'Parytet zminimalizowanego CMP');
   await withChromium(chromium, async (browser) => {
     for (const file of pages) for (const scenario of ['brak', 'odrzucam', 'nowa', 'wczesniejsza', ...(file === 'index.html' ? ['tylko-analityka', 'tylko-marketing'] : [])]) {
       const context = await browser.newContext();
@@ -28,7 +31,7 @@ test('CMP: zgoda kontroluje Google i pojedynczy page_view', async () => {
         const request = route.request();
         const url = new URL(request.url());
         if (url.hostname === 'fitpo50.test') {
-          const local = path.resolve(root, `.${decodeURIComponent(url.pathname)}`);
+          const local = path.resolve(root, url.pathname === '/dist/cmp.js' ? '_site/dist/cmp.js' : `.${decodeURIComponent(url.pathname)}`);
           if (!local.startsWith(`${root}${path.sep}`) || !fs.existsSync(local) || !fs.statSync(local).isFile()) return route.abort();
           const type = local.endsWith('.html') ? 'text/html' : local.endsWith('.js') ? 'application/javascript' : local.endsWith('.css') ? 'text/css' : 'application/octet-stream';
           return route.fulfill({ status: 200, contentType: type, body: fs.readFileSync(local) });

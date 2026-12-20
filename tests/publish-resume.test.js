@@ -52,7 +52,7 @@ async function fixture(callback, { publicChange = false } = {}) {
         const marker = {
           version: 4, release_id: 'fixture-release', prepared_from_head: git('rev-parse', 'HEAD').trim(),
           release_files: releaseFiles,
-          release_file_hashes: Object.fromEntries(files.map((file) => [file, hash(fs.readFileSync(path.join(root, file)))])),
+          release_file_hashes: Object.fromEntries(releaseFiles.filter((file) => !MARKERS.includes(file)).map((file) => [file, hash(fs.readFileSync(path.join(root, file)))])),
           change_scope: publicChange ? ['articles'] : ['docs'],
           verification_targets: publicChange ? [{ path: 'test.html', mode: 'sha256', sha256: hash(html) }] : [],
           articles: publicChange ? [{ slug: 'test', url: 'https://fitpo50.pl/test.html' }] : [],
@@ -67,6 +67,83 @@ async function fixture(callback, { publicChange = false } = {}) {
   try { return await callback({ root, base, files, write, git, calls, options, count, asks: () => askCount, setRemote: (sha) => { remote = sha; } }); }
   finally { disposeTempWorkspace(root, { status: 'COMPLETED' }); }
 }
+
+test('wznowienie: zatrzymane wydanie można bezpiecznie przygotować ponownie z dodatkową poprawką', () => fixture(async ({ root, options, write, git, count }) => {
+  const executor = options.run;
+  let fail = true;
+  options.run = (command, args) => {
+    if (command === 'git' && args[0] === 'push' && fail) { fail = false; throw Object.assign(new Error('hook stopped'), { exitCode: 1 }); }
+    return executor(command, args);
+  };
+  await assert.rejects(main(options), /hook stopped/);
+  write('docs/repair.md', 'naprawa');
+  const next = { ...options, argv: ['--replace-failed-release', '--task-files-json', JSON.stringify(['README.md', 'docs/repair.md'])] };
+  const result = await main(next);
+  assert.equal(result.status, 'PUSHED_NO_PUBLIC_CHANGES');
+  assert.equal(git('show', 'HEAD:docs/repair.md'), 'naprawa');
+  assert.equal(count('commit'), 2);
+}));
+
+test('wznowienie: zmiana GitHuba blokuje poprawianie zatrzymanego wydania', () => fixture(async ({ options, write, git, setRemote }) => {
+  const executor = options.run;
+  options.run = (command, args) => {
+    if (command === 'git' && args[0] === 'push') throw Object.assign(new Error('hook stopped'), { exitCode: 1 });
+    return executor(command, args);
+  };
+  await assert.rejects(main(options), /hook stopped/);
+  const head = git('rev-parse', 'HEAD').trim();
+  setRemote(head);
+  write('docs/repair.md', 'naprawa');
+  await assert.rejects(main({ ...options, argv: ['--replace-failed-release', '--task-files-json', JSON.stringify(['README.md', 'docs/repair.md'])] }), /GitHub zmienił się/);
+  assert.equal(git('rev-parse', 'HEAD').trim(), head);
+}));
+
+test('wznowienie: przerwanie po zmianie HEAD pozwala bezpiecznie kontynuować', () => fixture(async ({ options, write, git, count }) => {
+  const executor = options.run;
+  let failPush = true;
+  let interrupt = true;
+  options.run = (command, args) => {
+    if (command === 'git' && args[0] === 'push' && failPush) { failPush = false; throw Object.assign(new Error('hook stopped'), { exitCode: 1 }); }
+    const result = executor(command, args);
+    if (command === 'git' && args[0] === 'reset' && interrupt) { interrupt = false; throw new Error('przerwanie po zmianie HEAD'); }
+    return result;
+  };
+  await assert.rejects(main(options), /hook stopped/);
+  write('docs/repair.md', 'naprawa');
+  const next = { ...options, argv: ['--replace-failed-release', '--task-files-json', JSON.stringify(['README.md', 'docs/repair.md'])] };
+  await assert.rejects(main(next), /przerwanie po zmianie HEAD/);
+  assert.equal((await main(next)).status, 'PUSHED_NO_PUBLIC_CHANGES');
+  assert.equal(git('show', 'HEAD:docs/repair.md'), 'naprawa');
+  assert.equal(count('commit'), 2);
+}));
+
+test('wznowienie: zmiana podczas zgody nie jest publikowana', () => fixture(async ({ options, write, git }) => {
+  const executor = options.run;
+  options.run = (command, args) => {
+    if (command === 'git' && args[0] === 'push') throw Object.assign(new Error('hook stopped'), { exitCode: 1 });
+    return executor(command, args);
+  };
+  await assert.rejects(main(options), /hook stopped/);
+  const head = git('rev-parse', 'HEAD').trim();
+  write('docs/repair.md', 'przed');
+  await assert.rejects(main({ ...options, ask: async () => { write('docs/repair.md', 'po'); return true; }, argv: ['--replace-failed-release', '--task-files-json', JSON.stringify(['README.md', 'docs/repair.md'])] }), /Pliki zmieniły się podczas oczekiwania/);
+  assert.equal(git('rev-parse', 'HEAD').trim(), head);
+}));
+
+test('wznowienie: obce pliki w indeksie blokują zmianę wydania', () => fixture(async ({ options, write, git }) => {
+  const executor = options.run;
+  options.run = (command, args) => {
+    if (command === 'git' && args[0] === 'push') throw Object.assign(new Error('hook stopped'), { exitCode: 1 });
+    return executor(command, args);
+  };
+  await assert.rejects(main(options), /hook stopped/);
+  const head = git('rev-parse', 'HEAD').trim();
+  write('docs/inne.md', 'inne');
+  git('add', '--', 'docs/inne.md');
+  await assert.rejects(main({ ...options, argv: ['--replace-failed-release', '--task-files-json', JSON.stringify(['README.md'])] }), /Indeks nie jest pusty/);
+  assert.equal(git('rev-parse', 'HEAD').trim(), head);
+  assert.match(git('diff', '--cached', '--name-only'), /docs\/inne.md/);
+}));
 
 test('wznowienie: zatrzymany commit zachowuje zgodę i marker; dokumentacja nie czeka na CDN', () => fixture(async ({ options, count, asks, calls }) => {
   const executor = options.run;

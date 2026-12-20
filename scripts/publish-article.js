@@ -419,19 +419,53 @@ async function publishTask(options = {}) {
   };
   (options.recover || recoverInterruptedTransactions)(root);
   let state = readPublicationState(root);
-  const initial = statusEntries(runCommand('git', ['status', '--short', '-z', '--untracked-files=all'], { capture: true }).stdout);
   const argv = options.argv || process.argv.slice(2);
   const directory = argv[0] && !argv[0].startsWith('--') ? argv[0] : '';
   // Listę powiązanego kodu ustala agent; położenie w scripts/tests/docs nie jest zgodą.
   const taskIndex = argv.indexOf('--task-files-json');
-  const related = taskIndex >= 0 ? selectedFiles(['--files-json', argv[taskIndex + 1]], {}) : [];
+  let related = taskIndex >= 0 ? selectedFiles(['--files-json', argv[taskIndex + 1]], {}) : [];
+  if (git('branch', '--show-current') !== 'main') throw new Error('Publikuj wymaga gałęzi main. Nie zmieniam gałęzi automatycznie.');
+  if (argv.includes('--replace-failed-release') && state?.status !== 'REPLACE_STARTING') {
+    if (state?.status !== 'PUSH_FAILED' || !state.commit || !Number.isInteger(state.push?.exit_code) || state.push.exit_code === 0) throw new Error('Można poprawić wyłącznie wydanie z potwierdzonym błędem wysyłki.');
+    if (state.push.pid && (options.isProcessAlive || isProcessAlive)(state.push.pid)) throw new Error('Proces wysyłki nadal działa.');
+    if (git('rev-parse', 'HEAD') !== state.commit) throw new Error('HEAD nie odpowiada zatrzymanemu wydaniu.');
+    const parent = git('rev-parse', 'HEAD^');
+    if (remoteHead() !== parent) throw new Error('GitHub zmienił się lub przyjął wydanie; nie zmieniam lokalnej historii.');
+    if (gitPaths(git('diff', '--cached', '--name-only', '--no-renames', '-z')).length) throw new Error('Indeks nie jest pusty; nie zmieniam wydania.');
+    const committed = gitPaths(git('diff', '--name-only', '--no-renames', '-z', parent, state.commit)).sort();
+    if (JSON.stringify(committed) !== JSON.stringify([...state.files].sort())) throw new Error('Commit nie odpowiada zakresowi zatrzymanego wydania.');
+    assertReleaseFiles(state.marker, state.files, (file) => hashAtCommit(state.commit, file));
+    const files = [...new Set([...(state.task_files || []), ...related])].sort();
+    const entries = statusEntries(runCommand('git', ['status', '--short', '-z', '--untracked-files=all'], { capture: true }).stdout);
+    taskCommitFiles(entries, [], files.filter((file) => entries.some((entry) => entry.file === file)));
+    assertResolvedScope(classifyChangedFiles(files));
+    assertReleaseFiles(state.marker, state.files, (file) => localHashes(root, [file])[file]);
+    const hashes = localHashes(root, files);
+    if (!await (options.ask || askToPublish)()) return state;
+    if (JSON.stringify(localHashes(root, files)) !== JSON.stringify(hashes)) throw new Error('Pliki zmieniły się podczas oczekiwania na zgodę.');
+    savePublicationState(root, state, { status: 'REPLACE_STARTING', replacement: { parent, old_commit: state.commit, files, hashes } });
+  }
+  if (state?.status === 'REPLACE_STARTING') {
+    const replacement = state.replacement;
+    if (!replacement || remoteHead() !== replacement.parent) throw new Error('Nie można potwierdzić podstawy poprawianego wydania.');
+    if (JSON.stringify(localHashes(root, replacement.files)) !== JSON.stringify(replacement.hashes)) throw new Error('Pliki zmieniły się podczas poprawiania wydania.');
+    const current = git('rev-parse', 'HEAD');
+    if (current === replacement.old_commit) {
+      if (gitPaths(git('diff', '--cached', '--name-only', '--no-renames', '-z')).length) throw new Error('Indeks nie jest pusty; nie zmieniam wydania.');
+      runCommand('git', ['reset', '--soft', replacement.parent]);
+    } else if (current !== replacement.parent) throw new Error('HEAD zmienił się podczas poprawiania wydania.');
+    const staged = gitPaths(git('diff', '--cached', '--name-only', '--no-renames', '-z')).sort();
+    if (JSON.stringify(staged) !== JSON.stringify([...state.files].sort())) throw new Error('Indeks nie odpowiada zatrzymanemu wydaniu.');
+    related = replacement.files;
+    savePublicationState(root, state, { status: 'LOCAL_PREPARATION', commit: '', push: null, marker: null, files: [], task_files: related, head_before_commit: replacement.parent, approved: true, approved_hashes: replacement.hashes, replacement: null });
+  }
+  const initial = statusEntries(runCommand('git', ['status', '--short', '-z', '--untracked-files=all'], { capture: true }).stdout);
   let source = directory ? findArticleJson(directory) : '';
   const sourceHash = source ? packageIdentity(source, path.dirname(source), JSON.parse(fs.readFileSync(source, 'utf8'))).hash : '';
   let slug = source ? String(JSON.parse(fs.readFileSync(source, 'utf8')).slug || path.basename(source, '.fitpo50.json')).trim()
     : taskSlugFromEntries(taskIndex >= 0 ? initial.filter((entry) => related.includes(entry.file)) : initial);
   if (slug && !/^[a-z0-9][a-z0-9-]*$/.test(slug)) throw new Error(`Nieprawidłowy slug: ${slug}`);
   const head = git('rev-parse', 'HEAD');
-  if (git('branch', '--show-current') !== 'main') throw new Error('Publikuj wymaga gałęzi main. Nie zmieniam gałęzi automatycznie.');
   const requestedTaskDiffers = state && (
     related.some((file) => !(state.task_files || []).includes(file))
     || (source && (
