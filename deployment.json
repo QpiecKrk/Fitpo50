@@ -1,39 +1,157 @@
 {
   "version": 4,
-  "release_id": "4e5fcaa6-8bff-4fd6-8bcf-5733da106e30",
-  "prepared_at": "2026-12-22T07:10:58+01:00",
-  "prepared_from_head": "24e7dd68ff632f94b928dd0b4da29b3901527937",
-  "publication_state_sha256": "5b31637e33378f6662afea8f87ee99ecc016a173b0e4a36c57fc112f7dd322b7",
-  "public_fingerprint_sha256": "2fd2bebf0456afb57779dde9ca3ef465f7ba33b651a9676e043e72550850465e",
+  "release_id": "1f8768bb-60b4-4797-9070-668e778bf17d",
+  "prepared_at": "2026-12-22T13:53:00+01:00",
+  "prepared_from_head": "c34df90398678bb32210f0c1ad47a11b5c100b63",
+  "publication_state_sha256": "3adcedd065d735535e33e175d401a6822872696b0ea8bd4c364e984e2b8e6db3",
+  "public_fingerprint_sha256": "d13123930503177e06b3b8c206b2ec106fdd0ea4e2640de9dba8a42d6674ac71",
   "release_files": [
-    "_site/ciekawe.html",
+    "_site/assets/data/search-index.json",
+    "_site/assets/pdf/test-galleri-po-50.pdf",
+    "_site/assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.avif",
+    "_site/assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.jpg",
+    "_site/assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.webp",
+    "_site/assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.avif",
+    "_site/assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.jpg",
+    "_site/assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.webp",
+    "_site/assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.avif",
+    "_site/assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.jpg",
+    "_site/assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.webp",
+    "_site/assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.avif",
+    "_site/assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.jpg",
+    "_site/assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.webp",
+    "_site/assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.avif",
+    "_site/assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.jpg",
+    "_site/assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.webp",
+    "_site/assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.avif",
+    "_site/assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.jpg",
+    "_site/assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.webp",
+    "_site/assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.avif",
+    "_site/assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.jpg",
+    "_site/assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.webp",
+    "_site/data/crosslink-suggestions/test-galleri-po-50.json",
     "_site/deployment.json",
-    "_site/jedzenie.html",
+    "_site/index.html",
+    "_site/llms-full.txt",
+    "_site/llms.txt",
+    "_site/porady.html",
+    "_site/sitemap.xml",
+    "_site/test-galleri-po-50.html",
     "_site/zdrowie.html",
-    "ciekawe.html",
+    "assets/data/search-index.json",
+    "assets/pdf/test-galleri-po-50.pdf",
+    "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.avif",
+    "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.jpg",
+    "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.webp",
+    "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.avif",
+    "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.jpg",
+    "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.webp",
+    "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.avif",
+    "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.jpg",
+    "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.webp",
+    "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.avif",
+    "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.jpg",
+    "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.webp",
+    "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.avif",
+    "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.jpg",
+    "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.webp",
+    "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.avif",
+    "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.jpg",
+    "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.webp",
+    "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.avif",
+    "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.jpg",
+    "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.webp",
+    "data/crosslink-suggestions/test-galleri-po-50.json",
+    "data/reports/article-preview/test-galleri-po-50.json",
+    "data/reports/article-preview/test-galleri-po-50.md",
+    "data/reports/article-publications/test-galleri-po-50.json",
+    "data/reports/gsc-after-publication-queue.json",
+    "data/reports/gsc-after-publication-queue.txt",
+    "data/reports/published-articles-log.json",
     "deployment.json",
     "docs/command-registry.md",
-    "jedzenie.html",
-    "scripts/cwv-performance-budget.js",
-    "scripts/lib/change-scope.js",
-    "tests/cwv-performance-budget.test.js",
-    "tests/fixtures/change-scope-unmapped-baseline.json",
-    "tests/rusz-sie-layout.test.js",
+    "index.html",
+    "llms-full.txt",
+    "llms.txt",
+    "porady.html",
+    "scripts/publish-article.js",
+    "sitemap.xml",
+    "test-galleri-po-50.html",
+    "tests/publish-resume.test.js",
     "zdrowie.html"
   ],
   "release_file_hashes": {
-    "_site/ciekawe.html": "f339013e5d81bc4cf95d0db7e80747016909acc0b29ce434a3db3bd9254d9298",
-    "_site/jedzenie.html": "1c2ea535dc31d39f5929861ce8915ff6fafaa0445779eaddfdede6ac5cc296ea",
-    "_site/zdrowie.html": "5d8c8b2df9130579ec7d08755b8058673ca26ba0352ddcd8300353cf41881066",
-    "ciekawe.html": "f339013e5d81bc4cf95d0db7e80747016909acc0b29ce434a3db3bd9254d9298",
-    "docs/command-registry.md": "f174dd0903dc9b73371bb0716501f64a389c50e7da88d6db55243005dafa9bb0",
-    "jedzenie.html": "1c2ea535dc31d39f5929861ce8915ff6fafaa0445779eaddfdede6ac5cc296ea",
-    "scripts/cwv-performance-budget.js": "fa40abf80cc9522be3708003cb9ae6ad502991ad6b62456dcf0f3a0cbfa5b6de",
-    "scripts/lib/change-scope.js": "858bd854b0bc216be827cc4014a3628bca47a855e5a5901b376b8b9a7182a49c",
-    "tests/cwv-performance-budget.test.js": "fb2cf69ef69e53a09dea300d0ff460d4d33266fb14344112feb156adc4e8c2b8",
-    "tests/fixtures/change-scope-unmapped-baseline.json": "f7e85112ffd3b3dff367d59ced5a5b7845ab135abf9c218af8762db4128a8857",
-    "tests/rusz-sie-layout.test.js": "3a78ae24f71647958b43c1030d9165d32e3b554316fe97d4df20c01573d4e5f9",
-    "zdrowie.html": "5d8c8b2df9130579ec7d08755b8058673ca26ba0352ddcd8300353cf41881066"
+    "_site/assets/data/search-index.json": "c27ba1cefbb24c0146f99c858e2431c68eb456ef45798dade257b31486b8c2a2",
+    "_site/assets/pdf/test-galleri-po-50.pdf": "ff2abcdd23f133a1fb25d46459cc99d8e7c716ee1185f2182551e69040b34993",
+    "_site/assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.avif": "9bb50b76c2d300f1e07b12c1f7cef646191feb023b113cb73800a8329ba74127",
+    "_site/assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.jpg": "c0d7fb39c93ac64edb16f8d7f802e9bf257a9fd436ec74e64a5f3949b281c9fb",
+    "_site/assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.webp": "6bdf9449b2497cbe8231ac510fd31393113e2fd3a28b0d69cd7aae9dba7105f2",
+    "_site/assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.avif": "eb8f075f6195c6f41db367007cf8dc55671cf8e85e6881bddaee2f88e4c6dba4",
+    "_site/assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.jpg": "cb1c4e187008eaa36a3d03be8ac304fdeda204a6761ad416fbce67cafebdc8e9",
+    "_site/assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.webp": "4a0924695559ddb9a7764fb8b64e95106972abcda2048a36728598f6ff030250",
+    "_site/assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.avif": "a5b9431dacc63853b207570e209265fda977725378a5916ffd154ae62634aaad",
+    "_site/assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.jpg": "1dd1bed681dd7c516f266d5fd082480e97e912090f3b6ff04df5e347801d08d6",
+    "_site/assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.webp": "64ddfd6083aafa133b198453f13814c36196bec78e062978cc884022027a0bfe",
+    "_site/assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.avif": "e03191f0b4fa308e91a07c7db3efdf98e40e23b39684ae5767dc13a8e6c4b4cc",
+    "_site/assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.jpg": "395814e9b081cf54b974c60c0efd1fa090c991dba6ff02f36d2139e4f8706b64",
+    "_site/assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.webp": "34f28db3f3d68744886249496cba7d0d6d06ef1dceed0bf890cf83bfa7fb29ba",
+    "_site/assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.avif": "5812823c9e479b4646093764d46e52a855b9ec54c19218d84516e49edd4fe174",
+    "_site/assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.jpg": "78a504ed3359e34b288efba315431e57dce430a99b63a6d49472c90355e114c4",
+    "_site/assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.webp": "7526260ae35a8011db14ca739fe25f645c72639e04cac54b284cca1514e299bd",
+    "_site/assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.avif": "fd35f9452ca8069d2743a257830adb9d6502c8d609d9d8656444059901130f21",
+    "_site/assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.jpg": "311d907fbb8c7367791a9495f6c119c329d90b40969d4b35d1a3c65fc56b5fd4",
+    "_site/assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.webp": "2d53d43b248b8f36e2d9d17419d21971a730d1f71b3bdc350af3e37edb0c7e2c",
+    "_site/assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.avif": "2d7779479ced3cbeb5df73e5e56df189b50b3f75be28d2cee7075ec2f4cd318f",
+    "_site/assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.jpg": "4600558db2d8ee848541c04fb1dc85a6dd8f52890b65f30aad71dca2387bbd80",
+    "_site/assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.webp": "bfc2784eadffb626e42f1c538206200d79bdeefcfbdf9550fc76e75e00fd0322",
+    "_site/data/crosslink-suggestions/test-galleri-po-50.json": "3cb8f33ef34231fef9fcb878043aaf9537a6514e26f7e868f25ec68e4f91216e",
+    "_site/index.html": "e475fa5be847e98f76044b0f79a56fb48ba50d6253e7b1ffb1d7476cc35046c1",
+    "_site/llms-full.txt": "bfac67e379d34882401eadc7321694203a9881b1c1c0081e203b38f5d6ae7451",
+    "_site/llms.txt": "4dc2a6390fdafbfef1685f8637d8713b0933a91e1feebd307cdac39afb4c2de5",
+    "_site/porady.html": "aedf75600b90aa57aab421163687ca011c4098959f60e1722944c29638ef1868",
+    "_site/sitemap.xml": "a5762a24ff66017e1c86e200db05774ea18eb8f711a7bc5d6d5046c791fb8b3b",
+    "_site/test-galleri-po-50.html": "2f6cbdbedef59ef9f0b7612bece7061a00242283bd6ab62ef7f8f9897fdc7d26",
+    "_site/zdrowie.html": "d139431659275f9af0ffb0efcb5b96f9c2772dcf2492cc2b510f34ca3e710d61",
+    "assets/data/search-index.json": "c27ba1cefbb24c0146f99c858e2431c68eb456ef45798dade257b31486b8c2a2",
+    "assets/pdf/test-galleri-po-50.pdf": "ff2abcdd23f133a1fb25d46459cc99d8e7c716ee1185f2182551e69040b34993",
+    "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.avif": "9bb50b76c2d300f1e07b12c1f7cef646191feb023b113cb73800a8329ba74127",
+    "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.jpg": "c0d7fb39c93ac64edb16f8d7f802e9bf257a9fd436ec74e64a5f3949b281c9fb",
+    "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.webp": "6bdf9449b2497cbe8231ac510fd31393113e2fd3a28b0d69cd7aae9dba7105f2",
+    "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.avif": "eb8f075f6195c6f41db367007cf8dc55671cf8e85e6881bddaee2f88e4c6dba4",
+    "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.jpg": "cb1c4e187008eaa36a3d03be8ac304fdeda204a6761ad416fbce67cafebdc8e9",
+    "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.webp": "4a0924695559ddb9a7764fb8b64e95106972abcda2048a36728598f6ff030250",
+    "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.avif": "a5b9431dacc63853b207570e209265fda977725378a5916ffd154ae62634aaad",
+    "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.jpg": "1dd1bed681dd7c516f266d5fd082480e97e912090f3b6ff04df5e347801d08d6",
+    "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.webp": "64ddfd6083aafa133b198453f13814c36196bec78e062978cc884022027a0bfe",
+    "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.avif": "e03191f0b4fa308e91a07c7db3efdf98e40e23b39684ae5767dc13a8e6c4b4cc",
+    "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.jpg": "395814e9b081cf54b974c60c0efd1fa090c991dba6ff02f36d2139e4f8706b64",
+    "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.webp": "34f28db3f3d68744886249496cba7d0d6d06ef1dceed0bf890cf83bfa7fb29ba",
+    "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.avif": "5812823c9e479b4646093764d46e52a855b9ec54c19218d84516e49edd4fe174",
+    "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.jpg": "78a504ed3359e34b288efba315431e57dce430a99b63a6d49472c90355e114c4",
+    "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.webp": "7526260ae35a8011db14ca739fe25f645c72639e04cac54b284cca1514e299bd",
+    "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.avif": "fd35f9452ca8069d2743a257830adb9d6502c8d609d9d8656444059901130f21",
+    "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.jpg": "311d907fbb8c7367791a9495f6c119c329d90b40969d4b35d1a3c65fc56b5fd4",
+    "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.webp": "2d53d43b248b8f36e2d9d17419d21971a730d1f71b3bdc350af3e37edb0c7e2c",
+    "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.avif": "2d7779479ced3cbeb5df73e5e56df189b50b3f75be28d2cee7075ec2f4cd318f",
+    "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.jpg": "4600558db2d8ee848541c04fb1dc85a6dd8f52890b65f30aad71dca2387bbd80",
+    "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.webp": "bfc2784eadffb626e42f1c538206200d79bdeefcfbdf9550fc76e75e00fd0322",
+    "data/crosslink-suggestions/test-galleri-po-50.json": "3cb8f33ef34231fef9fcb878043aaf9537a6514e26f7e868f25ec68e4f91216e",
+    "data/reports/article-preview/test-galleri-po-50.json": "1213c3774fa2aae00fa90e8afb4d8f0fd4afb52601f66da688b4919340391c44",
+    "data/reports/article-preview/test-galleri-po-50.md": "7eee85273d0d87ad35c82f98d078f32ed86eef3621d769dfb00499bb42bd4fd9",
+    "data/reports/article-publications/test-galleri-po-50.json": "67a63bd1af881fd84be30e82d1d1d01a313e78ba93742c8a189f6612d49ba3ac",
+    "data/reports/gsc-after-publication-queue.json": "714129d27372cd58d682e3ee1ae5a3d360ab3dabdabe68f799bdaf86e5ee11f7",
+    "data/reports/gsc-after-publication-queue.txt": "2e9ea204562e44abe28f30487a95192017c8b8d9c327d146c074033466223688",
+    "data/reports/published-articles-log.json": "a7bee4a5048c0bef58205b10e1e390d4e704dda41ecb2a040a8656aabf2dbb8d",
+    "docs/command-registry.md": "1da9a86ac2e594a321609de4208177288bfd16de33f02b576dad1ce7b6fed49e",
+    "index.html": "e475fa5be847e98f76044b0f79a56fb48ba50d6253e7b1ffb1d7476cc35046c1",
+    "llms-full.txt": "bfac67e379d34882401eadc7321694203a9881b1c1c0081e203b38f5d6ae7451",
+    "llms.txt": "4dc2a6390fdafbfef1685f8637d8713b0933a91e1feebd307cdac39afb4c2de5",
+    "porady.html": "aedf75600b90aa57aab421163687ca011c4098959f60e1722944c29638ef1868",
+    "scripts/publish-article.js": "2cf34b95b9b3f151c3171f0b1e5bc2709a59ea59fd77c1654e6372d764a844ca",
+    "sitemap.xml": "a5762a24ff66017e1c86e200db05774ea18eb8f711a7bc5d6d5046c791fb8b3b",
+    "test-galleri-po-50.html": "2f6cbdbedef59ef9f0b7612bece7061a00242283bd6ab62ef7f8f9897fdc7d26",
+    "tests/publish-resume.test.js": "20748c9197e7ba7ee190caf8e24a20f758b0ba3acc6682a463958256e095defe",
+    "zdrowie.html": "d139431659275f9af0ffb0efcb5b96f9c2772dcf2492cc2b510f34ca3e710d61"
   },
   "change_scope": [
     "articles",
@@ -42,19 +160,158 @@
   ],
   "verification_targets": [
     {
-      "path": "ciekawe.html",
+      "path": "assets/data/search-index.json",
       "mode": "sha256",
-      "sha256": "f339013e5d81bc4cf95d0db7e80747016909acc0b29ce434a3db3bd9254d9298"
+      "sha256": "c27ba1cefbb24c0146f99c858e2431c68eb456ef45798dade257b31486b8c2a2"
     },
     {
-      "path": "jedzenie.html",
+      "path": "assets/pdf/test-galleri-po-50.pdf",
       "mode": "sha256",
-      "sha256": "1c2ea535dc31d39f5929861ce8915ff6fafaa0445779eaddfdede6ac5cc296ea"
+      "sha256": "ff2abcdd23f133a1fb25d46459cc99d8e7c716ee1185f2182551e69040b34993"
+    },
+    {
+      "path": "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.avif",
+      "mode": "sha256",
+      "sha256": "9bb50b76c2d300f1e07b12c1f7cef646191feb023b113cb73800a8329ba74127"
+    },
+    {
+      "path": "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.jpg",
+      "mode": "sha256",
+      "sha256": "c0d7fb39c93ac64edb16f8d7f802e9bf257a9fd436ec74e64a5f3949b281c9fb"
+    },
+    {
+      "path": "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.webp",
+      "mode": "sha256",
+      "sha256": "6bdf9449b2497cbe8231ac510fd31393113e2fd3a28b0d69cd7aae9dba7105f2"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.avif",
+      "mode": "sha256",
+      "sha256": "eb8f075f6195c6f41db367007cf8dc55671cf8e85e6881bddaee2f88e4c6dba4"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.jpg",
+      "mode": "sha256",
+      "sha256": "cb1c4e187008eaa36a3d03be8ac304fdeda204a6761ad416fbce67cafebdc8e9"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.webp",
+      "mode": "sha256",
+      "sha256": "4a0924695559ddb9a7764fb8b64e95106972abcda2048a36728598f6ff030250"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.avif",
+      "mode": "sha256",
+      "sha256": "a5b9431dacc63853b207570e209265fda977725378a5916ffd154ae62634aaad"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.jpg",
+      "mode": "sha256",
+      "sha256": "1dd1bed681dd7c516f266d5fd082480e97e912090f3b6ff04df5e347801d08d6"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.webp",
+      "mode": "sha256",
+      "sha256": "64ddfd6083aafa133b198453f13814c36196bec78e062978cc884022027a0bfe"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.avif",
+      "mode": "sha256",
+      "sha256": "e03191f0b4fa308e91a07c7db3efdf98e40e23b39684ae5767dc13a8e6c4b4cc"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.jpg",
+      "mode": "sha256",
+      "sha256": "395814e9b081cf54b974c60c0efd1fa090c991dba6ff02f36d2139e4f8706b64"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.webp",
+      "mode": "sha256",
+      "sha256": "34f28db3f3d68744886249496cba7d0d6d06ef1dceed0bf890cf83bfa7fb29ba"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.avif",
+      "mode": "sha256",
+      "sha256": "5812823c9e479b4646093764d46e52a855b9ec54c19218d84516e49edd4fe174"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.jpg",
+      "mode": "sha256",
+      "sha256": "78a504ed3359e34b288efba315431e57dce430a99b63a6d49472c90355e114c4"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.webp",
+      "mode": "sha256",
+      "sha256": "7526260ae35a8011db14ca739fe25f645c72639e04cac54b284cca1514e299bd"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.avif",
+      "mode": "sha256",
+      "sha256": "fd35f9452ca8069d2743a257830adb9d6502c8d609d9d8656444059901130f21"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.jpg",
+      "mode": "sha256",
+      "sha256": "311d907fbb8c7367791a9495f6c119c329d90b40969d4b35d1a3c65fc56b5fd4"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.webp",
+      "mode": "sha256",
+      "sha256": "2d53d43b248b8f36e2d9d17419d21971a730d1f71b3bdc350af3e37edb0c7e2c"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.avif",
+      "mode": "sha256",
+      "sha256": "2d7779479ced3cbeb5df73e5e56df189b50b3f75be28d2cee7075ec2f4cd318f"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.jpg",
+      "mode": "sha256",
+      "sha256": "4600558db2d8ee848541c04fb1dc85a6dd8f52890b65f30aad71dca2387bbd80"
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.webp",
+      "mode": "sha256",
+      "sha256": "bfc2784eadffb626e42f1c538206200d79bdeefcfbdf9550fc76e75e00fd0322"
+    },
+    {
+      "path": "data/crosslink-suggestions/test-galleri-po-50.json",
+      "mode": "reachable"
+    },
+    {
+      "path": "index.html",
+      "mode": "sha256",
+      "sha256": "e475fa5be847e98f76044b0f79a56fb48ba50d6253e7b1ffb1d7476cc35046c1"
+    },
+    {
+      "path": "llms-full.txt",
+      "mode": "sha256",
+      "sha256": "bfac67e379d34882401eadc7321694203a9881b1c1c0081e203b38f5d6ae7451"
+    },
+    {
+      "path": "llms.txt",
+      "mode": "sha256",
+      "sha256": "4dc2a6390fdafbfef1685f8637d8713b0933a91e1feebd307cdac39afb4c2de5"
+    },
+    {
+      "path": "porady.html",
+      "mode": "sha256",
+      "sha256": "aedf75600b90aa57aab421163687ca011c4098959f60e1722944c29638ef1868"
+    },
+    {
+      "path": "sitemap.xml",
+      "mode": "sha256",
+      "sha256": "a5762a24ff66017e1c86e200db05774ea18eb8f711a7bc5d6d5046c791fb8b3b"
+    },
+    {
+      "path": "test-galleri-po-50.html",
+      "mode": "sha256",
+      "sha256": "2f6cbdbedef59ef9f0b7612bece7061a00242283bd6ab62ef7f8f9897fdc7d26"
     },
     {
       "path": "zdrowie.html",
       "mode": "sha256",
-      "sha256": "5d8c8b2df9130579ec7d08755b8058673ca26ba0352ddcd8300353cf41881066"
+      "sha256": "d139431659275f9af0ffb0efcb5b96f9c2772dcf2492cc2b510f34ca3e710d61"
     }
   ],
   "news": {
@@ -197,5 +454,151 @@
       }
     ]
   },
-  "articles": []
+  "articles": [
+    {
+      "file": "test-galleri-po-50.html",
+      "slug": "test-galleri-po-50",
+      "url": "https://fitpo50.pl/test-galleri-po-50.html",
+      "date_modified": "2026-12-22T09:30:00+01:00",
+      "html_sha256": "2f6cbdbedef59ef9f0b7612bece7061a00242283bd6ab62ef7f8f9897fdc7d26",
+      "pdf_path": "assets/pdf/test-galleri-po-50.pdf",
+      "pdf_sha256": "ff2abcdd23f133a1fb25d46459cc99d8e7c716ee1185f2182551e69040b34993",
+      "images": [
+        {
+          "path": "assets/interleukina-6-hero-20260929.avif",
+          "sha256": "200b964c783947302197caa40d15d06d5cee57572ad381431bc2b806e4e7de95"
+        },
+        {
+          "path": "assets/interleukina-6-hero-20260929.jpg",
+          "sha256": "54cbde65e6b50391a565110af3ad4679793e8bb955c1c27fd952c7c406822cbc"
+        },
+        {
+          "path": "assets/interleukina-6-hero-20260929.webp",
+          "sha256": "ca626998ae12ebfdcbb7e4e4f455e2eb6bfa12e39800dc9114509403b7cf76b0"
+        },
+        {
+          "path": "assets/logo-fitpo50.png",
+          "sha256": "f7d2017595c8e5cc1d9a7a28dc38b388dc2d4c3038fb08e572db8855e623214d"
+        },
+        {
+          "path": "assets/logo.jpg",
+          "sha256": "7236c20e37e07cc287e8ac9b7e15b24f0062b6d632488b90186943d3bc4da9e7"
+        },
+        {
+          "path": "assets/lpa-para-50-plus-poranne-swiatlo-20260929.avif",
+          "sha256": "1e46ce458b15dcfed3e0ea0556b2562776d4b75f6a5518523d31e0ae7d4dfbe3"
+        },
+        {
+          "path": "assets/lpa-para-50-plus-poranne-swiatlo-20260929.jpg",
+          "sha256": "18ca4b14263445b4ea97b97d940ab90edff352acbed13fda9f0874e494dbd71a"
+        },
+        {
+          "path": "assets/lpa-para-50-plus-poranne-swiatlo-20260929.webp",
+          "sha256": "12e9f260df119d693ff9c8b478514f2dbedfb18dbf3432c626758b6c52d15e6e"
+        },
+        {
+          "path": "assets/sarkopenia-test-plan-hero.avif",
+          "sha256": "d7e2b2906750c9a1d1816d6633920e51bd10f71ede533e93cb6344a563aa7bf1"
+        },
+        {
+          "path": "assets/sarkopenia-test-plan-hero.jpg",
+          "sha256": "e0bc033ff287bc316692880811a24ecce03e9f9b0ffdc9edfaaeee0ef0046a93"
+        },
+        {
+          "path": "assets/sarkopenia-test-plan-hero.webp",
+          "sha256": "658df6c34893adac4705937dd21d55bab5a44be27515f245653406902b22fb0b"
+        },
+        {
+          "path": "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.avif",
+          "sha256": "9bb50b76c2d300f1e07b12c1f7cef646191feb023b113cb73800a8329ba74127"
+        },
+        {
+          "path": "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.jpg",
+          "sha256": "c0d7fb39c93ac64edb16f8d7f802e9bf257a9fd436ec74e64a5f3949b281c9fb"
+        },
+        {
+          "path": "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.webp",
+          "sha256": "6bdf9449b2497cbe8231ac510fd31393113e2fd3a28b0d69cd7aae9dba7105f2"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.avif",
+          "sha256": "eb8f075f6195c6f41db367007cf8dc55671cf8e85e6881bddaee2f88e4c6dba4"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.jpg",
+          "sha256": "cb1c4e187008eaa36a3d03be8ac304fdeda204a6761ad416fbce67cafebdc8e9"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.webp",
+          "sha256": "4a0924695559ddb9a7764fb8b64e95106972abcda2048a36728598f6ff030250"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.avif",
+          "sha256": "a5b9431dacc63853b207570e209265fda977725378a5916ffd154ae62634aaad"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.jpg",
+          "sha256": "1dd1bed681dd7c516f266d5fd082480e97e912090f3b6ff04df5e347801d08d6"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.webp",
+          "sha256": "64ddfd6083aafa133b198453f13814c36196bec78e062978cc884022027a0bfe"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.avif",
+          "sha256": "e03191f0b4fa308e91a07c7db3efdf98e40e23b39684ae5767dc13a8e6c4b4cc"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.jpg",
+          "sha256": "395814e9b081cf54b974c60c0efd1fa090c991dba6ff02f36d2139e4f8706b64"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.webp",
+          "sha256": "34f28db3f3d68744886249496cba7d0d6d06ef1dceed0bf890cf83bfa7fb29ba"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.avif",
+          "sha256": "5812823c9e479b4646093764d46e52a855b9ec54c19218d84516e49edd4fe174"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.jpg",
+          "sha256": "78a504ed3359e34b288efba315431e57dce430a99b63a6d49472c90355e114c4"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.webp",
+          "sha256": "7526260ae35a8011db14ca739fe25f645c72639e04cac54b284cca1514e299bd"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.avif",
+          "sha256": "fd35f9452ca8069d2743a257830adb9d6502c8d609d9d8656444059901130f21"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.jpg",
+          "sha256": "311d907fbb8c7367791a9495f6c119c329d90b40969d4b35d1a3c65fc56b5fd4"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.webp",
+          "sha256": "2d53d43b248b8f36e2d9d17419d21971a730d1f71b3bdc350af3e37edb0c7e2c"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.avif",
+          "sha256": "2d7779479ced3cbeb5df73e5e56df189b50b3f75be28d2cee7075ec2f4cd318f"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.jpg",
+          "sha256": "4600558db2d8ee848541c04fb1dc85a6dd8f52890b65f30aad71dca2387bbd80"
+        },
+        {
+          "path": "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.webp",
+          "sha256": "bfc2784eadffb626e42f1c538206200d79bdeefcfbdf9550fc76e75e00fd0322"
+        }
+      ],
+      "listing_paths": [
+        "index.html",
+        "porady.html",
+        "zdrowie.html",
+        "assets/data/search-index.json"
+      ]
+    }
+  ]
 }

@@ -68,6 +68,39 @@ async function fixture(callback, { publicChange = false } = {}) {
   finally { disposeTempWorkspace(root, { status: 'COMPLETED' }); }
 }
 
+test('publikacja uwzględnia wyłącznie ignorowane strony gotowego artykułu z manifestu', () => fixture(async ({ root, options, write, git, calls }) => {
+  const slug = 'test-zdrowia-po-50';
+  const html = '<!doctype html><title>Gotowy artykuł</title>';
+  write('.gitignore', 'test-*.html\n_site/test-*.html\n');
+  write(`${slug}.html`, html);
+  write(`_site/${slug}.html`, html);
+  write('test-obcy.html', 'nie publikować');
+  const manifest = `data/reports/article-publications/${slug}.json`;
+  write(manifest, JSON.stringify({ slug, status: 'PUBLISHED', files: [`${slug}.html`, `_site/${slug}.html`].map((file) => ({ path: file, action: 'CREATE', after_sha256: hash(html) })) }));
+  const next = { ...options, argv: ['--task-files-json', JSON.stringify([manifest])] };
+  await main(next);
+  assert.equal(git('show', `HEAD:${slug}.html`), html);
+  assert.equal(git('show', `HEAD:_site/${slug}.html`), html);
+  assert.equal(git('ls-files', 'test-obcy.html').trim(), '');
+  const forced = calls.find((call) => call[1] === 'add' && call.includes('-f'));
+  assert.ok(forced, 'tylko zatwierdzone strony pomijają regułę ignorowania');
+  assert.equal(forced.includes('test-obcy.html'), false);
+}));
+
+test('zmieniony ignorowany HTML artykułu blokuje publikację', () => fixture(async ({ options, write, git, count }) => {
+  const slug = 'test-wzroku-po-50';
+  write('.gitignore', 'test-*.html\n_site/test-*.html\n');
+  write(`${slug}.html`, 'zmieniono');
+  write(`_site/${slug}.html`, 'oryginał');
+  const manifest = `data/reports/article-publications/${slug}.json`;
+  write(manifest, JSON.stringify({ slug, status: 'PUBLISHED', files: [`${slug}.html`, `_site/${slug}.html`].map((file) => ({ path: file, action: 'CREATE', after_sha256: hash('oryginał') })) }));
+  const head = git('rev-parse', 'HEAD');
+  await assert.rejects(main({ ...options, argv: ['--task-files-json', JSON.stringify([manifest])] }), /nie odpowiada manifestowi/);
+  assert.equal(git('rev-parse', 'HEAD'), head);
+  assert.equal(count('push'), 0);
+  assert.equal(git('ls-files', `${slug}.html`).trim(), '');
+}));
+
 test('wznowienie: zatrzymane wydanie można bezpiecznie przygotować ponownie z dodatkową poprawką', () => fixture(async ({ root, options, write, git, count }) => {
   const executor = options.run;
   let fail = true;

@@ -1292,16 +1292,16 @@
 
       <section id="najnowszy-artykul" class="card sand latest-article" data-title="najnowszy artykul">
         <picture aria-hidden="true">
-          <source id="latestArticleImageAvifSource" srcset="./assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.avif" type="image/avif">
-          <source srcset="./assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.webp" type="image/webp">
-          <img class="latest-article__bg" id="latestArticleImage" src="./assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.webp" alt="" width="1200" height="654" loading="lazy" decoding="async" aria-hidden="true">
+          <source id="latestArticleImageAvifSource" srcset="./assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.avif" type="image/avif">
+          <source srcset="./assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.webp" type="image/webp">
+          <img class="latest-article__bg" id="latestArticleImage" src="./assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.webp" alt="" width="1200" height="654" loading="lazy" decoding="async" aria-hidden="true">
         </picture>
         <div class="card-body">
           <div class="latest-article__wrap">
             <span class="latest-article__eyebrow">Nowy artykuł</span>
-            <h4 class="latest-article__title" id="latestArticleTitle">Ciśnienie po 60: czy „tabela wiekowa” to mit? Próg 140/90</h4>
-            <p class="latest-article__excerpt" id="latestArticleExcerpt">Nie ma osobnej normy ciśnienia dla 60-, 70- czy 80-latka. Sprawdź, jaki próg podają wytyczne ESC, ESH i PTNT, skąd wzięły się tabele wiekowe i co zmienia wiek.</p>
-            <a class="latest-article__cta" id="latestArticleLink" href="cisnienie-po-60-tabela-wiekowa-mit.html">Przeczytaj pełny przewodnik →</a>
+            <h4 class="latest-article__title" id="latestArticleTitle">Test Galleri po 50: co wykrywa, cena, kiedy w Polsce i co na NFZ</h4>
+            <p class="latest-article__excerpt" id="latestArticleExcerpt">FDA zatwierdziła test krwi Galleri dla osób 50+. Sprawdź twarde liczby skuteczności (tabela na 1000 osób), cenę, termin w UE i co zrobić dziś na NFZ.</p>
+            <a class="latest-article__cta" id="latestArticleLink" href="test-galleri-po-50.html">Przeczytaj pełny przewodnik →</a>
           </div>
         </div>
       </section>
@@ -1644,10 +1644,10 @@
 
     async function loadLatestArticle() {
       const fallback = {
-        title: 'Ciśnienie po 60: czy „tabela wiekowa” to mit? Próg 140/90',
-        excerpt: 'Nie ma osobnej normy ciśnienia dla 60-, 70- czy 80-latka. Sprawdź, jaki próg podają wytyczne ESC, ESH i PTNT, skąd wzięły się tabele wiekowe i co zmienia wiek.',
-        image: './assets/cisnienie-po-60-tabela-wiekowa-mit-hero-zimowy-pomiar-v2.webp',
-        url: 'cisnienie-po-60-tabela-wiekowa-mit.html'
+        title: 'Test Galleri po 50: co wykrywa, cena, kiedy w Polsce i co na NFZ',
+        excerpt: 'FDA zatwierdziła test krwi Galleri dla osób 50+. Sprawdź twarde liczby skuteczności (tabela na 1000 osób), cenę, termin w UE i co zrobić dziś na NFZ.',
+        image: './assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.webp',
+        url: 'test-galleri-po-50.html'
       };
       latestArticleTitle.textContent = fallback.title;
       latestArticleExcerpt.textContent = fallback.excerpt;
@@ -1677,6 +1677,13 @@
       if (!readingRoomGrid) return;
       const fallback = [
         {
+          category: 'Zdrowie',
+          title: 'Test Galleri po 50: co wykrywa, cena, kiedy w Polsce i co na NFZ',
+          excerpt: 'FDA zatwierdziła test krwi Galleri dla osób 50+. Sprawdź twarde liczby skuteczności (tabela na 1000 osób), cenę, termin w UE i co zrobić dziś na NFZ.',
+          image: './assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.webp',
+          url: 'test-galleri-po-50.html'
+        },
+        {
           category: 'Mity',
           title: 'Ciśnienie po 60: czy „tabela wiekowa” to mit? Próg 140/90',
           excerpt: 'Nie ma osobnej normy ciśnienia dla 60-, 70- czy 80-latka. Sprawdź, jaki próg podają wytyczne ESC, ESH i PTNT, skąd wzięły się tabele wiekowe i co zmienia wiek.',
@@ -1689,13 +1696,6 @@
           excerpt: 'Komora hiperbaryczna ma określone wskazania i ryzyko, a kriokomora to inna procedura. Sprawdź efekty, dowody i pytania przed zakupem pakietu zabiegów.',
           image: './assets/komory-hero-2026.webp',
           url: 'kriokomory-i-komory-hiperbaryczne-bezpieczenstwo-po-50.html'
-        },
-        {
-          category: 'Zdrowie',
-          title: 'Ferrytyna norma po 50: niski, wysoki wynik, kiedy nie brać żelaza',
-          excerpt: 'Po 50 ferrytyna bywa częściej wysoka niż niska. Zobacz, jak czytać niski i wysoki wynik, czym różni się od żelaza i kiedy nie brać suplementu na ślepo.',
-          image: './assets/ferrytyna-norma-po-50-hero-rozwidlenie-sciezki-v1.webp',
-          url: 'ferrytyna-norma-po-50.html'
         }
       ];
       readingRoomGrid.innerHTML = fallback.map(createReadingCard).join('');

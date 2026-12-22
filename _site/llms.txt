@@ -523,3 +523,7 @@ title: "VO2 Max po 50: Dlaczego wydolność jest ważniejsza niż waga? | FitPo5
   title: "Ciśnienie po 60: czy „tabela wiekowa” to mit? Próg 140/90 | FitPo50"
   section: "Mity"
   summary: "Nie ma osobnej normy ciśnienia dla 60-, 70- czy 80-latka. Sprawdź, jaki próg podają wytyczne ESC, ESH i PTNT, skąd wzięły się tabele wiekowe i co zmienia wiek."
+- url: https://fitpo50.pl/test-galleri-po-50.html
+  title: "Test Galleri po 50: co wykrywa, cena, kiedy w Polsce i co na NFZ | FitPo50"
+  section: "Zdrowie"
+  summary: "FDA zatwierdziła test krwi Galleri dla osób 50+. Sprawdź twarde liczby skuteczności (tabela na 1000 osób), cenę, termin w UE i co zrobić dziś na NFZ."

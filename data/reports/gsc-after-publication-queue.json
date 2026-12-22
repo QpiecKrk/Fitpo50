@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T07:14:43+01:00",
+  "updated_at": "2026-12-22T13:14:55+01:00",
   "items": [
+    {
+      "slug": "test-galleri-po-50",
+      "target_url": "https://fitpo50.pl/test-galleri-po-50.html",
+      "source_urls": [
+        "https://fitpo50.pl/",
+        "https://fitpo50.pl/porady.html",
+        "https://fitpo50.pl/zdrowie.html"
+      ],
+      "sitemap_url": "https://fitpo50.pl/sitemap.xml",
+      "publication_at": "2026-12-22T13:14:55+01:00",
+      "transaction_id": "article-test-galleri-po-50-1797941673686-23605",
+      "status": "READY_AFTER_PUBLICATION"
+    },
     {
       "slug": "cisnienie-po-60-tabela-wiekowa-mit",
       "target_url": "https://fitpo50.pl/cisnienie-po-60-tabela-wiekowa-mit.html",

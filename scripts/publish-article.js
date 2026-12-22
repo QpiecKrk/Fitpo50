@@ -104,6 +104,29 @@ function expectedCommitFiles(slug, root = ROOT) {
   return [...new Set([...files, manifestRelative, ...DEPLOYMENT_MARKERS])].sort();
 }
 
+function includeIgnoredArticleFiles(slug, root, entries) {
+  if (!slug) return { entries, ignoredFiles: [] };
+  if (!/^[a-z0-9][a-z0-9-]*$/.test(slug)) throw new Error('Nieprawidłowy slug artykułu.');
+  const manifest = JSON.parse(fs.readFileSync(publicationManifestPath(slug, root), 'utf8'));
+  if (manifest.slug !== slug || manifest.status !== 'PUBLISHED' || !Array.isArray(manifest.files)) throw new Error('Nieprawidłowy manifest gotowego artykułu.');
+  const augmented = [...entries];
+  const ignoredFiles = [];
+  for (const file of [`${slug}.html`, `_site/${slug}.html`]) {
+    if (augmented.some((entry) => entry.file === file)) continue;
+    const ignored = spawnSync('git', ['check-ignore', '-q', '--', file], { cwd: root });
+    if (ignored.status === 1) continue;
+    if (ignored.status !== 0) throw new Error(`Nie można sprawdzić reguł ignorowania: ${file}.`);
+    const records = manifest.files.filter((entry) => entry?.path === file && entry.action === 'CREATE');
+    const absolute = path.join(root, file);
+    if (records.length !== 1 || !fs.existsSync(absolute) || !fs.lstatSync(absolute).isFile() || localHashes(root, [file])[file] !== records[0].after_sha256) {
+      throw new Error(`Ignorowany plik artykułu nie odpowiada manifestowi: ${file}.`);
+    }
+    augmented.push({ code: '??', file });
+    ignoredFiles.push(file);
+  }
+  return { entries: augmented, ignoredFiles };
+}
+
 function preparedArticleTask(slug, root = ROOT, entries = [], source = '') {
   if (!fs.existsSync(publicationManifestPath(slug, root))) return false;
   const manifest = JSON.parse(fs.readFileSync(publicationManifestPath(slug, root), 'utf8'));
@@ -522,7 +545,7 @@ async function publishTask(options = {}) {
     console.log(`[PUBLIKUJ] Wznowienie gotowego artykułu ${slug}; pomijam ponowny import.`);
   }
   if (!state.commit) {
-    const beforeApproval = statusEntries(runCommand('git', ['status', '--short', '-z', '--untracked-files=all'], { capture: true }).stdout);
+    const beforeApproval = includeIgnoredArticleFiles(slug, root, statusEntries(runCommand('git', ['status', '--short', '-z', '--untracked-files=all'], { capture: true }).stdout)).entries;
     const changed = new Set(beforeApproval.map((entry) => entry.file));
     const initialExpected = slug ? expectedCommitFiles(slug, root).filter((file) => !DEPLOYMENT_MARKERS.includes(file) && changed.has(file)) : [];
     const taskFiles = taskCommitFiles(beforeApproval, initialExpected, (related.length ? related : state.task_files || []).filter((file) => changed.has(file)));
@@ -555,9 +578,11 @@ async function publishTask(options = {}) {
       assertReleaseFiles(marker, files, (file) => localHashes(root, [file])[file]);
     }
     savePublicationState(root, state, { marker, status: 'MARKER_PREPARED' });
-    const entries = statusEntries(runCommand('git', ['status', '--short', '-z', '--untracked-files=all'], { capture: true }).stdout);
+    const { entries, ignoredFiles } = includeIgnoredArticleFiles(slug, root, statusEntries(runCommand('git', ['status', '--short', '-z', '--untracked-files=all'], { capture: true }).stdout));
     taskCommitFiles(entries, files);
-    runCommand('git', ['add', '--', ...files]);
+    const ordinaryFiles = files.filter((file) => !ignoredFiles.includes(file));
+    if (ordinaryFiles.length) runCommand('git', ['add', '--', ...ordinaryFiles]);
+    if (ignoredFiles.length) runCommand('git', ['add', '-f', '--', ...ignoredFiles]);
     const staged = gitPaths(runCommand('git', ['diff', '--cached', '--name-only', '--no-renames', '-z'], { capture: true }).stdout);
     assertExactCommitFiles(staged.map((file) => ({ code: 'M', file })), files);
     savePublicationState(root, state, { status: 'COMMITTING', head_before_commit: head });

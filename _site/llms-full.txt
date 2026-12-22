@@ -2,8 +2,8 @@
 
 source: https://fitpo50.pl/
 language: pl-PL
-generated_at: 2026-12-15T06:22:33.000Z
-articles_count: 123
+generated_at: 2026-12-22T08:30:00.000Z
+articles_count: 124
 
 ## Otyłość sarkopeniczna: mięśnie, tłuszcz i diagnoza
 URL: https://fitpo50.pl/sarkopeniczna-otylosc-problem-ktorego-nie-widac-w-lustrze.html
@@ -10894,5 +10894,113 @@ Po 60. roku życia kłopotem bywa też zbyt niskie ciśnienie po wstaniu. Spadek
 ### Które ciśnienie tętnicze jest ważniejsze: górne czy dolne?
 
  Liczą się obie wartości, ale z wiekiem większe znaczenie ma górne, czyli skurczowe. Według ESC 2024 u starszych ryzyko zdarzeń sercowo-naczyniowych zależy bardziej od skurczowego niż od rozkurczowego. AHA pisze, że po 50. roku życia skurczowe więcej mówi o ryzyku chorób serca. Nadciśnienie rozpoznaje się, gdy w gabinecie górne wynosi 140 mmHg lub więcej albo dolne 90 mmHg lub więcej.
+
+---
+
+## Test Galleri po 50: co wykrywa, cena i co na NFZ
+URL: https://fitpo50.pl/test-galleri-po-50.html
+Opis: FDA zatwierdziła test krwi Galleri dla osób 50+. Sprawdź twarde liczby skuteczności (tabela na 1000 osób), cenę, termin w UE i co zrobić dziś na NFZ.
+
+15 grudnia 2026 roku amerykańska FDA zatwierdziła test Galleri — pierwsze badanie krwi szukające sygnałów wielu nowotworów u osób po 50. roku życia. Zanim jednak uwierzysz w nagłówki o „stu rakach z jednej próbki”, sprawdź twarde liczby FDA na 1000 przebadanych, wyniki badania NHS-Galleri, realną cenę, brak dostępności w Polsce i pięć bezpłatnych badań NFZ, które możesz zrobić już dziś.
+
+## Szybka odpowiedź
+
+ Test Galleri to zatwierdzony 15 grudnia 2026 roku przez FDA test krwi dla osób 50+, ale w Polsce i UE jest niedostępny (brak europejskiego certyfikatu CE/IVDR; cena w USA 799 USD, czyli ok. 3 312 zł). Wykrywa około 1 na 3 nowotwory (czułość 35%) i zgodnie z decyzją FDA nie zastępuje bezpłatnych badań przesiewowych na NFZ.
+
+## Kluczowe wnioski
+
+- FDA zatwierdziła test Galleri (15.12.2026) dla dorosłych 50+ wyłącznie jako dodatek, a nie zamiennik kolonoskopii, mammografii, testu HPV zamiast cytologii czy niskodawkowej tomografii płuc.
+
+- Na 1000 przebadanych osób ok. 7 dostaje wynik dodatni (5 raków, 2 fałszywe alarmy — ok. 3 na 4 dodatnie wyniki to prawdziwy rak, PPV 77%), a wśród 993 ujemnych w ciągu roku ujawnia się ok. 9 raków (czułość 35%).
+
+- W Polsce i UE Galleri jest niedostępny (brak europejskiego certyfikatu CE/IVDR; 2027 r. to tylko deklaracja producenta), a komercyjne OncoSeek (999 zł), Trucheck (6 499–7 199 zł) i klasyczne markery nie mają rekomendacji polskich towarzystw onkologicznych (PTO/PTOK).
+
+- Podstawą profilaktyki po 50. r.ż. w Polsce jest 5 bezpłatnych programów NFZ (kolonoskopia, mammografia, test HPV zamiast cytologii od VIII 2026, niskodawkowa tomografia płuc od X 2026, Moje Zdrowie), a przy objawach alarmowych — pilna wizyta u lekarza rodzinnego (POZ) lub onkologa klinicznego, który w Polsce przyjmuje bez skierowania (do chirurga onkologicznego skierowanie jest już potrzebne).
+
+## Co dokładnie zatwierdziła FDA 15 grudnia 2026 i dla kogo jest test Galleri?
+
+15 grudnia 2026 roku amerykańska Agencja Żywności i Leków (FDA) wydała decyzję PMA P260005 i zatwierdziła test Galleri firmy GRAIL jako pierwszy w historii test z krwi przeznaczony do wczesnego wykrywania sygnałów wielu nowotworów u osób dorosłych w wieku 50 lat i starszych. W decyzji zapisano jednak warunek, który często ginie w nagłówkach: Galleri wolno stosować wyłącznie na receptę i wyłącznie jako uzupełnienie, a nie zamiennik standardowych badań przesiewowych, takich jak kolonoskopia, mammografia, badania szyjki macicy czy niskodawkowa tomografia płuc.
+
+Test nie szuka we krwi samych komórek nowotworowych. Analizuje fragmenty pozakomórkowego DNA (cfDNA) z dwóch probówek zwykłej krwi żylnej (nie trzeba być na czczo) i za pomocą sekwencjonowania nowej generacji sprawdza charakterystyczne wzorce metylacji. Jeśli wykryje sygnał nowotworowy, algorytm wskazuje najbardziej prawdopodobne miejsce jego pochodzenia w organizmie (CSO, z dokładnością 91,9% w NHS-Galleri i 94,3% w PATHFINDER 2 w wersji zatwierdzonej przez FDA), żeby lekarz wiedział, od jakich badań zacząć dalszą diagnostykę.
+
+Sam wynik dodatni nie oznacza jeszcze raka. Wymaga potwierdzenia badaniami obrazowymi, endoskopią albo biopsją. Z kolei wynik ujemny nie daje gwarancji zdrowia i nie wyklucza nowotworu. Już samo głosowanie panelu doradczego FDA z 23 września 2026 roku dobrze oddaje ostrożność ekspertów: bezpieczeństwo poparło 10 osób przy 0 głosach przeciw, ale w sprawie skuteczności głosy podzieliły się 6 do 4, a w bilansie korzyści do ryzyka 7 do 2 przy 1 głosie wstrzymującym się.
+
+Dokumentacja FDA wymienia też sześć konkretnych przeciwwskazań, przy których testu Galleri nie wolno wykonywać. Nie robi się go u osób w wieku 21 lat i młodszych, u kobiet w ciąży lub podejrzewających ciążę ani w trakcie aktywnej diagnostyki w kierunku podejrzenia raka (na przykład przy niepokojących objawach lub skierowaniu na biopsję). Przeciwwskazaniem jest także przyjmowanie leków demetylujących obecnie lub w ostatnich 3 miesiącach, chemioterapia albo radioterapia w ostatnim roku oraz ostra choroba, poważny uraz, zawał, poważna hospitalizacja lub transfuzja krwi w ostatnim miesiącu.
+
+Dodatkowo FDA postawiła producentowi warunek przeprowadzenia badania porejestracyjnego GPAS na 35 000 osób obserwowanych przez 3 lata. Ma ono nie tylko sprawdzić skuteczność testu w codziennej praktyce, ale też odpowiedzieć na bardzo praktyczne pytanie: czy osoby robiące test z krwi nie zaczynają przez fałszywe poczucie bezpieczeństwa rezygnować ze zwykłej kolonoskopii albo mammografii.
+
+ Test Galleri wymaga pobrania dwóch probówek krwi żylnej i zlecenia uprawnionego lekarza (USA, decyzja FDA z 15.12.2026).
+
+## Co pokazuje 1000 testów Galleri zamiast haseł o „77% skuteczności”?
+
+Największe nieporozumienie w polskich relacjach po 15 grudnia 2026 dotyczy hasła „77% skuteczności”. To liczba z dokumentów FDA, ale oznacza ona wartość predykcyjną dodatnią (PPV), a nie odsetek wykrywanych nowotworów. Mówiąc prościej: jeśli test już da wynik dodatni, to u około 77% takich osób dalsze badania rzeczywiście potwierdzą raka. Natomiast spośród wszystkich nowotworów, które ujawnią się u przebadanych osób w ciągu 12 miesięcy, zatwierdzona wersja Galleri wykrywa średnio 35,0% w badaniu PATHFINDER 2 (i 31,6% w NHS-Galleri), czyli mniej więcej 1 nowotwór na 3.
+
+Najuczciwiej widać działanie testu, gdy zamiast procentów przełoży się oficjalną kartę FDA P260005 (ważone wyniki PATHFINDER 2, N = 21 418) na 1000 osób po 50. roku życia. Na każdy tysiąc przebadanych dodatni sygnał zobaczy około 7 osób — u 5 z nich rak zostanie potwierdzony, a 2 osoby przejdą dodatkowe badania i silny stres mimo braku choroby (odsetek wyników fałszywie dodatnich jest bardzo niski i wynosi 0,15%, swoistość 99,85%). W grupie około 993 osób z wynikiem ujemnym w ciągu roku nowotwór rozwinie się i zostanie rozpoznany u około 9 osób. To mniej więcej dwa na trzy raki, których test nie wyłapał.
+
+ Oficjalne wyniki testu Galleri na 1000 przebadanych osób po 50. roku życia (FDA PMA P260005 / SSED Tabela 15, N = 21 418, grudzień 2026) Wynik na 1000 przebadanych osób Liczba wg karty FDA Dokładnie w FDA SSED Co to oznacza w praktyce Wynik dodatni (sygnał nowotworowy) ok. 7 osób 6,44 / 1000 Wymaga badań obrazowych lub biopsji — to jeszcze nie diagnoza — w tym potwierdzony nowotwór ok. 5 osób 4,95 / 1000 PPV = 77,0% (ok. 3 na 4 dodatnie wyniki to prawdziwy rak) — w tym brak nowotworu (fałszywie dodatni) ok. 2 osoby 1,49 / 1000 odsetek fałszywych alarmów 0,15% (FPR), swoistość 99,85% (dodatkowe badania i stres) Wynik ujemny (brak sygnału) ok. 993 osoby 993,6 / 1000 u 99,07% osób z wynikiem ujemnym nie wykryto raka w ciągu roku (NPV), ale wynik nie wyklucza choroby — w tym rak wykryty w ciągu 12 mies. mimo wyniku ujemnego ok. 9 osób 9,20 / 1000 Ok. 2 na 3 raki przeoczone (czułość łączna 35,0%)
+
+Szczególnie słabym punktem testu pozostają najwcześniejsze stadia, czyli te, które najłatwiej wyleczyć. Według dokumentacji FDA SSED w skali wszystkich typów nowotworów Galleri wykrywa około 2 na 10 raków w stadium I (21,4% w PATHFINDER 2; 13,6% w NHS-Galleri) i około 3 na 10 w stadium II (33,3% i 34,4%). Czułość rośnie dopiero w chorobie bardziej zaawansowanej: w stadium III do 44,3%–58,1%, a w stadium IV do 60,0%–63,2%. Wśród 12 najgroźniejszych typów nowotworów odpowiedzialnych za większość zgonów onkologicznych czułość jest wyższa (ok. 5 na 10 w stadium I i ok. 8 na 10 w stadium II), ale u pojedynczego pacjenta wynik ujemny nadal nie zwalnia z żadnego badania przesiewowego.
+
+ Bilans 1000 testów Galleri u osób po 50. roku życia według karty FDA P260005 (PATHFINDER 2, grudzień 2026).
+
+## Dlaczego badanie NHS-Galleri ostudziło entuzjazm i skąd się wzięło „50 vs 100 nowotworów”?
+
+Największym testem dla Galleri było brytyjskie badanie z randomizacją NHS-Galleri, którego wyniki opublikowano 22 września 2026 roku w New England Journal of Medicine i Nature Medicine. Wzięło w nim udział 142 250 osób w wieku 50–77 lat (71 122 w grupie badanej i 71 128 w grupie kontrolnej), które przechodziły trzy coroczne rundy pobrań krwi. Badanie nie osiągnęło jednak swojego głównego celu: częstość późnych rozpoznań w stadiach III i IV łącznie dla 12 głównych nowotworów nie spadła w porównaniu ze standardową opieką (wskaźnik zapadalności IRR = 1,03; 95% przedział ufności 0,92–1,14; p = 0,63, wynik nieistotny statystycznie).
+
+W drugorzędowym punkcie końcowym — dotyczącym samego stadium IV po trzech rundach badań — zanotowano spadek o około 14% (IRR = 0,86; 95% przedział ufności 0,74–1,00), ale górna granica przedziału ufności dotyka wartości 1,00, co oznacza wynik na samej granicy istotności statystycznej. Z kolei w amerykańskim badaniu prospektywnym PATHFINDER 2 (35 878 włączonych osób 50+, Nature Medicine, 22 września 2026) potwierdzono akceptowalne bezpieczeństwo: po wyniku dodatnim procedurę inwazyjną przeszło 0,6% badanych (213 z 35 335 osób, w ponad 90% niechirurgiczną) bez ciężkich zdarzeń niepożądanych związanych z testem. W starszej wersji testu (MCED-V2) opisanej w Nature Medicine czułość wyniosła 39,3% przy PPV 60,3%, natomiast zaktualizowany klasyfikator zatwierdzony przez FDA poprawił swoistość i PPV (77,0%) kosztem nieco niższej czułości (35,0%). Warto przy tym wyraźnie zaznaczyć konflikt interesów: oba kluczowe badania sfinansował producent testu, firma GRAIL, a część współautorów to jej pracownicy.
+
+Wielu czytelników dziwi też rozbieżność w mediach: jedni piszą o „ponad 50 nowotworach”, a inni o „około 100”. Technologia nie podwoiła jednak swoich możliwości z dnia na dzień. Zmienił się sposób liczenia. Starsze sformułowanie „ponad 50 typów” dotyczyło głównych typów klinicznych, natomiast nowa ulotka FDA (IFU P260005d z 15 grudnia 2026) mówi o „około 100 odrębnych typach i podtypach w ponad 20 głównych lokalizacjach anatomicznych”, wliczając w to podtypy histologiczne.
+
+Co ważne, ani „50”, ani „100” nie oznacza równomiernej ochrony przed każdym rakiem z listy. W dokumentacji FDA SSED (Tabela 32 dla NHS-Galleri) czułość była bardzo niska dla części najczęstszych nowotworów u osób 50+: dla raka prostaty wyniosła 10,7%, dla raka piersi 19,1%, dla nowotworów skóry 3,4%, dla części nowotworów krwi (linii szpikowej, m.in. białaczek szpikowych) 8,3%, a dla raka tarczycy 0 na 3 przypadki. Również sama ulotka FDA zastrzega ograniczoną zdolność wykrywania guzów mózgu, rdzenia kręgowego, tarczycy i skóry.
+
+ Badanie NHS-Galleri pokazało, że samo wykrycie sygnału we krwi nie przełożyło się na statystycznie istotny spadek liczby raków w stadiach III–IV.
+
+## Ile kosztuje test Galleri i kiedy może pojawić się w Polsce?
+
+W grudniu 2026 roku test Galleri nie jest dostępny ani w Polsce, ani w żadnym innym kraju Unii Europejskiej. Powód jest formalny: produkt nie ma europejskiego znaku CE ani unijnej certyfikacji wyrobów diagnostycznych (IVDR), bez których nie wolno go legalnie wprowadzić do obrotu w UE. Podczas konferencji wynikowej za trzeci kwartał 2026 roku (4 listopada 2026) zarząd firmy GRAIL przekazał, że złożył wniosek o certyfikację IVDR, a typowy czas oceny wynosi około 12 miesięcy, więc firma liczy na decyzję w 2027 roku. Trzeba to jednak traktować wyłącznie jako deklarację producenta, a nie oficjalny termin podany przez europejskiego regulatora.
+
+W Stanach Zjednoczonych w dniu decyzji FDA (15 grudnia 2026) producent obniżył standardową cenę z 949 dolarów (ok. 3 934 zł) do 799 dolarów (ok. 3 312 zł według średniego kursu NBP z 18 grudnia 2026: 1 USD = 4,1458 zł). Do 31 grudnia 2026 roku obowiązują czasowe zniżki: 699 dolarów (ok. 2 898 zł) przy zamówieniu online oraz 599 dolarów (ok. 2 483 zł) przy zleceniu przez lekarza. Cena obejmuje wyłącznie samo pobranie i analizę krwi. Nie pokrywa tomografii, rezonansu, endoskopii ani biopsji, które trzeba wykonać po wyniku dodatnim.
+
+Większość prywatnych ubezpieczeń w USA nadal nie refunduje tego badania. Choć w lutym 2026 roku w USA podpisano ustawę tworzącą ścieżkę refundacji testów wielonowotworowych z krwi (MCED) w programie Medicare (Pub. L. 119-75), uruchomienie finansowania wymaga jeszcze osobnej decyzji amerykańskiej agencji zarządzającej Medicare (CMS) i ustawowo nie może nastąpić wcześniej niż 1 stycznia 2029 roku. W Europie test jest na razie dostępny wyłącznie prywatnie w Anglii (od lipca 2026 r. na podstawie brytyjskiego znaku UKCA), ale publiczny system NHS England nie podjął decyzji o refundacji. Barierą pozostają koszty oraz brak spełnienia głównego punktu końcowego w badaniu NHS-Galleri.
+
+ Koszt 949 USD w USA i brak europejskiej procedury CE-IVDR sprawiają, że Galleri pozostaje dziś za szklaną barierą dla pacjentów w Polsce.
+
+## OncoSeek, Trucheck Intelli i zwykłe markery z krwi: co dziś sprzedaje się w Polsce?
+
+Skoro Galleri nie ma w Polsce, osoby po 50. roku życia szukające „testu krwi na raka” trafiają w internecie na dwa komercyjne pakiety dostępne w polskich laboratoriach oraz na zwykłe markery nowotworowe. Żadne z tych rozwiązań nie ma jednak zatwierdzenia FDA ani rekomendacji polskich towarzystw onkologicznych (PTO i PTOK) jako badanie przesiewowe dla zdrowych osób, a różnice w jakości dowodów są bardzo duże.
+
+ OncoSeek, sprzedawany przez Diagnostykę za 999 zł online (cena regularna 1 047 zł), opiera się na 6 znanych markerach białkowych (AFP, CA 125, CA 15-3, CA 19-9, CEA, CYFRA 21-1) ocenianych przez algorytm AI pod kątem 8 typów nowotworów. W pierwotnym retrospektywnym badaniu kliniczno-kontrolnym algorytmu SeekIn (obejmującym 7 markerów i 9 nowotworów u 7 565 osób, PubMed 37387788) uzyskano czułość 51,7% i swoistość 92,9%. Swoistość na poziomie 92,9% oznacza około 7% wyników fałszywie dodatnich, czyli w przybliżeniu 70 fałszywych alarmów na 1000 zdrowych osób (wobec około 2 na 1000 w Galleri), a dla testu nie opublikowano prospektywnych badań przesiewowych z randomizacją w populacji ogólnej.
+
+Znacznie droższy Trucheck Intelli (6 499 zł w LongevityPlus do 7 199 zł w Diagnostyce) szuka krążących komórek nowotworowych (CTC) dla około 70 nowotworów litych. Niezależny brytyjski przegląd NIHR opublikowany w Health Technology Assessment (PubMed 39898371) ocenił dowody dla tego testu jako obarczone wysokim ryzykiem błędu metodologicznego, a w badaniu kohortowym RESOLUTE wartość predykcyjna dodatnia (PPV) wyniosła zaledwie 3,5%, co oznacza, że ponad 96% dodatnich wyników nie potwierdziło się jako nowotwór.
+
+Najbardziej stanowczo polscy onkolodzy wypowiadają się o prywatnym robieniu klasycznych markerów nowotworowych z krwi (CEA, CA-125, CA 19-9, AFP, CA 15-3 — pojedynczo ok. 40–100 zł). Wspólne stanowisko PTO i PTOK z 24 października 2024 roku jednoznacznie odradza takie badania osobom zdrowym bez objawów, bo mają niską czułość we wczesnym raku, generują wiele wyników fałszywie dodatnich i nie zmniejszają śmiertelności. Jedynym rozsądnym wyjątkiem jest oznaczenie PSA u mężczyzn bez objawów po 50. roku życia (wcześniej przy obciążeniu rodzinnym — od 45. r.ż., a przy mutacji BRCA2 — od 40. r.ż.), wykonywane łącznie z badaniem per rectum (palcem przez odbytnicę) jako świadoma decyzja podjęta wspólnie z lekarzem z uwagi na ryzyko nadrozpoznawalności (wykrycia wolno rosnącego guza, który nigdy nie zagroziłby życiu). Mężczyźni po 50. roku życia mogą zresztą oznaczyć PSA całkowity bezpłatnie w programie NFZ „Moje Zdrowie”.
+
+ Porównanie metod wykrywania nowotworów dla osoby po 50. roku życia w Polsce (grudzień 2026) Metoda / test Technologia Dowody i status Dostępność w Polsce Koszt (12.2026) Czy zastępuje NFZ? Galleri (GRAIL) Metylacja cfDNA (sekwencjonowanie DNA) + AI FDA PMA P260005 (15.12.2026); badanie z randomizacją NHS-Galleri nie spełniło głównego celu (IRR 1,03); PATHFINDER 2: czułość 35%, PPV 77% Nie (brak CE/IVDR; deklaracja firmy: ~2027) ok. 3 312 zł w USA (799 USD) Nie (zastrzeżenie FDA) OncoSeek (Diagnostyka) 6 markerów białkowych + AI Brak FDA i rekomendacji PTO/PTOK; pierwotne retrospektywne badanie SeekIn (7 markerów, 9 raków): czułość 51,7%, swoistość 92,9% Tak (komercyjnie) 999 zł (reg. 1 047 zł) Nie Trucheck Intelli (Datar) Krążące komórki nowotworowe (CTC) Brak FDA i rekomendacji PTO/PTOK; wg przeglądu NIHR wysokie ryzyko błędu, w RESOLUTE PPV 3,5% Tak (komercyjnie) 6 499–7 199 zł Nie Klasyczne markery (CEA, CA-125, CA 19-9, AFP) Pojedyncze markery białkowe PTO/PTOK (2024) odradzają u zdrowych; wyjątek: PSA + badanie per rectum po 50. r.ż. po rozmowie z lekarzem Tak (komercyjnie; PSA w „Moje Zdrowie”) ok. 40–100 zł/marker; PSA 0 zł w POZ Nie Programy NFZ 50+ Endoskopia, obrazowanie, HPV HR + LBC, bilans POZ Złoty standard — udowodnione zmniejszenie śmiertelności (kolonoskopia, mammografia, HPV HR, NDTK płuc) Tak (cała Polska; NDTK w trakcie uruchamiania od X 2026) 0 zł (NFZ) Podstawa profilaktyki
+
+ Przed zakupem komercyjnego pakietu z krwi warto sprawdzić, czy ma on twardą rejestrację do badań przesiewowych i potwierdzony wpływ na przeżywalność.
+
+## Bezpłatne badania przesiewowe na NFZ po 50. roku życia — co zrobić już dziś?
+
+Zamiast czekać na test z USA za ponad 3 tysiące złotych albo kupować niepotwierdzone pakiety komercyjne, po pięćdziesiątce można skorzystać w Polsce z pięciu bezpłatnych ścieżek NFZ, z których większość ma twarde dowody na realne zmniejszenie liczby zgonów z powodu nowotworów. W drugiej połowie 2026 roku ten zestaw dodatkowo się wzmocnił o dwa ważne rozwiązania: od 1 sierpnia 2026 r. jedynym standardem w profilaktyce raka szyjki macicy stał się czulszy test HPV HR (a przy wyniku dodatnim — z tego samego wymazu od razu cytologia płynna LBC), a od 1 października 2026 r. niskodawkowa tomografia płuc dla wieloletnich palaczy weszła do koszyka świadczeń gwarantowanych.
+
+Na większość badań profilaktycznych nie trzeba nawet skierowania. Wystarczy zapisać się przez Internetowe Konto Pacjenta (IKP), aplikację mojeIKP albo bezpośrednio w placówce lub przychodni POZ. Warto sprawdzić przede wszystkim kolonoskopię (która usuwa polipy, zanim zdążą zmienić się w nowotwór), mammografię i test HPV HR u kobiet, niskodawkową tomografię płuc u osób z historią palenia oraz bilans „Moje Zdrowie” w POZ, który porządkuje podstawowe badania krwi, PSA u mężczyzn 50+ i test na krew utajoną w kale FIT-OC.
+
+ Bezpłatne programy przesiewowe i bilans NFZ po 50. roku życia w Polsce (stan na grudzień 2026) Program NFZ Dla kogo (wiek i kryteria) Jak często Jak skorzystać Kolonoskopia (rak jelita grubego) Osoby 50–65 lat (lub 40–49 lat przy raku jelita u krewnego I stopnia) Raz na 10 lat Bezpłatnie, bez skierowania, z możliwością znieczulenia Mammografia (rak piersi) Kobiety 45–74 lata Co 2 lata Bezpłatnie, bez skierowania; zapisy przez IKP/mojeIKP lub placówkę Test HPV HR + LBC (rak szyjki macicy) Kobiety 25–64 lata (w tym 50–64); od 1.08.2026 czulszy test HPV HR (a przy wyniku dodatnim — z tego samego wymazu od razu cytologia płynna LBC) jako jedyny standard NFZ Co 5 lat przy wyniku ujemnym (min. 3 lata od ostatniej klasycznej cytologii) Bezpłatnie, bez skierowania; e-rejestracja IKP/mojeIKP, ginekolog lub położna POZ Niskodawkowa TK płuc — NDTK (rak płuca) Osoby 55–74 lata z ≥20 paczkolatami (np. 1 paczka dziennie przez 20 lat lub pół paczki przez 40 lat; palące lub ≤15 lat od rzucenia) oraz 50–54 lata z ≥20 paczkolatami i dodatkowymi czynnikami ryzyka Wg programu (świadczenie gwarantowane NFZ od 1.10.2026; sieć ośrodków w trakcie uruchamiania) W ośrodkach realizujących program profilaktyki raka płuca NFZ Program „Moje Zdrowie” (bilans POZ) Wszystkie osoby dorosłe 50+ Co 3 lata Ankieta w IKP/mojeIKP lub POZ → pakiet podstawowy + rozszerzony (m.in. PSA u mężczyzn 50+, test kału FIT-OC) i wizyta podsumowująca
+
+ Pięć bezpłatnych ścieżek profilaktycznych NFZ dostępnych po 50. roku życia w Polsce (stan na grudzień 2026).
+
+## Masz 50+ i rozważasz test krwi na raka? Prosty plan decyzji krok po kroku
+
+Jeśli masz 50, 58 czy 64 lata i zastanawiasz się, czy lepiej czekać na Galleri w Polsce, wydać od 999 zł do ponad 7 000 zł na OncoSeek albo Trucheck, czy zrobić badania na NFZ, dane z grudnia 2026 roku dają prostą odpowiedź. Krok pierwszy to zawsze bezpłatne programy NFZ dopasowane do wieku, płci i historii palenia. To one mają udowodniony wpływ na przeżycie, a żaden ujemny wynik testu z krwi nie zwalnia z kolonoskopii, mammografii, testu HPV HR ani NDTK płuc.
+
+ Krok drugi to sprawdzenie, czy nie masz objawów alarmowych. Narodowy Portal Onkologiczny (onkologia.pacjent.gov.pl) zwraca uwagę na objawy utrzymujące się dłużej niż 2–3 tygodnie: przewlekłe zmęczenie lub osłabienie, ból bez jasnej przyczyny, kaszel lub chrypkę trwające ponad 3 tygodnie, nagłą niewyjaśnioną zmianę masy ciała, zaburzenia trawienia (w tym krew w stolcu i zmianę rytmu wypróżnień), duszność lub ból w klatce piersiowej, krwiomocz lub zmiany w oddawaniu moczu oraz nietypowe krwawienia z dróg rodnych lub przewodu pokarmowego.
+
+Przy takich objawach nie kupuj komercyjnego testu z krwi (OncoSeek, Trucheck ani pakietów markerów) i nie czekaj na test Galleri. U osób z podejrzeniem nowotworu Galleri jest wprost przeciwwskazany przez FDA, a fałszywie ujemny wynik testu z krwi może niebezpiecznie opóźnić rozpoznanie. Właściwa ścieżka to pilna wizyta u lekarza POZ (który zleci celowane badania i może wystawić kartę DiLO szybkiej diagnostyki onkologicznej) albo bezpośrednia wizyta u onkologa klinicznego, który w Polsce przyjmuje bez skierowania (do chirurga onkologicznego skierowanie jest już potrzebne). Diagnostyka nowotworu jest wieloetapowa i opiera się na serii celowanych badań — obrazowych, endoskopowych, cytologicznych oraz biopsji — a nie na pojedynczej probówce krwi.
+
+## Najczęściej zadawane pytania
+
+### Ile kosztuje test Galleri?
+
+ W Stanach Zjednoczonych standardowa cena testu Galleri od 15 grudnia 2026 roku wynosi 799 USD (ok. 3 312 zł według średniego kursu NBP z 18.12.2026; do 31.12.2026 obowiązują promocje 699 USD online i 599 USD przez lekarza). Kwota nie obejmuje kosztów dalszej diagnostyki po wyniku dodatnim, a większość ubezpieczeń jej nie refunduje. W Polsce test nie jest dostępny i nie ma ani oficjalnej ceny w złotych, ani refundacji NFZ.
 
 ---

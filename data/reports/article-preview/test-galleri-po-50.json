@@ -1,0 +1,464 @@
+{
+  "version": 3,
+  "status": "PREVIEW_READY",
+  "generated_at": "2026-12-22T13:14:52+01:00",
+  "reviewed_at": null,
+  "slug": "test-galleri-po-50",
+  "html_sha256": "2f6cbdbedef59ef9f0b7612bece7061a00242283bd6ab62ef7f8f9897fdc7d26",
+  "site_html_sha256": "2f6cbdbedef59ef9f0b7612bece7061a00242283bd6ab62ef7f8f9897fdc7d26",
+  "pdf_sha256": "ff2abcdd23f133a1fb25d46459cc99d8e7c716ee1185f2182551e69040b34993",
+  "site_pdf_sha256": "ff2abcdd23f133a1fb25d46459cc99d8e7c716ee1185f2182551e69040b34993",
+  "technical_review": {
+    "status": "TECHNICAL_PASS",
+    "completed_at": "2026-12-22T13:14:52+01:00",
+    "errors": []
+  },
+  "html": {
+    "semantic_tables": 3
+  },
+  "artifacts": {
+    "html_source": {
+      "file": "test-galleri-po-50.html",
+      "sha256": "2f6cbdbedef59ef9f0b7612bece7061a00242283bd6ab62ef7f8f9897fdc7d26",
+      "bytes": 67994
+    },
+    "html_site": {
+      "file": "_site/test-galleri-po-50.html",
+      "sha256": "2f6cbdbedef59ef9f0b7612bece7061a00242283bd6ab62ef7f8f9897fdc7d26",
+      "bytes": 67994
+    },
+    "pdf_source": {
+      "file": "assets/pdf/test-galleri-po-50.pdf",
+      "sha256": "ff2abcdd23f133a1fb25d46459cc99d8e7c716ee1185f2182551e69040b34993",
+      "bytes": 473781
+    },
+    "pdf_site": {
+      "file": "_site/assets/pdf/test-galleri-po-50.pdf",
+      "sha256": "ff2abcdd23f133a1fb25d46459cc99d8e7c716ee1185f2182551e69040b34993",
+      "bytes": 473781
+    }
+  },
+  "views": {
+    "desktop": {
+      "technical_status": "PASS",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "screenshot_file": ".tmp/article-preview/test-galleri-po-50/desktop.png",
+      "screenshot_sha256": "a80930bb6395875f89c7ab3836766c19dedab4f1f1abe0b030cdeee71452e471",
+      "errors": []
+    },
+    "mobile": {
+      "technical_status": "PASS",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screenshot_file": ".tmp/article-preview/test-galleri-po-50/mobile.png",
+      "screenshot_sha256": "04524fa40df41b0625c62ef923f57499fc28151d3ab487673338a0fee0ccd8c3",
+      "errors": []
+    }
+  },
+  "images": [
+    {
+      "placement": "hero",
+      "role": "hero",
+      "heading": "",
+      "context": "ZDROWIE 9 min czytania Test Galleri po 50: co wykrywa, cena, kiedy w Polsce i co na NFZ Jeden test z krwi nie zastępuje kolonoskopii ani mammografii — po pięćdziesiątce liczą się liczby, nie nagłówki.",
+      "alt": "Wizualizacja 3D płynnej biopsji: czerwone krwinki w strumieniu osocza i rozświetlone złote fragmenty krążącego DNA nowotworowego (ctDNA)",
+      "caption": "",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.avif",
+          "sha256": "9bb50b76c2d300f1e07b12c1f7cef646191feb023b113cb73800a8329ba74127",
+          "bytes": 86105,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.webp",
+          "sha256": "6bdf9449b2497cbe8231ac510fd31393113e2fd3a28b0d69cd7aae9dba7105f2",
+          "bytes": 95396,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.jpg",
+          "sha256": "c0d7fb39c93ac64edb16f8d7f802e9bf257a9fd436ec74e64a5f3949b281c9fb",
+          "bytes": 154712,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "a785021619171a01d0a0a799495d570e023322d4f919e907ac4560f02c39a92b"
+    },
+    {
+      "placement": "content:2:co-dokladnie-zatwierdzila-fda-15-grudnia-2026-i-",
+      "role": "content",
+      "heading": "Co dokładnie zatwierdziła FDA 15 grudnia 2026 i dla kogo jest test Galleri?",
+      "context": "15 grudnia 2026 roku amerykańska FDA zatwierdziła test Galleri — pierwsze badanie krwi szukające sygnałów wielu nowotworów u osób po 50. roku życia. Zanim jednak uwierzysz w nagłówki o „stu rakach z jednej próbki”, sprawdź twarde liczby FDA na 1000 przebadanych, wyniki badania NHS-Galleri, realną cenę, brak dostępności w Polsce i pięć bezpłatnych badań NFZ, które możesz zrobić już dziś. Szybka odpowiedź Test Galleri to zatwierdzony 15 grudnia 2026 roku przez FDA test krwi dla osób 50+, ale w Polsce i UE jest niedostępny (brak europejskiego certyfikatu CE/IVDR; cena w USA 799 USD, czyli ok. 3 312 zł). Wykrywa około 1 na 3 nowotwory (czułość 35%) i zgodnie z decyzją FDA nie zastępuje bezpłatnych badań przesiewowych na NFZ. Kluczowe wnioski FDA zatwierdziła test Galleri (15.12.2026) dla doros",
+      "alt": "Pielęgniarka w granatowym uniformie nakleja etykietę z kodem kreskowym na dwie świeżo pobrane probówki krwi w nowoczesnym punkcie pobrań obok pacjenta po 50.",
+      "caption": "Test Galleri wymaga pobrania dwóch probówek krwi żylnej i zlecenia uprawnionego lekarza (USA, decyzja FDA z 15.12.2026).",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.avif",
+          "sha256": "eb8f075f6195c6f41db367007cf8dc55671cf8e85e6881bddaee2f88e4c6dba4",
+          "bytes": 75557,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.webp",
+          "sha256": "4a0924695559ddb9a7764fb8b64e95106972abcda2048a36728598f6ff030250",
+          "bytes": 82118,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.jpg",
+          "sha256": "cb1c4e187008eaa36a3d03be8ac304fdeda204a6761ad416fbce67cafebdc8e9",
+          "bytes": 142249,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "19acc74c177bf0338eca06f4f64af683a2fa445d2cac46abf39d1aad2da17a4d"
+    },
+    {
+      "placement": "content:3:co-pokazuje-1000-testow-galleri-zamiast-hasel-o-",
+      "role": "content",
+      "heading": "Co pokazuje 1000 testów Galleri zamiast haseł o „77% skuteczności”?",
+      "context": "15 grudnia 2026 roku amerykańska FDA zatwierdziła test Galleri — pierwsze badanie krwi szukające sygnałów wielu nowotworów u osób po 50. roku życia. Zanim jednak uwierzysz w nagłówki o „stu rakach z jednej próbki”, sprawdź twarde liczby FDA na 1000 przebadanych, wyniki badania NHS-Galleri, realną cenę, brak dostępności w Polsce i pięć bezpłatnych badań NFZ, które możesz zrobić już dziś. Szybka odpowiedź Test Galleri to zatwierdzony 15 grudnia 2026 roku przez FDA test krwi dla osób 50+, ale w Polsce i UE jest niedostępny (brak europejskiego certyfikatu CE/IVDR; cena w USA 799 USD, czyli ok. 3 312 zł). Wykrywa około 1 na 3 nowotwory (czułość 35%) i zgodnie z decyzją FDA nie zastępuje bezpłatnych badań przesiewowych na NFZ. Kluczowe wnioski FDA zatwierdziła test Galleri (15.12.2026) dla doros",
+      "alt": "Infografika prasowa: co pokazuje 1000 testów Galleri według danych FDA 2026 — 7 wyników dodatnich (5 potwierdzonych raków, PPV 77%, 2 fałszywe alarmy) i 993 wyniki ujemne (9 nowotworów wykrytych w 12 miesięcy, czułość 35%)",
+      "caption": "Bilans 1000 testów Galleri u osób po 50. roku życia według karty FDA P260005 (PATHFINDER 2, grudzień 2026).",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.avif",
+          "sha256": "a5b9431dacc63853b207570e209265fda977725378a5916ffd154ae62634aaad",
+          "bytes": 49166,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.webp",
+          "sha256": "64ddfd6083aafa133b198453f13814c36196bec78e062978cc884022027a0bfe",
+          "bytes": 57006,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.jpg",
+          "sha256": "1dd1bed681dd7c516f266d5fd082480e97e912090f3b6ff04df5e347801d08d6",
+          "bytes": 117091,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "3d6e15a192392cf1323dbb6eac16561f421de02c2c94c8b73632bc3d96f5ecf1"
+    },
+    {
+      "placement": "content:4:dlaczego-badanie-nhs-galleri-ostudzilo-entuzjazm",
+      "role": "content",
+      "heading": "Dlaczego badanie NHS-Galleri ostudziło entuzjazm i skąd się wzięło „50 vs 100 nowotworów”?",
+      "context": "15 grudnia 2026 roku amerykańska FDA zatwierdziła test Galleri — pierwsze badanie krwi szukające sygnałów wielu nowotworów u osób po 50. roku życia. Zanim jednak uwierzysz w nagłówki o „stu rakach z jednej próbki”, sprawdź twarde liczby FDA na 1000 przebadanych, wyniki badania NHS-Galleri, realną cenę, brak dostępności w Polsce i pięć bezpłatnych badań NFZ, które możesz zrobić już dziś. Szybka odpowiedź Test Galleri to zatwierdzony 15 grudnia 2026 roku przez FDA test krwi dla osób 50+, ale w Polsce i UE jest niedostępny (brak europejskiego certyfikatu CE/IVDR; cena w USA 799 USD, czyli ok. 3 312 zł). Wykrywa około 1 na 3 nowotwory (czułość 35%) i zgodnie z decyzją FDA nie zastępuje bezpłatnych badań przesiewowych na NFZ. Kluczowe wnioski FDA zatwierdziła test Galleri (15.12.2026) dla doros",
+      "alt": "Szklana fiolka z próbką krwi na jasnym kamieniu obok mosiężnej lupy rzucającej cień na minimalistyczny wykres kliniczny bez napisów",
+      "caption": "Badanie NHS-Galleri pokazało, że samo wykrycie sygnału we krwi nie przełożyło się na statystycznie istotny spadek liczby raków w stadiach III–IV.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.avif",
+          "sha256": "e03191f0b4fa308e91a07c7db3efdf98e40e23b39684ae5767dc13a8e6c4b4cc",
+          "bytes": 86775,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.webp",
+          "sha256": "34f28db3f3d68744886249496cba7d0d6d06ef1dceed0bf890cf83bfa7fb29ba",
+          "bytes": 91546,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.jpg",
+          "sha256": "395814e9b081cf54b974c60c0efd1fa090c991dba6ff02f36d2139e4f8706b64",
+          "bytes": 151852,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "c9b8595ebdfb7056abfa89aa03da86d99a1fc2cfc21a37663fe66eab944e075f"
+    },
+    {
+      "placement": "content:5:ile-kosztuje-test-galleri-i-kiedy-moze-pojawic-s",
+      "role": "content",
+      "heading": "Ile kosztuje test Galleri i kiedy może pojawić się w Polsce?",
+      "context": "15 grudnia 2026 roku amerykańska FDA zatwierdziła test Galleri — pierwsze badanie krwi szukające sygnałów wielu nowotworów u osób po 50. roku życia. Zanim jednak uwierzysz w nagłówki o „stu rakach z jednej próbki”, sprawdź twarde liczby FDA na 1000 przebadanych, wyniki badania NHS-Galleri, realną cenę, brak dostępności w Polsce i pięć bezpłatnych badań NFZ, które możesz zrobić już dziś. Szybka odpowiedź Test Galleri to zatwierdzony 15 grudnia 2026 roku przez FDA test krwi dla osób 50+, ale w Polsce i UE jest niedostępny (brak europejskiego certyfikatu CE/IVDR; cena w USA 799 USD, czyli ok. 3 312 zł). Wykrywa około 1 na 3 nowotwory (czułość 35%) i zgodnie z decyzją FDA nie zastępuje bezpłatnych badań przesiewowych na NFZ. Kluczowe wnioski FDA zatwierdziła test Galleri (15.12.2026) dla doros",
+      "alt": "Zamknięty pojemnik transportowy na próbkę krwi stojący za przezroczystą pionową przegrodą ze szkła na jasnym trawertynie",
+      "caption": "Koszt 949 USD w USA i brak europejskiej procedury CE-IVDR sprawiają, że Galleri pozostaje dziś za szklaną barierą dla pacjentów w Polsce.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.avif",
+          "sha256": "5812823c9e479b4646093764d46e52a855b9ec54c19218d84516e49edd4fe174",
+          "bytes": 45362,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.webp",
+          "sha256": "7526260ae35a8011db14ca739fe25f645c72639e04cac54b284cca1514e299bd",
+          "bytes": 42216,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.jpg",
+          "sha256": "78a504ed3359e34b288efba315431e57dce430a99b63a6d49472c90355e114c4",
+          "bytes": 93877,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "047c7ea669c09e8f2304b4b4f0a9ac87d42c50d0665e225ae89ae2912b728bfd"
+    },
+    {
+      "placement": "content:6:oncoseek-trucheck-intelli-i-zwykle-markery-z-krw",
+      "role": "content",
+      "heading": "OncoSeek, Trucheck Intelli i zwykłe markery z krwi: co dziś sprzedaje się w Polsce?",
+      "context": "15 grudnia 2026 roku amerykańska FDA zatwierdziła test Galleri — pierwsze badanie krwi szukające sygnałów wielu nowotworów u osób po 50. roku życia. Zanim jednak uwierzysz w nagłówki o „stu rakach z jednej próbki”, sprawdź twarde liczby FDA na 1000 przebadanych, wyniki badania NHS-Galleri, realną cenę, brak dostępności w Polsce i pięć bezpłatnych badań NFZ, które możesz zrobić już dziś. Szybka odpowiedź Test Galleri to zatwierdzony 15 grudnia 2026 roku przez FDA test krwi dla osób 50+, ale w Polsce i UE jest niedostępny (brak europejskiego certyfikatu CE/IVDR; cena w USA 799 USD, czyli ok. 3 312 zł). Wykrywa około 1 na 3 nowotwory (czułość 35%) i zgodnie z decyzją FDA nie zastępuje bezpłatnych badań przesiewowych na NFZ. Kluczowe wnioski FDA zatwierdziła test Galleri (15.12.2026) dla doros",
+      "alt": "Dłonie osoby po 50. przy słonecznym drewnianym stole porównujące dwa kolorowe wydruki ofert badań laboratoryjnych obok okularów w szylkretowej oprawce",
+      "caption": "Przed zakupem komercyjnego pakietu z krwi warto sprawdzić, czy ma on twardą rejestrację do badań przesiewowych i potwierdzony wpływ na przeżywalność.",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.avif",
+          "sha256": "fd35f9452ca8069d2743a257830adb9d6502c8d609d9d8656444059901130f21",
+          "bytes": 96303,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.webp",
+          "sha256": "2d53d43b248b8f36e2d9d17419d21971a730d1f71b3bdc350af3e37edb0c7e2c",
+          "bytes": 108220,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.jpg",
+          "sha256": "311d907fbb8c7367791a9495f6c119c329d90b40969d4b35d1a3c65fc56b5fd4",
+          "bytes": 172482,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "815ed812a4d3c08ed8ba0c3b88ebb63b95582d911ab39eab9dfc52bc46fee36c"
+    },
+    {
+      "placement": "content:7:bezplatne-badania-przesiewowe-na-nfz-po-50-roku-",
+      "role": "content",
+      "heading": "Bezpłatne badania przesiewowe na NFZ po 50. roku życia — co zrobić już dziś?",
+      "context": "15 grudnia 2026 roku amerykańska FDA zatwierdziła test Galleri — pierwsze badanie krwi szukające sygnałów wielu nowotworów u osób po 50. roku życia. Zanim jednak uwierzysz w nagłówki o „stu rakach z jednej próbki”, sprawdź twarde liczby FDA na 1000 przebadanych, wyniki badania NHS-Galleri, realną cenę, brak dostępności w Polsce i pięć bezpłatnych badań NFZ, które możesz zrobić już dziś. Szybka odpowiedź Test Galleri to zatwierdzony 15 grudnia 2026 roku przez FDA test krwi dla osób 50+, ale w Polsce i UE jest niedostępny (brak europejskiego certyfikatu CE/IVDR; cena w USA 799 USD, czyli ok. 3 312 zł). Wykrywa około 1 na 3 nowotwory (czułość 35%) i zgodnie z decyzją FDA nie zastępuje bezpłatnych badań przesiewowych na NFZ. Kluczowe wnioski FDA zatwierdziła test Galleri (15.12.2026) dla doros",
+      "alt": "Infografika: 5 bezpłatnych badań przesiewowych na NFZ po 50. roku życia w Polsce (grudzień 2026) — kolonoskopia, mammografia, test HPV HR + LBC, NDTK płuc i program Moje Zdrowie",
+      "caption": "Pięć bezpłatnych ścieżek profilaktycznych NFZ dostępnych po 50. roku życia w Polsce (stan na grudzień 2026).",
+      "technical_status": "PASS",
+      "variants": {
+        "avif": {
+          "file": "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.avif",
+          "sha256": "2d7779479ced3cbeb5df73e5e56df189b50b3f75be28d2cee7075ec2f4cd318f",
+          "bytes": 61097,
+          "status": "PASS"
+        },
+        "webp": {
+          "file": "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.webp",
+          "sha256": "bfc2784eadffb626e42f1c538206200d79bdeefcfbdf9550fc76e75e00fd0322",
+          "bytes": 70300,
+          "status": "PASS"
+        },
+        "jpg": {
+          "file": "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.jpg",
+          "sha256": "4600558db2d8ee848541c04fb1dc85a6dd8f52890b65f30aad71dca2387bbd80",
+          "bytes": 130769,
+          "status": "PASS"
+        }
+      },
+      "errors": [],
+      "inventory_sha256": "6f26bdcb712d37acbff9bdb8a8f7aa29c05b14da95f9a3cecd29e3dc272123b4"
+    }
+  ],
+  "pdf": {
+    "pages": 10,
+    "text_coverage": 1,
+    "rendered_pages": 10,
+    "page_reviews": [
+      {
+        "page": 1,
+        "file": ".tmp/article-preview/test-galleri-po-50/pdf-pages/page-01.png",
+        "sha256": "691d8675684453b668fa8a1b93ec25e7883a3002b70b0ba0f16135f8bb98b612",
+        "bytes": 766443,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 61,
+          "y": 59,
+          "width": 1058,
+          "height": 1591
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 2,
+        "file": ".tmp/article-preview/test-galleri-po-50/pdf-pages/page-02.png",
+        "sha256": "d7bbb2094cf74836e23ed22293f48afe02b96606cf9b96913999613dc450d634",
+        "bytes": 676157,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 60,
+          "y": 57,
+          "width": 1068,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 3,
+        "file": ".tmp/article-preview/test-galleri-po-50/pdf-pages/page-03.png",
+        "sha256": "0f8aa0d8d5fe52539ea8509ffa12134a954027d9fe46c385f5e66dba60b43a75",
+        "bytes": 384156,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 57,
+          "width": 1078,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 4,
+        "file": ".tmp/article-preview/test-galleri-po-50/pdf-pages/page-04.png",
+        "sha256": "ec1c9cb4711f260e8a735484e0e6a651aa1b6eab9ab6b00967dd8a6e1eefb98d",
+        "bytes": 568211,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 56,
+          "width": 1065,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 5,
+        "file": ".tmp/article-preview/test-galleri-po-50/pdf-pages/page-05.png",
+        "sha256": "49ccd439318d26ca2118bbf73b495bbe281fe809681570cf8524cb930356f2fd",
+        "bytes": 747096,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 62,
+          "y": 56,
+          "width": 1065,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 6,
+        "file": ".tmp/article-preview/test-galleri-po-50/pdf-pages/page-06.png",
+        "sha256": "ae86e3888037864d4d8a56c2ef12695104b855b0acd90aacd8539320dc35fc25",
+        "bytes": 475802,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 57,
+          "width": 1078,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 7,
+        "file": ".tmp/article-preview/test-galleri-po-50/pdf-pages/page-07.png",
+        "sha256": "49752bcccd639a456b3828d529915b8f0d5edb6b31789f890df714a0064f3cf3",
+        "bytes": 679890,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 56,
+          "width": 1078,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 8,
+        "file": ".tmp/article-preview/test-galleri-po-50/pdf-pages/page-08.png",
+        "sha256": "5e10a62b6ff4cf83f88faa1c6847b1bf0dae804fe3ee18907eba1b9e29e3de24",
+        "bytes": 540564,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 56,
+          "y": 56,
+          "width": 1078,
+          "height": 1594
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 9,
+        "file": ".tmp/article-preview/test-galleri-po-50/pdf-pages/page-09.png",
+        "sha256": "82ab72f8dc41f8ac4603ef6a8213b05b72e5b49d755176880084afa92c439f85",
+        "bytes": 374688,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 61,
+          "y": 57,
+          "width": 1066,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      },
+      {
+        "page": 10,
+        "file": ".tmp/article-preview/test-galleri-po-50/pdf-pages/page-10.png",
+        "sha256": "fe45be4dcf3710ac72e34e58ccd838e8914a72ad689d0d87457b2e9801ce5ec1",
+        "bytes": 515256,
+        "width": 1191,
+        "height": 1684,
+        "content_bounds": {
+          "x": 49,
+          "y": 57,
+          "width": 1078,
+          "height": 1593
+        },
+        "technical_status": "PASS",
+        "errors": []
+      }
+    ]
+  },
+  "visual_review": {
+    "status": "NOT_REQUIRED",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "review_method": null,
+    "views": {},
+    "images": [],
+    "pdf_pages": [],
+    "errors": []
+  },
+  "timing": {
+    "technical_ms": 10699,
+    "review_wait_ms": null
+  },
+  "errors": []
+}

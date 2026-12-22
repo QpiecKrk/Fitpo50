@@ -1,0 +1,497 @@
+{
+  "version": 1,
+  "transaction_id": "article-test-galleri-po-50-1797941673686-23605",
+  "validation_profile": "technical",
+  "generated_at": "2026-12-22T13:14:55+01:00",
+  "status": "PUBLISHED",
+  "operation": "CREATE",
+  "slug": "test-galleri-po-50",
+  "source_package_sha256": "be4247f251860d7b62e7d74ea5010a504ebe2c4d8389cc25fc51703095e51840",
+  "url": "https://fitpo50.pl/test-galleri-po-50.html",
+  "manifest_file": "data/reports/article-publications/test-galleri-po-50.json",
+  "validation_receipt": "a82a843b8781cfeaf85563b9aac9e934136404ad24ed79973fb003f9a8b0bcd0",
+  "gates": [
+    "CONTENT_READY",
+    "ARTICLE_PREFLIGHT",
+    "MEDIA_MANIFEST",
+    "ARTICLE_CONTRACT",
+    "SCHEMA_VALIDATION",
+    "MIRROR_SYNC",
+    "PREDEPLOY_STAGING",
+    "TECHNICAL_PREVIEW_DESKTOP_MOBILE_PDF",
+    "POST_PROMOTION_VALIDATION",
+    "POST_PUBLICATION_BASELINE_AND_GSC_QUEUE"
+  ],
+  "files": [
+    {
+      "path": "test-galleri-po-50.html",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2f6cbdbedef59ef9f0b7612bece7061a00242283bd6ab62ef7f8f9897fdc7d26",
+      "bytes": 67994
+    },
+    {
+      "path": "index.html",
+      "action": "UPDATE",
+      "before_sha256": "4df99db07352a698fecd5e174f6934a7f6aa1861ac249d27897741d09b48b909",
+      "after_sha256": "e475fa5be847e98f76044b0f79a56fb48ba50d6253e7b1ffb1d7476cc35046c1",
+      "bytes": 71452
+    },
+    {
+      "path": "porady.html",
+      "action": "UPDATE",
+      "before_sha256": "d56cd43061bf482f288e0ee96712bdd5f3c341a1b6ad6f493560c6abe0b5f2ee",
+      "after_sha256": "aedf75600b90aa57aab421163687ca011c4098959f60e1722944c29638ef1868",
+      "bytes": 175773
+    },
+    {
+      "path": "zdrowie.html",
+      "action": "UPDATE",
+      "before_sha256": "5d8c8b2df9130579ec7d08755b8058673ca26ba0352ddcd8300353cf41881066",
+      "after_sha256": "d139431659275f9af0ffb0efcb5b96f9c2772dcf2492cc2b510f34ca3e710d61",
+      "bytes": 66312
+    },
+    {
+      "path": "sitemap.xml",
+      "action": "UPDATE",
+      "before_sha256": "7e1013385e5db4f11b2a58322c8b3aac61abee573aa20911844fa006363b6d42",
+      "after_sha256": "a5762a24ff66017e1c86e200db05774ea18eb8f711a7bc5d6d5046c791fb8b3b",
+      "bytes": 22254
+    },
+    {
+      "path": "llms.txt",
+      "action": "UPDATE",
+      "before_sha256": "be39f6cad2f9d6aaaee265b9fde8bb3088332ebf0e0445ed1249077c9db95992",
+      "after_sha256": "4dc2a6390fdafbfef1685f8637d8713b0933a91e1feebd307cdac39afb4c2de5",
+      "bytes": 43412
+    },
+    {
+      "path": "llms-full.txt",
+      "action": "UPDATE",
+      "before_sha256": "a6a2d47724a57c826b4ebfc28755d253a61dcfa388fa5a5b64bf1b35cfebf9f8",
+      "after_sha256": "bfac67e379d34882401eadc7321694203a9881b1c1c0081e203b38f5d6ae7451",
+      "bytes": 1142077
+    },
+    {
+      "path": "assets/data/search-index.json",
+      "action": "UPDATE",
+      "before_sha256": "d1040db9c619d34b523b80fd868061aa974b01faf0fde9e365fd139fe2f25973",
+      "after_sha256": "c27ba1cefbb24c0146f99c858e2431c68eb456ef45798dade257b31486b8c2a2",
+      "bytes": 1192654
+    },
+    {
+      "path": "assets/pdf/test-galleri-po-50.pdf",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ff2abcdd23f133a1fb25d46459cc99d8e7c716ee1185f2182551e69040b34993",
+      "bytes": 473781
+    },
+    {
+      "path": "data/crosslink-suggestions/test-galleri-po-50.json",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "3cb8f33ef34231fef9fcb878043aaf9537a6514e26f7e868f25ec68e4f91216e",
+      "bytes": 1320
+    },
+    {
+      "path": "data/reports/article-preview/test-galleri-po-50.json",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1213c3774fa2aae00fa90e8afb4d8f0fd4afb52601f66da688b4919340391c44",
+      "bytes": 22761
+    },
+    {
+      "path": "data/reports/article-preview/test-galleri-po-50.md",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "7eee85273d0d87ad35c82f98d078f32ed86eef3621d769dfb00499bb42bd4fd9",
+      "bytes": 342
+    },
+    {
+      "path": "data/reports/published-articles-log.json",
+      "action": "UPDATE",
+      "before_sha256": "a19573cd82684fbcb7060305e72f431d7d11d1559430eeb08eed77155b3a0aac",
+      "after_sha256": "a7bee4a5048c0bef58205b10e1e390d4e704dda41ecb2a040a8656aabf2dbb8d",
+      "bytes": 115078
+    },
+    {
+      "path": "data/reports/gsc-after-publication-queue.json",
+      "action": "UPDATE",
+      "before_sha256": "6bce16a7b8ae6729b209d73e0a051885aa12f382ef48a791ab80510bc2d34377",
+      "after_sha256": "714129d27372cd58d682e3ee1ae5a3d360ab3dabdabe68f799bdaf86e5ee11f7",
+      "bytes": 13803
+    },
+    {
+      "path": "data/reports/gsc-after-publication-queue.txt",
+      "action": "UPDATE",
+      "before_sha256": "d90947efece770d29947ae858957db95176c41146e1ed4c5059110931b0a6330",
+      "after_sha256": "2e9ea204562e44abe28f30487a95192017c8b8d9c327d146c074033466223688",
+      "bytes": 6775
+    },
+    {
+      "path": "_site/test-galleri-po-50.html",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2f6cbdbedef59ef9f0b7612bece7061a00242283bd6ab62ef7f8f9897fdc7d26",
+      "bytes": 67994
+    },
+    {
+      "path": "_site/index.html",
+      "action": "UPDATE",
+      "before_sha256": "4df99db07352a698fecd5e174f6934a7f6aa1861ac249d27897741d09b48b909",
+      "after_sha256": "e475fa5be847e98f76044b0f79a56fb48ba50d6253e7b1ffb1d7476cc35046c1",
+      "bytes": 71452
+    },
+    {
+      "path": "_site/porady.html",
+      "action": "UPDATE",
+      "before_sha256": "d56cd43061bf482f288e0ee96712bdd5f3c341a1b6ad6f493560c6abe0b5f2ee",
+      "after_sha256": "aedf75600b90aa57aab421163687ca011c4098959f60e1722944c29638ef1868",
+      "bytes": 175773
+    },
+    {
+      "path": "_site/zdrowie.html",
+      "action": "UPDATE",
+      "before_sha256": "5d8c8b2df9130579ec7d08755b8058673ca26ba0352ddcd8300353cf41881066",
+      "after_sha256": "d139431659275f9af0ffb0efcb5b96f9c2772dcf2492cc2b510f34ca3e710d61",
+      "bytes": 66312
+    },
+    {
+      "path": "_site/sitemap.xml",
+      "action": "UPDATE",
+      "before_sha256": "7e1013385e5db4f11b2a58322c8b3aac61abee573aa20911844fa006363b6d42",
+      "after_sha256": "a5762a24ff66017e1c86e200db05774ea18eb8f711a7bc5d6d5046c791fb8b3b",
+      "bytes": 22254
+    },
+    {
+      "path": "_site/llms.txt",
+      "action": "UPDATE",
+      "before_sha256": "be39f6cad2f9d6aaaee265b9fde8bb3088332ebf0e0445ed1249077c9db95992",
+      "after_sha256": "4dc2a6390fdafbfef1685f8637d8713b0933a91e1feebd307cdac39afb4c2de5",
+      "bytes": 43412
+    },
+    {
+      "path": "_site/llms-full.txt",
+      "action": "UPDATE",
+      "before_sha256": "a6a2d47724a57c826b4ebfc28755d253a61dcfa388fa5a5b64bf1b35cfebf9f8",
+      "after_sha256": "bfac67e379d34882401eadc7321694203a9881b1c1c0081e203b38f5d6ae7451",
+      "bytes": 1142077
+    },
+    {
+      "path": "_site/assets/data/search-index.json",
+      "action": "UPDATE",
+      "before_sha256": "d1040db9c619d34b523b80fd868061aa974b01faf0fde9e365fd139fe2f25973",
+      "after_sha256": "c27ba1cefbb24c0146f99c858e2431c68eb456ef45798dade257b31486b8c2a2",
+      "bytes": 1192654
+    },
+    {
+      "path": "_site/assets/pdf/test-galleri-po-50.pdf",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "ff2abcdd23f133a1fb25d46459cc99d8e7c716ee1185f2182551e69040b34993",
+      "bytes": 473781
+    },
+    {
+      "path": "_site/data/crosslink-suggestions/test-galleri-po-50.json",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "3cb8f33ef34231fef9fcb878043aaf9537a6514e26f7e868f25ec68e4f91216e",
+      "bytes": 1320
+    },
+    {
+      "path": "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "9bb50b76c2d300f1e07b12c1f7cef646191feb023b113cb73800a8329ba74127",
+      "bytes": 86105
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "9bb50b76c2d300f1e07b12c1f7cef646191feb023b113cb73800a8329ba74127",
+      "bytes": 86105
+    },
+    {
+      "path": "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "6bdf9449b2497cbe8231ac510fd31393113e2fd3a28b0d69cd7aae9dba7105f2",
+      "bytes": 95396
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "6bdf9449b2497cbe8231ac510fd31393113e2fd3a28b0d69cd7aae9dba7105f2",
+      "bytes": 95396
+    },
+    {
+      "path": "assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c0d7fb39c93ac64edb16f8d7f802e9bf257a9fd436ec74e64a5f3949b281c9fb",
+      "bytes": 154712
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-hero-plynna-biopsja-ctdna-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "c0d7fb39c93ac64edb16f8d7f802e9bf257a9fd436ec74e64a5f3949b281c9fb",
+      "bytes": 154712
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "eb8f075f6195c6f41db367007cf8dc55671cf8e85e6881bddaee2f88e4c6dba4",
+      "bytes": 75557
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "eb8f075f6195c6f41db367007cf8dc55671cf8e85e6881bddaee2f88e4c6dba4",
+      "bytes": 75557
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "4a0924695559ddb9a7764fb8b64e95106972abcda2048a36728598f6ff030250",
+      "bytes": 82118
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "4a0924695559ddb9a7764fb8b64e95106972abcda2048a36728598f6ff030250",
+      "bytes": 82118
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "cb1c4e187008eaa36a3d03be8ac304fdeda204a6761ad416fbce67cafebdc8e9",
+      "bytes": 142249
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-1-punkt-pobran-etykietowanie-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "cb1c4e187008eaa36a3d03be8ac304fdeda204a6761ad416fbce67cafebdc8e9",
+      "bytes": 142249
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a5b9431dacc63853b207570e209265fda977725378a5916ffd154ae62634aaad",
+      "bytes": 49166
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "a5b9431dacc63853b207570e209265fda977725378a5916ffd154ae62634aaad",
+      "bytes": 49166
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "64ddfd6083aafa133b198453f13814c36196bec78e062978cc884022027a0bfe",
+      "bytes": 57006
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "64ddfd6083aafa133b198453f13814c36196bec78e062978cc884022027a0bfe",
+      "bytes": 57006
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1dd1bed681dd7c516f266d5fd082480e97e912090f3b6ff04df5e347801d08d6",
+      "bytes": 117091
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-2-infografika-1000-testow-fda-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "1dd1bed681dd7c516f266d5fd082480e97e912090f3b6ff04df5e347801d08d6",
+      "bytes": 117091
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "e03191f0b4fa308e91a07c7db3efdf98e40e23b39684ae5767dc13a8e6c4b4cc",
+      "bytes": 86775
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "e03191f0b4fa308e91a07c7db3efdf98e40e23b39684ae5767dc13a8e6c4b4cc",
+      "bytes": 86775
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "34f28db3f3d68744886249496cba7d0d6d06ef1dceed0bf890cf83bfa7fb29ba",
+      "bytes": 91546
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "34f28db3f3d68744886249496cba7d0d6d06ef1dceed0bf890cf83bfa7fb29ba",
+      "bytes": 91546
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "395814e9b081cf54b974c60c0efd1fa090c991dba6ff02f36d2139e4f8706b64",
+      "bytes": 151852
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-3-fiolka-lupa-wykres-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "395814e9b081cf54b974c60c0efd1fa090c991dba6ff02f36d2139e4f8706b64",
+      "bytes": 151852
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5812823c9e479b4646093764d46e52a855b9ec54c19218d84516e49edd4fe174",
+      "bytes": 45362
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "5812823c9e479b4646093764d46e52a855b9ec54c19218d84516e49edd4fe174",
+      "bytes": 45362
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "7526260ae35a8011db14ca739fe25f645c72639e04cac54b284cca1514e299bd",
+      "bytes": 42216
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "7526260ae35a8011db14ca739fe25f645c72639e04cac54b284cca1514e299bd",
+      "bytes": 42216
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "78a504ed3359e34b288efba315431e57dce430a99b63a6d49472c90355e114c4",
+      "bytes": 93877
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-4-pojemnik-szklana-bariera-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "78a504ed3359e34b288efba315431e57dce430a99b63a6d49472c90355e114c4",
+      "bytes": 93877
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "fd35f9452ca8069d2743a257830adb9d6502c8d609d9d8656444059901130f21",
+      "bytes": 96303
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "fd35f9452ca8069d2743a257830adb9d6502c8d609d9d8656444059901130f21",
+      "bytes": 96303
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2d53d43b248b8f36e2d9d17419d21971a730d1f71b3bdc350af3e37edb0c7e2c",
+      "bytes": 108220
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2d53d43b248b8f36e2d9d17419d21971a730d1f71b3bdc350af3e37edb0c7e2c",
+      "bytes": 108220
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "311d907fbb8c7367791a9495f6c119c329d90b40969d4b35d1a3c65fc56b5fd4",
+      "bytes": 172482
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-5-dlonie-porownanie-ofert-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "311d907fbb8c7367791a9495f6c119c329d90b40969d4b35d1a3c65fc56b5fd4",
+      "bytes": 172482
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2d7779479ced3cbeb5df73e5e56df189b50b3f75be28d2cee7075ec2f4cd318f",
+      "bytes": 61097
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.avif",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "2d7779479ced3cbeb5df73e5e56df189b50b3f75be28d2cee7075ec2f4cd318f",
+      "bytes": 61097
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "bfc2784eadffb626e42f1c538206200d79bdeefcfbdf9550fc76e75e00fd0322",
+      "bytes": 70300
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.webp",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "bfc2784eadffb626e42f1c538206200d79bdeefcfbdf9550fc76e75e00fd0322",
+      "bytes": 70300
+    },
+    {
+      "path": "assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "4600558db2d8ee848541c04fb1dc85a6dd8f52890b65f30aad71dca2387bbd80",
+      "bytes": 130769
+    },
+    {
+      "path": "_site/assets/test-galleri-po-50-sekcja-6-infografika-5-badan-nfz-v2.jpg",
+      "action": "CREATE",
+      "before_sha256": null,
+      "after_sha256": "4600558db2d8ee848541c04fb1dc85a6dd8f52890b65f30aad71dca2387bbd80",
+      "bytes": 130769
+    }
+  ],
+  "files_count": 67
+}
