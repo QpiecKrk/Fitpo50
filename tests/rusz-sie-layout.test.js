@@ -9,7 +9,8 @@ const { withChromium } = require('../scripts/lib/playwright-lifecycle');
 
 const root = path.resolve(__dirname, '..');
 
-test('Ruch: karuzela nie rozszerza układu przed uruchomieniem i pozostaje sprawna', { timeout: 60000 }, async () => {
+for (const category of ['ruch', 'jedzenie', 'zdrowie', 'ciekawe']) {
+test(`Kategoria ${category}: karuzela nie rozszerza układu i pozostaje sprawna`, { timeout: 60000 }, async () => {
   await withChromium(chromium, async (browser) => {
     for (const siteRoot of [root, path.join(root, '_site')]) {
       for (const width of [1280, 390]) {
@@ -26,22 +27,23 @@ test('Ruch: karuzela nie rozszerza układu przed uruchomieniem i pozostaje spraw
             const mime = { '.html': 'text/html', '.css': 'text/css', '.js': 'application/javascript', '.avif': 'image/avif', '.webp': 'image/webp', '.png': 'image/png' };
             return route.fulfill({ status: 200, contentType: mime[path.extname(file)] || 'application/octet-stream', body: fs.readFileSync(file) });
           });
-          await page.goto('http://fitpo50.test/rusz-sie.html', { waitUntil: 'commit' });
-          await page.waitForSelector('.intro-row');
+          const filename = category === 'ruch' ? 'rusz-sie' : category;
+          await page.goto(`http://fitpo50.test/${filename}.html`, { waitUntil: 'commit' });
+          await page.waitForSelector(`[data-carousel-nav="${category}"]`, { state: 'attached' });
           await page.evaluate(() => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve))));
           const before = await page.evaluate(() => ({
             main: document.querySelector('main').getBoundingClientRect().width,
             section: document.querySelector('.subpage-content').getBoundingClientRect().width,
           }));
-          assert.ok(before.section <= before.main + 1, `${siteRoot} ${width}px: dział rozszerza się przed uruchomieniem karuzeli (${before.section} > ${before.main})`);
+          assert.ok(before.section <= before.main + 1, `${siteRoot} ${category} ${width}px: dział rozszerza się przed uruchomieniem karuzeli (${before.section} > ${before.main})`);
           releaseApp();
           await page.waitForLoadState('load');
           const after = await page.evaluate(() => document.querySelector('.subpage-content').getBoundingClientRect().width);
           assert.ok(Math.abs(after - before.section) <= 1, `${siteRoot} ${width}px: szerokość zmieniła się po uruchomieniu karuzeli`);
-          const indicator = page.locator('[data-carousel-nav="ruch"] [data-carousel-indicator]');
+          const indicator = page.locator(`[data-carousel-nav="${category}"] [data-carousel-indicator]`);
           await assert.doesNotReject(() => indicator.waitFor({ state: 'visible' }));
           assert.match(await indicator.textContent(), /Strona 1 z [2-9]/);
-          await page.locator('[data-carousel-nav="ruch"] [data-carousel-next]').click();
+          await page.locator(`[data-carousel-nav="${category}"] [data-carousel-next]`).click();
           assert.match(await indicator.textContent(), /Strona 2 z /);
         } finally {
           releaseApp();
@@ -49,5 +51,6 @@ test('Ruch: karuzela nie rozszerza układu przed uruchomieniem i pozostaje spraw
         }
       }
     }
-  }, { timeoutMs: 55000, label: 'Stabilność karuzeli Ruch' });
+  }, { timeoutMs: 55000, label: `Stabilność karuzeli ${category}` });
 });
+}

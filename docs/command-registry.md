@@ -75,7 +75,7 @@ Wyjątek dla potwierdzonego błędu push: `publikuj -- --replace-failed-release 
 - [PUBLIC] `npm run check:build-export` — Buduje świeży eksport, porównuje go deterministycznie z _site i wykonuje pełne kontrole.
 - [PUBLIC] `npm run check:build-export:fast` — Jak check:build-export, lecz bez crawl linków; nadal wymaga pełnej zgodności source/_site.
 - [PUBLIC] `npm run content:freshness:report` — Bezpośrednia komenda robocza lub odczytowa (node scripts/content-freshness-bot.js).
-- [PUBLIC] `npm run cwv:budget` — Bezpośrednia komenda robocza lub odczytowa (node scripts/cwv-performance-budget.js).
+- [PUBLIC] `npm run cwv:budget` — Lokalny pomiar laboratoryjny eksportu (node scripts/cwv-performance-budget.js); uwzględnia przesunięcia i długie zadania od początku ładowania. Nie jest pomiarem rzeczywistych użytkowników.
 - [PUBLIC] `npm run deployment:verify` — Odczytowa kontrola wdrożonego commita, markera i kluczowych plików produkcji.
 - [PUBLIC] `npm run deployment:finalize` — Domyka wdrożenie po pushu: kontrola live i kontrola ekspozycji, bez wysyłania IndexNow.
 - [PUBLIC] `npm run faq:refresh:report` — Bezpośrednia komenda robocza lub odczytowa (node scripts/faq-refresh-report.js).

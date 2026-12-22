@@ -101,11 +101,6 @@ async function measurePage(page, fullUrl) {
     if (document.fonts && document.fonts.ready) {
       await document.fonts.ready.catch(() => {});
     }
-    window.__fitpo50Cwv = {
-      lcp: window.__fitpo50Cwv?.lcp || 0,
-      cls: 0,
-      tbt: 0,
-    };
   });
   await page.waitForTimeout(1200);
   return page.evaluate(() => window.__fitpo50Cwv || { lcp: 0, cls: 0, tbt: 0 });

@@ -1,33 +1,60 @@
 {
   "version": 4,
-  "release_id": "b6f6a5e9-1b0b-4433-a727-8d1cbfbfed32",
-  "prepared_at": "2026-12-22T06:32:01+01:00",
-  "prepared_from_head": "012112310c92aeb659cb940867f86b6158997f92",
-  "publication_state_sha256": "38e93314292a4f9c0507c816c9269f3447bd9f6df390db4b4ef1d3db7d54d2d3",
-  "public_fingerprint_sha256": "7c9d84f8a69b017e2d73b1cfaae21ee993ca938fe8487ef78726d33db0403424",
+  "release_id": "4e5fcaa6-8bff-4fd6-8bcf-5733da106e30",
+  "prepared_at": "2026-12-22T07:10:58+01:00",
+  "prepared_from_head": "24e7dd68ff632f94b928dd0b4da29b3901527937",
+  "publication_state_sha256": "5b31637e33378f6662afea8f87ee99ecc016a173b0e4a36c57fc112f7dd322b7",
+  "public_fingerprint_sha256": "2fd2bebf0456afb57779dde9ca3ef465f7ba33b651a9676e043e72550850465e",
   "release_files": [
+    "_site/ciekawe.html",
     "_site/deployment.json",
-    "_site/rusz-sie.html",
+    "_site/jedzenie.html",
+    "_site/zdrowie.html",
+    "ciekawe.html",
     "deployment.json",
-    "rusz-sie.html",
+    "docs/command-registry.md",
+    "jedzenie.html",
+    "scripts/cwv-performance-budget.js",
     "scripts/lib/change-scope.js",
-    "tests/rusz-sie-layout.test.js"
+    "tests/cwv-performance-budget.test.js",
+    "tests/fixtures/change-scope-unmapped-baseline.json",
+    "tests/rusz-sie-layout.test.js",
+    "zdrowie.html"
   ],
   "release_file_hashes": {
-    "_site/rusz-sie.html": "b3b93bfeb803fece9eb42de56febddc5483153a655e4c526fa645a176229ccd4",
-    "rusz-sie.html": "b3b93bfeb803fece9eb42de56febddc5483153a655e4c526fa645a176229ccd4",
-    "scripts/lib/change-scope.js": "d9830d0d9695c9c57e412f01eec664d98587773d61503d090649096a0ddd55d7",
-    "tests/rusz-sie-layout.test.js": "81b3386a5cb48979d4543cab10dbb27c057a2e734eb7fbafb2dc7ed3fd413de0"
+    "_site/ciekawe.html": "f339013e5d81bc4cf95d0db7e80747016909acc0b29ce434a3db3bd9254d9298",
+    "_site/jedzenie.html": "1c2ea535dc31d39f5929861ce8915ff6fafaa0445779eaddfdede6ac5cc296ea",
+    "_site/zdrowie.html": "5d8c8b2df9130579ec7d08755b8058673ca26ba0352ddcd8300353cf41881066",
+    "ciekawe.html": "f339013e5d81bc4cf95d0db7e80747016909acc0b29ce434a3db3bd9254d9298",
+    "docs/command-registry.md": "f174dd0903dc9b73371bb0716501f64a389c50e7da88d6db55243005dafa9bb0",
+    "jedzenie.html": "1c2ea535dc31d39f5929861ce8915ff6fafaa0445779eaddfdede6ac5cc296ea",
+    "scripts/cwv-performance-budget.js": "fa40abf80cc9522be3708003cb9ae6ad502991ad6b62456dcf0f3a0cbfa5b6de",
+    "scripts/lib/change-scope.js": "858bd854b0bc216be827cc4014a3628bca47a855e5a5901b376b8b9a7182a49c",
+    "tests/cwv-performance-budget.test.js": "fb2cf69ef69e53a09dea300d0ff460d4d33266fb14344112feb156adc4e8c2b8",
+    "tests/fixtures/change-scope-unmapped-baseline.json": "f7e85112ffd3b3dff367d59ced5a5b7845ab135abf9c218af8762db4128a8857",
+    "tests/rusz-sie-layout.test.js": "3a78ae24f71647958b43c1030d9165d32e3b554316fe97d4df20c01573d4e5f9",
+    "zdrowie.html": "5d8c8b2df9130579ec7d08755b8058673ca26ba0352ddcd8300353cf41881066"
   },
   "change_scope": [
     "articles",
-    "pipeline"
+    "pipeline",
+    "docs"
   ],
   "verification_targets": [
     {
-      "path": "rusz-sie.html",
+      "path": "ciekawe.html",
       "mode": "sha256",
-      "sha256": "b3b93bfeb803fece9eb42de56febddc5483153a655e4c526fa645a176229ccd4"
+      "sha256": "f339013e5d81bc4cf95d0db7e80747016909acc0b29ce434a3db3bd9254d9298"
+    },
+    {
+      "path": "jedzenie.html",
+      "mode": "sha256",
+      "sha256": "1c2ea535dc31d39f5929861ce8915ff6fafaa0445779eaddfdede6ac5cc296ea"
+    },
+    {
+      "path": "zdrowie.html",
+      "mode": "sha256",
+      "sha256": "5d8c8b2df9130579ec7d08755b8058673ca26ba0352ddcd8300353cf41881066"
     }
   ],
   "news": {
