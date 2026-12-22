@@ -1,29 +1,35 @@
 {
   "version": 4,
-  "release_id": "a546e9fa-0617-4e1a-b6ef-997b1371d04b",
-  "prepared_at": "2026-12-20T09:30:25+01:00",
-  "prepared_from_head": "4da55eeda68234a10abab3153aa7977d6c6006d3",
-  "publication_state_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "public_fingerprint_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "release_id": "b6f6a5e9-1b0b-4433-a727-8d1cbfbfed32",
+  "prepared_at": "2026-12-22T06:32:01+01:00",
+  "prepared_from_head": "012112310c92aeb659cb940867f86b6158997f92",
+  "publication_state_sha256": "38e93314292a4f9c0507c816c9269f3447bd9f6df390db4b4ef1d3db7d54d2d3",
+  "public_fingerprint_sha256": "7c9d84f8a69b017e2d73b1cfaae21ee993ca938fe8487ef78726d33db0403424",
   "release_files": [
     "_site/deployment.json",
+    "_site/rusz-sie.html",
     "deployment.json",
-    "docs/command-registry.md",
-    "docs/deployment-status-contract.md",
-    "scripts/deployment-live-verify.js",
-    "tests/deployment-safety.test.js"
+    "rusz-sie.html",
+    "scripts/lib/change-scope.js",
+    "tests/rusz-sie-layout.test.js"
   ],
   "release_file_hashes": {
-    "docs/command-registry.md": "142f41b8625f66a7db6e06fe9b81f1704089f04f5858a60c12aa1d89c4cf7c40",
-    "docs/deployment-status-contract.md": "63abdb0f29393e2164af44e363b7b3db4bca9184618aadf734e94adde472db08",
-    "scripts/deployment-live-verify.js": "b4f2c0a3f690e6e4640b0f3f6404365e4536007d26563f40b7ee332656698b75",
-    "tests/deployment-safety.test.js": "d156c4866f5cab96f8366d02df3a63b310e5fa5b295b5626df40dbc45cad2530"
+    "_site/rusz-sie.html": "b3b93bfeb803fece9eb42de56febddc5483153a655e4c526fa645a176229ccd4",
+    "rusz-sie.html": "b3b93bfeb803fece9eb42de56febddc5483153a655e4c526fa645a176229ccd4",
+    "scripts/lib/change-scope.js": "d9830d0d9695c9c57e412f01eec664d98587773d61503d090649096a0ddd55d7",
+    "tests/rusz-sie-layout.test.js": "81b3386a5cb48979d4543cab10dbb27c057a2e734eb7fbafb2dc7ed3fd413de0"
   },
   "change_scope": [
-    "pipeline",
-    "docs"
+    "articles",
+    "pipeline"
   ],
-  "verification_targets": [],
+  "verification_targets": [
+    {
+      "path": "rusz-sie.html",
+      "mode": "sha256",
+      "sha256": "b3b93bfeb803fece9eb42de56febddc5483153a655e4c526fa645a176229ccd4"
+    }
+  ],
   "news": {
     "fallback": {
       "path": "assets/data/news-fallback.json",

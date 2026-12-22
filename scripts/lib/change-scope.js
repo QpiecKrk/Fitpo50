@@ -17,6 +17,7 @@ const MODULES = [
   { files: ['src/cmp.ts', 'dist/cmp.js', '_site/dist/cmp.js', 'tests/cmp-analytics.test.js'], tests: ['tests/cmp-analytics.test.js'] },
   { files: ['scripts/build-preview-hubs.js'], scope: 'articles', tests: ['tests/topic-center-pipeline.test.js', 'tests/navigation-contract.test.js'] },
   { files: ['o-mnie.html', '_site/o-mnie.html'], scope: 'articles', tests: ['tests/about-page.test.js'] },
+  { files: ['rusz-sie.html', '_site/rusz-sie.html'], scope: 'articles', tests: ['tests/rusz-sie-layout.test.js'] },
   { files: ['.github/workflows/cwv-nightly.yml'], tests: ['tests/workflow-reliability.test.js'] },
   { files: ['scripts/lib/change-scope.js', 'scripts/run-all-prepush.js', 'tests/fixtures/change-scope-unmapped-baseline.json'], tests: ['tests/prepush-concurrency.test.js', 'tests/prepush-release-guardrails.test.js', 'tests/release-scope.test.js', 'tests/validation-reuse.test.js', 'tests/change-scope-coverage.test.js'] },
   { files: ['.github/workflows/live-postpush-check.yml'], tests: ['tests/workflow-reliability.test.js', 'tests/deployment-safety.test.js'] },
@@ -199,7 +200,7 @@ function classifyChangedFiles(files) {
     else if (isAdminPath(file) || ADMIN_TESTS.has(file)) { scope = 'admin'; reason = 'Zmiana panelu lub jego przypisanej regresji.'; }
     else if (SHARED_PUBLIC_FILES.has(value)) { scope = 'full'; reason = 'Wspólna konfiguracja lub publiczny shell wpływa również na NEWS i pozostałe moduły.'; }
     else if (ARTICLE_WIDE_FILES.has(value)) { scope = 'articles'; articleWide = true; reason = 'Wspólny szablon lub CSS artykułów: kontrola wszystkich artykułów, bez NEWS.'; }
-    else if (module?.scope === 'articles') { scope = 'articles'; reason = 'Szablon konkretnego centrum tematycznego: kontrola powiązanego centrum.'; }
+    else if (module?.scope === 'articles') { scope = 'articles'; reason = 'Znana strona lub szablon: kontrola powiązanej regresji.'; }
     else if (isPipelineOnlyPath(file)) { scope = 'pipeline'; reason = module ? 'Znany mechanizm: składnia i jawnie przypisane testy; brak samodzielnej zmiany stron publicznych.' : 'Zmieniony znany test: uruchomienie tego testu.'; }
     else if (isArticlePath(file) || isArticleReportPath(file)) { scope = 'articles'; reason = 'Strona artykułu albo jego media, PDF, mirror, listing, indeks lub raport publikacji.'; }
     else if (isDocumentationPath(file)) { scope = 'docs'; reason = 'Opis lub instrukcja bez wpływu na publiczne pliki; bez budowania strony.'; }
